@@ -1,0 +1,18 @@
+# Optional: start MySQL 8.0 and MongoDB 7 with one command ->  docker compose up -d
+# (local installations of MySQL Server + MongoDB Community work just as well)
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: kws_mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_PASSWORD:-change_me}
+    ports: ["3306:3306"]
+    volumes: [kws_mysql_data:/var/lib/mysql]
+  mongodb:
+    image: mongo:7.0
+    container_name: kws_mongodb
+    ports: ["27017:27017"]
+    volumes: [kws_mongo_data:/data/db]
+volumes:
+  kws_mysql_data:
+  kws_mongo_data:

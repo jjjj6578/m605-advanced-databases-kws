@@ -1,0 +1,3 @@
+MySQL rows    : districts=120 clients=150 varieties=120 lots=140 orders=320 order_items=966 payments=351
+MongoDB docs  : field_trials=160 variety_catalog=120 customer_feedback=220 activity_logs=300
+Written to    : database/mysql/03_sample_data.sql and database/mongodb/data

@@ -1,0 +1,107 @@
+
+==============================================================================
+  SETUP  building both databases from /database
+==============================================================================
+Building MySQL relational tier (kws_relational_db) ...
+  [MySQL]   01_schema_ddl.sql                      18 statements executed
+  [MySQL]   02_views_procedures_triggers.sql       16 statements executed
+  [MySQL]   03_sample_data.sql                     59 statements executed
+  [MySQL]   row counts:
+              sales_districts      120
+              clients              150
+              seed_varieties       120
+              seed_lots            140
+              orders               320
+              order_items          966
+              payments             351
+Building MongoDB document tier (kws_agricultural_db) ...
+  [MongoDB] field_trials                 docs= 160  indexes=['_id_', 'ux_trial_id', 'ix_variety_season', 'ix_host_client', 'ix_crop_status', 'ix_region_crop']
+  [MongoDB] variety_catalog              docs= 120  indexes=['_id_', 'ux_variety_code', 'ix_crop', 'ix_traits_multikey']
+  [MongoDB] customer_feedback            docs= 220  indexes=['_id_', 'ix_variety_rating', 'ix_client_created']
+  [MongoDB] activity_logs                docs= 300  indexes=['_id_', 'ttl_timestamp_2y', 'ix_event_time', 'ix_entity']
+  [MongoDB] variety_performance_report   docs=   0  indexes=['_id_', 'ux_report_variety', 'ix_crop_score']
+
+==============================================================================
+  UC1  Place order: MySQL ACID transaction  ->  MongoDB audit log
+==============================================================================
+Client : 1 Norfolk North Family Farm (credit 37,000.00, open 0.00)
+Lot    : 1 L2025-CRN-0001 stock before = 1105
+ - valid order (25 units)   -> COMMITTED order 321 total 6,362.50
+ - more than in stock       -> ROLLED BACK: Insufficient stock for this seed lot
+ - inactive customer        -> ROLLED BACK: Client account is inactive
+Lot stock after = 1080 (only the committed order reduced it)
+
+Latest audit events written to MongoDB activity_logs:
+| level   | event_type     | entity                       | details                                                                                              |
+|---------|----------------|------------------------------|------------------------------------------------------------------------------------------------------|
+| WARN    | ORDER_REJECTED | {'type': 'client', 'id': 32} | {'client_id': 32, 'lot_id': 1, 'quantity': 5, 'reason': 'Client account is inactive'}                |
+| WARN    | ORDER_REJECTED | {'type': 'client', 'id': 1}  | {'client_id': 1, 'lot_id': 1, 'quantity': 1000000, 'reason': 'Insufficient stock for this seed lot'} |
+| INFO    | ORDER_PLACED   | {'type': 'order', 'id': 321} | {'order_id': 321, 'client_id': 1, 'lot_id': 1, 'quantity': 25, 'order_total': 6362.5}                |
+
+==============================================================================
+  UC2  Register field trial in MongoDB with referential checks in MySQL
+==============================================================================
+ - valid trial                -> INSERTED TR_2027_801
+ - unknown client + variety   -> REJECTED: client 99999 does not exist in MySQL; variety KWS-CRN-999 does not exist in MySQL
+
+==============================================================================
+  UC3  Customer 360 view (MySQL profile + orders, MongoDB trials + feedback)
+==============================================================================
+[MySQL]   Skane North Farmers Co-op | Cooperative | Skane North, Scandinavia
+          orders=5  lifetime revenue=213,817.28  open balance=13,572.08  credit limit=50,000.00
+| order_id   | order_date   | status    | order_total   | outstanding_amount   |
+|------------|--------------|-----------|---------------|----------------------|
+| 278        | 2026-09-01   | Delivered | 53,914.17     | 0.00                 |
+| 275        | 2026-08-24   | Cancelled | 25,321.14     | 0.00                 |
+| 265        | 2026-08-05   | Delivered | 78,997.97     | 0.00                 |
+[MongoDB] hosted trials: 4
+| trial_id    | crop         | variety     | status    | yield_t_ha   |
+|-------------|--------------|-------------|-----------|--------------|
+| TR_2026_024 | Corn         | KWS-CRN-023 | Harvested | 10.22        |
+| TR_2026_096 | Sugarbeet    | KWS-SBT-016 | Active    |              |
+| TR_2025_019 | Corn         | KWS-CRN-012 | Harvested | 13.89        |
+| TR_2024_114 | Winter Wheat | KWS-WWT-001 | Harvested | 9.26         |
+[MongoDB] feedback: 3 reviews, avg rating 4.0; latest: "Good results but seed delivery was late with KWS Delando."
+
+==============================================================================
+  UC4  Variety performance report (trial yield + sales + ratings) -> materialised in MongoDB
+==============================================================================
+| variety_code   | variety_name   | crop_type    | harvested_trials   | avg_yield_t_ha   | yield_index   | units_sold   | revenue    | avg_rating   | performance_score   |
+|----------------|----------------|--------------|--------------------|------------------|---------------|--------------|------------|--------------|---------------------|
+| KWS-SBT-004    | KWS WILINA     | Sugarbeet    | 1                  | 94.71            | 120.90        | 1106         | 332,488.12 | 4.38         | 106.80              |
+| KWS-CRN-012    | KWS Alita      | Corn         | 2                  | 13.25            | 110.10        | 1156         | 227,642.04 | 4.00         | 98.20               |
+| KWS-WWT-004    | KWS Valano     | Winter Wheat | 1                  | 10.99            | 117.00        | 737          | 31,619.89  | 4.67         | 97.40               |
+| KWS-BRL-007    | KWS Kelon      | Barley       | 1                  | 7.53             | 107.10        | 967          | 37,806.84  | 4.75         | 96.90               |
+| KWS-RYE-015    | KWS Junina     | Rye          | 1                  | 9.19             | 107.30        | 1294         | 125,421.12 | 3.25         | 96.70               |
+| KWS-CRN-022    | KWS Delilo     | Corn         | 1                  | 13.11            | 109.00        | 1031         | 212,945.51 |              | 91.90               |
+| KWS-OSR-007    | KWS Torium     | Oilseed Rape | 1                  | 4.79             | 107.10        | 868          | 121,026.06 | 3.00         | 89.40               |
+| KWS-SBT-008    | KWS XANEX      | Sugarbeet    | 2                  | 84.95            | 108.50        | 649          | 189,038.69 | 4.67         | 89.30               |
+| KWS-RYE-011    | KWS Praido     | Rye          | 1                  | 9.53             | 111.30        | 913          | 80,642.07  | 3.33         | 88.90               |
+| KWS-OSR-001    | KWS Noraro     | Oilseed Rape | 1                  | 5.06             | 113.20        | 507          | 55,764.39  | 5.00         | 87.60               |
+
+120 report documents upserted into MongoDB collection variety_performance_report
+
+==============================================================================
+  UC5  Regional insight: revenue (MySQL) vs. field conditions (MongoDB)
+==============================================================================
+| sales_region   | orders   | revenue      | field_visits   | avg_soil_moisture_pct   | high_pest_pressure_pct   |
+|----------------|----------|--------------|----------------|-------------------------|--------------------------|
+| Central Europe | 102      | 2,930,266.81 | 205            | 26.32                   | 21.50                    |
+| Eastern Europe | 99       | 2,686,448.53 | 235            | 26.26                   | 22.60                    |
+| North America  | 36       | 978,505.01   | 97             | 24.96                   | 23.70                    |
+| Scandinavia    | 52       | 1,524,810.44 | 115            | 26.09                   | 31.30                    |
+| Western Europe | 19       | 449,567.28   | 64             | 25.24                   | 26.60                    |
+
+==============================================================================
+  UC6  Cross-database referential consistency check
+==============================================================================
+| reference                                      | distinct_refs   | orphans   | examples   |
+|------------------------------------------------|-----------------|-----------|------------|
+| field_trials.host_client_id -> clients         | 97              | 0         | []         |
+| field_trials.variety_code -> seed_varieties    | 94              | 0         | []         |
+| variety_catalog.variety_code -> seed_varieties | 120             | 0         | []         |
+| customer_feedback.client_id -> clients         | 95              | 0         | []         |
+| customer_feedback.order_id -> orders           | 163             | 0         | []         |
+| seed_varieties without catalogue doc           | 120             | 0         | []         |
+
+All use cases finished.

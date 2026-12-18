@@ -1,0 +1,152 @@
+{
+  "_comment": "Single source of truth for MongoDB collections: $jsonSchema validators + indexes. Used by 01_setup_collections.js (mongosh) AND app/setup_database.py (Python).",
+  "collections": {
+    "field_trials": {
+      "validator": {
+        "$jsonSchema": {
+          "bsonType": "object",
+          "title": "Field trial document",
+          "required": ["trial_id", "season", "status", "crop_type", "variety_code", "host_client_id",
+                       "location", "plot", "observations", "created_at"],
+          "properties": {
+            "trial_id":       {"bsonType": "string", "pattern": "^TR_[0-9]{4}_[0-9]{3,}$"},
+            "season":         {"bsonType": ["int", "long"], "minimum": 2000, "maximum": 2100},
+            "status":         {"enum": ["Planned", "Active", "Harvested", "Abandoned"]},
+            "crop_type":      {"enum": ["Corn", "Sugarbeet", "Winter Wheat", "Oilseed Rape", "Rye", "Barley"]},
+            "variety_code":   {"bsonType": "string", "description": "reference to MySQL seed_varieties.variety_code"},
+            "host_client_id": {"bsonType": ["int", "long"], "minimum": 1, "description": "reference to MySQL clients.client_id"},
+            "location": {
+              "bsonType": "object",
+              "required": ["district_code", "geo"],
+              "properties": {
+                "district_code": {"bsonType": "string"},
+                "geo": {
+                  "bsonType": "object",
+                  "required": ["type", "coordinates"],
+                  "properties": {
+                    "type": {"enum": ["Point"]},
+                    "coordinates": {"bsonType": "array", "minItems": 2, "maxItems": 2}
+                  }
+                }
+              }
+            },
+            "plot": {
+              "bsonType": "object",
+              "required": ["plot_number", "area_ha"],
+              "properties": {
+                "plot_number": {"bsonType": ["int", "long"], "minimum": 1},
+                "area_ha":     {"bsonType": ["double", "int", "decimal"], "minimum": 0}
+              }
+            },
+            "observations": {
+              "bsonType": "array",
+              "maxItems": 20,
+              "description": "bounded embedded array - one entry per field visit",
+              "items": {
+                "bsonType": "object",
+                "required": ["visit_date", "bbch_stage", "soil_moisture_pct"],
+                "properties": {
+                  "visit_date":        {"bsonType": "date"},
+                  "bbch_stage":        {"bsonType": ["int", "long"], "minimum": 0, "maximum": 99},
+                  "soil_moisture_pct": {"bsonType": ["double", "int"], "minimum": 0, "maximum": 100},
+                  "pest_pressure":     {"enum": ["Low", "Medium", "High"]}
+                }
+              }
+            },
+            "results": {
+              "bsonType": "object",
+              "properties": {
+                "yield_t_ha":             {"bsonType": ["double", "int"], "minimum": 0},
+                "pest_resistance_rating": {"bsonType": ["int", "long"], "minimum": 1, "maximum": 9}
+              }
+            },
+            "created_at": {"bsonType": "date"}
+          }
+        }
+      },
+      "indexes": [
+        {"keys": [["trial_id", 1]], "options": {"name": "ux_trial_id", "unique": true}},
+        {"keys": [["variety_code", 1], ["season", -1]], "options": {"name": "ix_variety_season"}},
+        {"keys": [["host_client_id", 1]], "options": {"name": "ix_host_client"}},
+        {"keys": [["crop_type", 1], ["status", 1]], "options": {"name": "ix_crop_status"}},
+        {"keys": [["location.sales_region", 1], ["crop_type", 1]], "options": {"name": "ix_region_crop"}},
+        {"keys": [["location.geo", "2dsphere"]], "options": {"name": "ix_geo_2dsphere"}}
+      ]
+    },
+    "variety_catalog": {
+      "validator": {
+        "$jsonSchema": {
+          "bsonType": "object",
+          "required": ["variety_code", "variety_name", "crop_type", "traits", "agronomy"],
+          "properties": {
+            "variety_code": {"bsonType": "string", "description": "reference to MySQL seed_varieties.variety_code"},
+            "variety_name": {"bsonType": "string"},
+            "crop_type":    {"enum": ["Corn", "Sugarbeet", "Winter Wheat", "Oilseed Rape", "Rye", "Barley"]},
+            "traits":       {"bsonType": "array", "minItems": 1, "items": {"bsonType": "string"}},
+            "agronomy":     {"bsonType": "object"},
+            "recommended_regions": {"bsonType": "array", "items": {"bsonType": "string"}}
+          }
+        }
+      },
+      "indexes": [
+        {"keys": [["variety_code", 1]], "options": {"name": "ux_variety_code", "unique": true}},
+        {"keys": [["crop_type", 1]], "options": {"name": "ix_crop"}},
+        {"keys": [["traits", 1]], "options": {"name": "ix_traits_multikey"}},
+        {"keys": [["marketing.headline", "text"], ["marketing.description", "text"], ["traits", "text"]],
+         "options": {"name": "tx_catalog_search", "weights": {"marketing.headline": 5, "traits": 3, "marketing.description": 1}}}
+      ]
+    },
+    "customer_feedback": {
+      "validator": {
+        "$jsonSchema": {
+          "bsonType": "object",
+          "required": ["client_id", "variety_code", "rating", "comment", "created_at"],
+          "properties": {
+            "client_id":    {"bsonType": ["int", "long"], "minimum": 1, "description": "reference to MySQL clients.client_id"},
+            "order_id":     {"bsonType": ["int", "long"], "minimum": 1, "description": "reference to MySQL orders.order_id"},
+            "variety_code": {"bsonType": "string"},
+            "rating":       {"bsonType": ["int", "long"], "minimum": 1, "maximum": 5},
+            "title":        {"bsonType": "string", "maxLength": 120},
+            "comment":      {"bsonType": "string", "minLength": 3, "maxLength": 2000},
+            "tags":         {"bsonType": "array", "items": {"bsonType": "string"}},
+            "created_at":   {"bsonType": "date"}
+          }
+        }
+      },
+      "indexes": [
+        {"keys": [["variety_code", 1], ["rating", -1]], "options": {"name": "ix_variety_rating"}},
+        {"keys": [["client_id", 1], ["created_at", -1]], "options": {"name": "ix_client_created"}},
+        {"keys": [["title", "text"], ["comment", "text"]], "options": {"name": "tx_feedback_search"}}
+      ]
+    },
+    "activity_logs": {
+      "validator": {
+        "$jsonSchema": {
+          "bsonType": "object",
+          "required": ["timestamp", "level", "event_type", "source", "entity"],
+          "properties": {
+            "timestamp":  {"bsonType": "date"},
+            "level":      {"enum": ["DEBUG", "INFO", "WARN", "ERROR"]},
+            "event_type": {"enum": ["ORDER_PLACED", "ORDER_REJECTED", "ORDER_STATUS_CHANGED", "TRIAL_VISIT_RECORDED",
+                                    "TRIAL_REGISTERED", "TRIAL_REJECTED", "PRICE_UPDATED", "USER_LOGIN",
+                                    "REPORT_EXPORTED", "REPORT_GENERATED"]},
+            "source":     {"bsonType": "string"},
+            "entity":     {"bsonType": "object", "required": ["type", "id"]}
+          }
+        }
+      },
+      "indexes": [
+        {"keys": [["timestamp", 1]], "options": {"name": "ttl_timestamp_2y", "expireAfterSeconds": 63072000}},
+        {"keys": [["event_type", 1], ["timestamp", -1]], "options": {"name": "ix_event_time"}},
+        {"keys": [["entity.type", 1], ["entity.id", 1]], "options": {"name": "ix_entity"}}
+      ]
+    },
+    "variety_performance_report": {
+      "validator": null,
+      "indexes": [
+        {"keys": [["variety_code", 1]], "options": {"name": "ux_report_variety", "unique": true}},
+        {"keys": [["crop_type", 1], ["performance_score", -1]], "options": {"name": "ix_crop_score"}}
+      ]
+    }
+  }
+}

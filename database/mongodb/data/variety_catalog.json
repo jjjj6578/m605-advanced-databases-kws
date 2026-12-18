@@ -1,0 +1,4608 @@
+[
+ {
+  "variety_code": "KWS-CRN-001",
+  "variety_name": "KWS Zelora",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Zelora - fast dry-down for high-yield sites",
+   "description": "KWS Zelora is a corn variety launched in 2018. It combines fusarium tolerance, high dry-matter yield and performs best in dry conditions."
+  },
+  "traits": [
+   "Suitable for biogas",
+   "Fast dry-down",
+   "Drought tolerance",
+   "High dry-matter yield"
+  ],
+  "agronomy": {
+   "maturity_days": 104,
+   "fao_number": 240,
+   "use": [
+    "Silage"
+   ],
+   "recommended_density_plants_m2": 9.5
+  },
+  "recommended_regions": [
+   "North America",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-001.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-01-15T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2025,
+    "title": "Best Newcomer"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-CRN-002",
+  "variety_name": "KWS Junido",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Junido - drought tolerance for high-yield sites",
+   "description": "KWS Junido is a corn variety launched in 2019. It combines fusarium tolerance, drought tolerance and performs best in dry conditions."
+  },
+  "traits": [
+   "High dry-matter yield",
+   "Fast dry-down",
+   "Fusarium tolerance",
+   "Suitable for biogas"
+  ],
+  "agronomy": {
+   "maturity_days": 126,
+   "fao_number": 200,
+   "use": [
+    "Grain",
+    "Biogas"
+   ],
+   "recommended_density_plants_m2": 10.0
+  },
+  "recommended_regions": [
+   "Central Europe"
+  ],
+  "certifications": [
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-002.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-08-15T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-003",
+  "variety_name": "KWS Galent",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Galent - good stay-green for light soils",
+   "description": "KWS Galent is a corn variety launched in 2022. It combines drought tolerance, fusarium tolerance and performs best in dry conditions."
+  },
+  "traits": [
+   "Fusarium tolerance",
+   "Good stay-green",
+   "Drought tolerance",
+   "High dry-matter yield"
+  ],
+  "agronomy": {
+   "maturity_days": 139,
+   "fao_number": 180,
+   "use": [
+    "Grain"
+   ],
+   "recommended_density_plants_m2": 10.0
+  },
+  "recommended_regions": [
+   "Central Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-003.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-04-23T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-004",
+  "variety_name": "KWS Braita",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Braita - fast dry-down for all sites",
+   "description": "KWS Braita is a corn variety launched in 2016. It combines fusarium tolerance, suitable for biogas and performs best in continental conditions."
+  },
+  "traits": [
+   "Fast dry-down",
+   "High dry-matter yield",
+   "Fusarium tolerance",
+   "Excellent cold tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 101,
+   "fao_number": 180,
+   "use": [
+    "Silage"
+   ],
+   "recommended_density_plants_m2": 9.0
+  },
+  "recommended_regions": [
+   "North America",
+   "Eastern Europe",
+   "Western Europe"
+  ],
+  "certifications": [
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-004.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-06-07T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-005",
+  "variety_name": "KWS Forent",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Forent - suitable for biogas for all sites",
+   "description": "KWS Forent is a corn variety launched in 2021. It combines fusarium tolerance, drought tolerance and performs best in maritime conditions."
+  },
+  "traits": [
+   "Suitable for biogas",
+   "Drought tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 134,
+   "fao_number": 280,
+   "use": [
+    "Biogas",
+    "Silage"
+   ],
+   "recommended_density_plants_m2": 9.0
+  },
+  "recommended_regions": [
+   "North America"
+  ],
+  "certifications": [
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-005.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-09-28T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-006",
+  "variety_name": "KWS Xanina",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Xanina - high dry-matter yield for early sowing",
+   "description": "KWS Xanina is a corn variety launched in 2020. It combines fast dry-down, drought tolerance and performs best in dry conditions."
+  },
+  "traits": [
+   "Fast dry-down",
+   "Drought tolerance",
+   "Fusarium tolerance",
+   "Good stay-green"
+  ],
+  "agronomy": {
+   "maturity_days": 131,
+   "fao_number": 220,
+   "use": [
+    "Grain"
+   ],
+   "recommended_density_plants_m2": 9.0
+  },
+  "recommended_regions": [
+   "Eastern Europe",
+   "North America",
+   "Central Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-006.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-12-29T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-007",
+  "variety_name": "KWS Forora",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Forora - good stay-green for light soils",
+   "description": "KWS Forora is a corn variety launched in 2015. It combines high dry-matter yield, suitable for biogas and performs best in maritime conditions."
+  },
+  "traits": [
+   "High dry-matter yield",
+   "Excellent cold tolerance",
+   "Good stay-green",
+   "Fast dry-down"
+  ],
+  "agronomy": {
+   "maturity_days": 95,
+   "fao_number": 280,
+   "use": [
+    "Biogas",
+    "Grain"
+   ],
+   "recommended_density_plants_m2": 9.0
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "Western Europe"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-007.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-04-15T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-008",
+  "variety_name": "KWS Marex",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Marex - suitable for biogas for heavy soils",
+   "description": "KWS Marex is a corn variety launched in 2015. It combines high dry-matter yield, fusarium tolerance and performs best in dry conditions."
+  },
+  "traits": [
+   "Good stay-green",
+   "Suitable for biogas"
+  ],
+  "agronomy": {
+   "maturity_days": 138,
+   "fao_number": 260,
+   "use": [
+    "Silage"
+   ],
+   "recommended_density_plants_m2": 9.5
+  },
+  "recommended_regions": [
+   "North America",
+   "Scandinavia",
+   "Central Europe"
+  ],
+  "certifications": [
+   "Organic approved",
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-008.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-08-09T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2023,
+    "title": "Variety of the Year"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-CRN-009",
+  "variety_name": "KWS Roson",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Roson - suitable for biogas for early sowing",
+   "description": "KWS Roson is a corn variety launched in 2021. It combines fusarium tolerance, drought tolerance and performs best in continental conditions."
+  },
+  "traits": [
+   "Fast dry-down",
+   "Suitable for biogas",
+   "Drought tolerance",
+   "Fusarium tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 111,
+   "fao_number": 200,
+   "use": [
+    "Biogas"
+   ],
+   "recommended_density_plants_m2": 10.0
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "Western Europe"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-009.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-01-13T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-010",
+  "variety_name": "KWS Wilon",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Wilon - fusarium tolerance for early sowing",
+   "description": "KWS Wilon is a corn variety launched in 2021. It combines good stay-green, high dry-matter yield and performs best in northern conditions."
+  },
+  "traits": [
+   "Fast dry-down",
+   "Fusarium tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 108,
+   "fao_number": 240,
+   "use": [
+    "Silage"
+   ],
+   "recommended_density_plants_m2": 9.5
+  },
+  "recommended_regions": [
+   "Scandinavia"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-010.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-09-06T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2019,
+    "title": "Variety of the Year"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-CRN-011",
+  "variety_name": "KWS Praent",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Praent - fast dry-down for early sowing",
+   "description": "KWS Praent is a corn variety launched in 2021. It combines fusarium tolerance, suitable for biogas and performs best in northern conditions."
+  },
+  "traits": [
+   "Drought tolerance",
+   "Suitable for biogas",
+   "Good stay-green",
+   "Excellent cold tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 98,
+   "fao_number": 280,
+   "use": [
+    "Grain"
+   ],
+   "recommended_density_plants_m2": 8.5
+  },
+  "recommended_regions": [
+   "Western Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-011.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-10-31T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-012",
+  "variety_name": "KWS Alita",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Alita - high dry-matter yield for high-yield sites",
+   "description": "KWS Alita is a corn variety launched in 2022. It combines excellent cold tolerance, good stay-green and performs best in northern conditions."
+  },
+  "traits": [
+   "Good stay-green",
+   "Excellent cold tolerance",
+   "Fusarium tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 98,
+   "fao_number": 260,
+   "use": [
+    "Grain",
+    "Silage"
+   ],
+   "recommended_density_plants_m2": 9.5
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "Scandinavia",
+   "Western Europe"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-012.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-10-03T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-013",
+  "variety_name": "KWS Ulora",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Ulora - drought tolerance for high-yield sites",
+   "description": "KWS Ulora is a corn variety launched in 2021. It combines drought tolerance, excellent cold tolerance and performs best in continental conditions."
+  },
+  "traits": [
+   "Fusarium tolerance",
+   "Excellent cold tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 97,
+   "fao_number": 220,
+   "use": [
+    "Silage",
+    "Biogas"
+   ],
+   "recommended_density_plants_m2": 9.0
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "Scandinavia",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-013.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-07-23T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2020,
+    "title": "Best Newcomer"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-CRN-014",
+  "variety_name": "KWS Ulando",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Ulando - fusarium tolerance for high-yield sites",
+   "description": "KWS Ulando is a corn variety launched in 2019. It combines high dry-matter yield, good stay-green and performs best in maritime conditions."
+  },
+  "traits": [
+   "Good stay-green",
+   "Suitable for biogas",
+   "Excellent cold tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 125,
+   "fao_number": 180,
+   "use": [
+    "Biogas",
+    "Grain"
+   ],
+   "recommended_density_plants_m2": 9.5
+  },
+  "recommended_regions": [
+   "Scandinavia"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-014.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-11-01T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-015",
+  "variety_name": "KWS Valido",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Valido - fast dry-down for heavy soils",
+   "description": "KWS Valido is a corn variety launched in 2016. It combines fast dry-down, good stay-green and performs best in northern conditions."
+  },
+  "traits": [
+   "Fast dry-down",
+   "Suitable for biogas",
+   "Fusarium tolerance",
+   "Excellent cold tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 113,
+   "fao_number": 220,
+   "use": [
+    "Biogas"
+   ],
+   "recommended_density_plants_m2": 9.5
+  },
+  "recommended_regions": [
+   "Eastern Europe",
+   "Western Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-015.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-12-02T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-016",
+  "variety_name": "KWS Deleus",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Deleus - suitable for biogas for heavy soils",
+   "description": "KWS Deleus is a corn variety launched in 2015. It combines fusarium tolerance, good stay-green and performs best in continental conditions."
+  },
+  "traits": [
+   "Drought tolerance",
+   "Good stay-green"
+  ],
+  "agronomy": {
+   "maturity_days": 137,
+   "fao_number": 180,
+   "use": [
+    "Biogas",
+    "Grain"
+   ],
+   "recommended_density_plants_m2": 9.5
+  },
+  "recommended_regions": [
+   "North America",
+   "Central Europe",
+   "Western Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-016.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-08-09T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-017",
+  "variety_name": "KWS Rosaro",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Rosaro - drought tolerance for high-yield sites",
+   "description": "KWS Rosaro is a corn variety launched in 2018. It combines fast dry-down, suitable for biogas and performs best in northern conditions."
+  },
+  "traits": [
+   "Suitable for biogas",
+   "Drought tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 132,
+   "fao_number": 180,
+   "use": [
+    "Grain"
+   ],
+   "recommended_density_plants_m2": 10.0
+  },
+  "recommended_regions": [
+   "Western Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-017.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-09-19T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-018",
+  "variety_name": "KWS Kelaro",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Kelaro - good stay-green for all sites",
+   "description": "KWS Kelaro is a corn variety launched in 2024. It combines fusarium tolerance, excellent cold tolerance and performs best in dry conditions."
+  },
+  "traits": [
+   "Good stay-green",
+   "Fast dry-down",
+   "Excellent cold tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 116,
+   "fao_number": 280,
+   "use": [
+    "Silage"
+   ],
+   "recommended_density_plants_m2": 10.0
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "Central Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-018.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-10-21T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-019",
+  "variety_name": "KWS Forano",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Forano - drought tolerance for high-yield sites",
+   "description": "KWS Forano is a corn variety launched in 2020. It combines excellent cold tolerance, high dry-matter yield and performs best in maritime conditions."
+  },
+  "traits": [
+   "Fast dry-down",
+   "Suitable for biogas",
+   "Excellent cold tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 136,
+   "fao_number": 200,
+   "use": [
+    "Silage",
+    "Biogas"
+   ],
+   "recommended_density_plants_m2": 9.0
+  },
+  "recommended_regions": [
+   "Western Europe",
+   "Scandinavia",
+   "Central Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-019.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-10-06T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2022,
+    "title": "Best Newcomer"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-CRN-020",
+  "variety_name": "KWS Torora",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Torora - fast dry-down for heavy soils",
+   "description": "KWS Torora is a corn variety launched in 2022. It combines suitable for biogas, high dry-matter yield and performs best in continental conditions."
+  },
+  "traits": [
+   "Excellent cold tolerance",
+   "High dry-matter yield"
+  ],
+  "agronomy": {
+   "maturity_days": 106,
+   "fao_number": 280,
+   "use": [
+    "Grain"
+   ],
+   "recommended_density_plants_m2": 9.5
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-020.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-05-25T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-021",
+  "variety_name": "KWS Ulium",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Ulium - drought tolerance for heavy soils",
+   "description": "KWS Ulium is a corn variety launched in 2026. It combines high dry-matter yield, good stay-green and performs best in maritime conditions."
+  },
+  "traits": [
+   "Fusarium tolerance",
+   "Excellent cold tolerance",
+   "High dry-matter yield",
+   "Fast dry-down"
+  ],
+  "agronomy": {
+   "maturity_days": 105,
+   "fao_number": 260,
+   "use": [
+    "Grain",
+    "Silage"
+   ],
+   "recommended_density_plants_m2": 8.5
+  },
+  "recommended_regions": [
+   "Eastern Europe",
+   "Scandinavia"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-021.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-04-13T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-022",
+  "variety_name": "KWS Delilo",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Delilo - high dry-matter yield for all sites",
+   "description": "KWS Delilo is a corn variety launched in 2022. It combines high dry-matter yield, good stay-green and performs best in northern conditions."
+  },
+  "traits": [
+   "Fast dry-down",
+   "Drought tolerance",
+   "High dry-matter yield"
+  ],
+  "agronomy": {
+   "maturity_days": 121,
+   "fao_number": 200,
+   "use": [
+    "Grain",
+    "Biogas"
+   ],
+   "recommended_density_plants_m2": 9.0
+  },
+  "recommended_regions": [
+   "Central Europe"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-022.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-11-07T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-023",
+  "variety_name": "KWS Zelaro",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Zelaro - high dry-matter yield for high-yield sites",
+   "description": "KWS Zelaro is a corn variety launched in 2021. It combines good stay-green, excellent cold tolerance and performs best in continental conditions."
+  },
+  "traits": [
+   "Suitable for biogas",
+   "Excellent cold tolerance",
+   "Fusarium tolerance",
+   "Good stay-green"
+  ],
+  "agronomy": {
+   "maturity_days": 122,
+   "fao_number": 240,
+   "use": [
+    "Silage"
+   ],
+   "recommended_density_plants_m2": 8.5
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "Eastern Europe",
+   "North America"
+  ],
+  "certifications": [
+   "Organic approved",
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-023.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-12-06T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2026,
+    "title": "Variety of the Year"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-CRN-024",
+  "variety_name": "KWS Norando",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Norando - good stay-green for early sowing",
+   "description": "KWS Norando is a corn variety launched in 2018. It combines high dry-matter yield, fusarium tolerance and performs best in maritime conditions."
+  },
+  "traits": [
+   "High dry-matter yield",
+   "Fast dry-down",
+   "Fusarium tolerance",
+   "Good stay-green"
+  ],
+  "agronomy": {
+   "maturity_days": 113,
+   "fao_number": 180,
+   "use": [
+    "Silage"
+   ],
+   "recommended_density_plants_m2": 9.5
+  },
+  "recommended_regions": [
+   "North America"
+  ],
+  "certifications": [
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-024.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-05-10T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-025",
+  "variety_name": "KWS Helon",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Helon - high dry-matter yield for heavy soils",
+   "description": "KWS Helon is a corn variety launched in 2023. It combines suitable for biogas, drought tolerance and performs best in northern conditions."
+  },
+  "traits": [
+   "Fusarium tolerance",
+   "High dry-matter yield",
+   "Fast dry-down"
+  ],
+  "agronomy": {
+   "maturity_days": 122,
+   "fao_number": 200,
+   "use": [
+    "Grain",
+    "Silage"
+   ],
+   "recommended_density_plants_m2": 9.0
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "North America",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-025.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-03-13T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-CRN-026",
+  "variety_name": "KWS Kelano",
+  "crop_type": "Corn",
+  "marketing": {
+   "headline": "KWS Kelano - excellent cold tolerance for high-yield sites",
+   "description": "KWS Kelano is a corn variety launched in 2017. It combines high dry-matter yield, excellent cold tolerance and performs best in maritime conditions."
+  },
+  "traits": [
+   "Fusarium tolerance",
+   "Good stay-green",
+   "Fast dry-down",
+   "Drought tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 135,
+   "fao_number": 240,
+   "use": [
+    "Grain",
+    "Biogas"
+   ],
+   "recommended_density_plants_m2": 9.0
+  },
+  "recommended_regions": [
+   "Central Europe"
+  ],
+  "certifications": [
+   "Organic approved",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-crn-026.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-11-19T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-001",
+  "variety_name": "KWS PRAANDO",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS PRAANDO - low bolting risk for heavy soils",
+   "description": "KWS PRAANDO is a sugarbeet variety launched in 2025. It combines high sugar yield, low bolting risk and performs best in maritime conditions."
+  },
+  "traits": [
+   "Cercospora tolerance",
+   "Low bolting risk",
+   "Nematode tolerance",
+   "High sugar yield"
+  ],
+  "agronomy": {
+   "maturity_days": 185,
+   "tolerances": [
+    "Cercospora"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "Eastern Europe",
+   "North America",
+   "Scandinavia"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-001.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-04-23T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-002",
+  "variety_name": "KWS DELINA",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS DELINA - nematode tolerance for early sowing",
+   "description": "KWS DELINA is a sugarbeet variety launched in 2017. It combines low bolting risk, rhizomania tolerance and performs best in maritime conditions."
+  },
+  "traits": [
+   "Nematode tolerance",
+   "High sugar yield",
+   "Rhizomania tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 185,
+   "tolerances": [
+    "Rhizomania",
+    "Cercospora"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "Western Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-002.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-03-31T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-003",
+  "variety_name": "KWS SOLYS",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS SOLYS - good storage stability for all sites",
+   "description": "KWS SOLYS is a sugarbeet variety launched in 2023. It combines nematode tolerance, rhizomania tolerance and performs best in dry conditions."
+  },
+  "traits": [
+   "High sugar yield",
+   "Rhizomania tolerance",
+   "Cercospora tolerance",
+   "Low bolting risk"
+  ],
+  "agronomy": {
+   "maturity_days": 169,
+   "tolerances": [
+    "Rhizomania",
+    "Cercospora"
+   ],
+   "pelleting": "Priming+"
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "Eastern Europe",
+   "Central Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-003.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-07-24T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-004",
+  "variety_name": "KWS WILINA",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS WILINA - low bolting risk for all sites",
+   "description": "KWS WILINA is a sugarbeet variety launched in 2019. It combines cercospora tolerance, low bolting risk and performs best in northern conditions."
+  },
+  "traits": [
+   "Rhizomania tolerance",
+   "Nematode tolerance",
+   "Good storage stability",
+   "High sugar yield"
+  ],
+  "agronomy": {
+   "maturity_days": 186,
+   "tolerances": [
+    "Cercospora"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "Central Europe"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-004.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-09-04T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-005",
+  "variety_name": "KWS ORON",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS ORON - rhizomania tolerance for heavy soils",
+   "description": "KWS ORON is a sugarbeet variety launched in 2021. It combines cercospora tolerance, good storage stability and performs best in maritime conditions."
+  },
+  "traits": [
+   "Good storage stability",
+   "Cercospora tolerance",
+   "High sugar yield"
+  ],
+  "agronomy": {
+   "maturity_days": 164,
+   "tolerances": [
+    "Cercospora",
+    "Rhizoctonia",
+    "Nematodes"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "North America",
+   "Scandinavia",
+   "Central Europe"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-005.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-01-14T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-006",
+  "variety_name": "KWS FORITA",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS FORITA - good storage stability for early sowing",
+   "description": "KWS FORITA is a sugarbeet variety launched in 2020. It combines rhizomania tolerance, low bolting risk and performs best in continental conditions."
+  },
+  "traits": [
+   "Nematode tolerance",
+   "Good storage stability"
+  ],
+  "agronomy": {
+   "maturity_days": 184,
+   "tolerances": [
+    "Rhizomania",
+    "Rhizoctonia"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "North America"
+  ],
+  "certifications": [
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-006.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-08-24T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2024,
+    "title": "Best Newcomer"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-SBT-007",
+  "variety_name": "KWS GALILO",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS GALILO - rhizomania tolerance for light soils",
+   "description": "KWS GALILO is a sugarbeet variety launched in 2025. It combines cercospora tolerance, good storage stability and performs best in northern conditions."
+  },
+  "traits": [
+   "Good storage stability",
+   "Rhizomania tolerance",
+   "Low bolting risk",
+   "Cercospora tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 181,
+   "tolerances": [
+    "Rhizoctonia"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "North America",
+   "Scandinavia"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-007.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-11-17T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2022,
+    "title": "Best Newcomer"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-SBT-008",
+  "variety_name": "KWS XANEX",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS XANEX - good storage stability for high-yield sites",
+   "description": "KWS XANEX is a sugarbeet variety launched in 2019. It combines nematode tolerance, rhizomania tolerance and performs best in northern conditions."
+  },
+  "traits": [
+   "Low bolting risk",
+   "Rhizomania tolerance",
+   "Cercospora tolerance",
+   "Nematode tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 196,
+   "tolerances": [
+    "Rhizoctonia"
+   ],
+   "pelleting": "Priming+"
+  },
+  "recommended_regions": [
+   "Central Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-008.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-10-22T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-009",
+  "variety_name": "KWS ROSILO",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS ROSILO - good storage stability for early sowing",
+   "description": "KWS ROSILO is a sugarbeet variety launched in 2025. It combines nematode tolerance, high sugar yield and performs best in maritime conditions."
+  },
+  "traits": [
+   "Nematode tolerance",
+   "Low bolting risk"
+  ],
+  "agronomy": {
+   "maturity_days": 170,
+   "tolerances": [
+    "Cercospora",
+    "Rhizomania"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-009.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-12-29T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2021,
+    "title": "Best Newcomer"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-SBT-010",
+  "variety_name": "KWS NORIUM",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS NORIUM - cercospora tolerance for heavy soils",
+   "description": "KWS NORIUM is a sugarbeet variety launched in 2017. It combines good storage stability, high sugar yield and performs best in northern conditions."
+  },
+  "traits": [
+   "High sugar yield",
+   "Good storage stability"
+  ],
+  "agronomy": {
+   "maturity_days": 168,
+   "tolerances": [
+    "Nematodes",
+    "Cercospora",
+    "Rhizomania"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "Eastern Europe",
+   "Western Europe"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-010.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-03-08T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2024,
+    "title": "Variety of the Year"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-SBT-011",
+  "variety_name": "KWS PRAORA",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS PRAORA - good storage stability for early sowing",
+   "description": "KWS PRAORA is a sugarbeet variety launched in 2019. It combines low bolting risk, rhizomania tolerance and performs best in maritime conditions."
+  },
+  "traits": [
+   "Rhizomania tolerance",
+   "Cercospora tolerance",
+   "Nematode tolerance",
+   "Good storage stability"
+  ],
+  "agronomy": {
+   "maturity_days": 196,
+   "tolerances": [
+    "Nematodes"
+   ],
+   "pelleting": "Priming+"
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "North America",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-011.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-09-27T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-012",
+  "variety_name": "KWS LUMORA",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS LUMORA - cercospora tolerance for high-yield sites",
+   "description": "KWS LUMORA is a sugarbeet variety launched in 2020. It combines cercospora tolerance, nematode tolerance and performs best in dry conditions."
+  },
+  "traits": [
+   "Rhizomania tolerance",
+   "High sugar yield",
+   "Nematode tolerance",
+   "Low bolting risk"
+  ],
+  "agronomy": {
+   "maturity_days": 163,
+   "tolerances": [
+    "Nematodes"
+   ],
+   "pelleting": "Priming+"
+  },
+  "recommended_regions": [
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-012.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-08-07T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-013",
+  "variety_name": "KWS WILYS",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS WILYS - cercospora tolerance for early sowing",
+   "description": "KWS WILYS is a sugarbeet variety launched in 2024. It combines low bolting risk, rhizomania tolerance and performs best in northern conditions."
+  },
+  "traits": [
+   "Low bolting risk",
+   "Rhizomania tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 190,
+   "tolerances": [
+    "Nematodes",
+    "Cercospora",
+    "Rhizomania"
+   ],
+   "pelleting": "Priming+"
+  },
+  "recommended_regions": [
+   "North America",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-013.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-09-21T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-014",
+  "variety_name": "KWS JUNYS",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS JUNYS - high sugar yield for high-yield sites",
+   "description": "KWS JUNYS is a sugarbeet variety launched in 2018. It combines cercospora tolerance, good storage stability and performs best in continental conditions."
+  },
+  "traits": [
+   "Good storage stability",
+   "Rhizomania tolerance",
+   "Low bolting risk",
+   "Cercospora tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 192,
+   "tolerances": [
+    "Rhizomania",
+    "Nematodes"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "Central Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-014.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-12-16T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-015",
+  "variety_name": "KWS SOLON",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS SOLON - low bolting risk for heavy soils",
+   "description": "KWS SOLON is a sugarbeet variety launched in 2021. It combines nematode tolerance, rhizomania tolerance and performs best in maritime conditions."
+  },
+  "traits": [
+   "Cercospora tolerance",
+   "Low bolting risk"
+  ],
+  "agronomy": {
+   "maturity_days": 166,
+   "tolerances": [
+    "Rhizoctonia",
+    "Nematodes"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "Western Europe",
+   "Scandinavia",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-015.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-03-09T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-016",
+  "variety_name": "KWS ULILO",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS ULILO - good storage stability for early sowing",
+   "description": "KWS ULILO is a sugarbeet variety launched in 2017. It combines rhizomania tolerance, low bolting risk and performs best in northern conditions."
+  },
+  "traits": [
+   "Nematode tolerance",
+   "Low bolting risk",
+   "Good storage stability",
+   "High sugar yield"
+  ],
+  "agronomy": {
+   "maturity_days": 192,
+   "tolerances": [
+    "Rhizomania",
+    "Rhizoctonia"
+   ],
+   "pelleting": "Priming+"
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "Eastern Europe",
+   "Western Europe"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-016.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-08-30T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2019,
+    "title": "Top Yield Trial Winner"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-SBT-017",
+  "variety_name": "KWS CELENT",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS CELENT - rhizomania tolerance for heavy soils",
+   "description": "KWS CELENT is a sugarbeet variety launched in 2019. It combines nematode tolerance, rhizomania tolerance and performs best in maritime conditions."
+  },
+  "traits": [
+   "Good storage stability",
+   "High sugar yield"
+  ],
+  "agronomy": {
+   "maturity_days": 184,
+   "tolerances": [
+    "Cercospora",
+    "Nematodes",
+    "Rhizomania"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "Western Europe"
+  ],
+  "certifications": [
+   "Organic approved",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-017.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-08-24T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-018",
+  "variety_name": "KWS CELANDO",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS CELANDO - nematode tolerance for light soils",
+   "description": "KWS CELANDO is a sugarbeet variety launched in 2021. It combines good storage stability, high sugar yield and performs best in dry conditions."
+  },
+  "traits": [
+   "Nematode tolerance",
+   "Low bolting risk",
+   "High sugar yield",
+   "Rhizomania tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 187,
+   "tolerances": [
+    "Nematodes"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "Western Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-018.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-04-27T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-019",
+  "variety_name": "KWS MARORA",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS MARORA - nematode tolerance for light soils",
+   "description": "KWS MARORA is a sugarbeet variety launched in 2018. It combines low bolting risk, rhizomania tolerance and performs best in northern conditions."
+  },
+  "traits": [
+   "High sugar yield",
+   "Good storage stability"
+  ],
+  "agronomy": {
+   "maturity_days": 178,
+   "tolerances": [
+    "Rhizomania",
+    "Rhizoctonia"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "North America",
+   "Central Europe",
+   "Scandinavia"
+  ],
+  "certifications": [
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-019.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-06-03T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-020",
+  "variety_name": "KWS QUINIDO",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS QUINIDO - high sugar yield for early sowing",
+   "description": "KWS QUINIDO is a sugarbeet variety launched in 2022. It combines cercospora tolerance, good storage stability and performs best in maritime conditions."
+  },
+  "traits": [
+   "Nematode tolerance",
+   "Rhizomania tolerance",
+   "High sugar yield",
+   "Low bolting risk"
+  ],
+  "agronomy": {
+   "maturity_days": 165,
+   "tolerances": [
+    "Rhizomania",
+    "Rhizoctonia"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "North America",
+   "Central Europe",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-020.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-07-06T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-021",
+  "variety_name": "KWS NOREUS",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS NOREUS - nematode tolerance for all sites",
+   "description": "KWS NOREUS is a sugarbeet variety launched in 2024. It combines cercospora tolerance, rhizomania tolerance and performs best in northern conditions."
+  },
+  "traits": [
+   "Good storage stability",
+   "High sugar yield"
+  ],
+  "agronomy": {
+   "maturity_days": 190,
+   "tolerances": [
+    "Rhizoctonia"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "North America"
+  ],
+  "certifications": [
+   "Organic approved",
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-021.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-11-20T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2020,
+    "title": "Variety of the Year"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-SBT-022",
+  "variety_name": "KWS PRAARO",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS PRAARO - high sugar yield for all sites",
+   "description": "KWS PRAARO is a sugarbeet variety launched in 2018. It combines low bolting risk, cercospora tolerance and performs best in maritime conditions."
+  },
+  "traits": [
+   "Low bolting risk",
+   "High sugar yield",
+   "Cercospora tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 192,
+   "tolerances": [
+    "Rhizoctonia",
+    "Nematodes",
+    "Cercospora"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "North America",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-022.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-12-01T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-SBT-023",
+  "variety_name": "KWS CELON",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS CELON - nematode tolerance for high-yield sites",
+   "description": "KWS CELON is a sugarbeet variety launched in 2019. It combines low bolting risk, rhizomania tolerance and performs best in northern conditions."
+  },
+  "traits": [
+   "Nematode tolerance",
+   "Good storage stability",
+   "Rhizomania tolerance",
+   "Low bolting risk"
+  ],
+  "agronomy": {
+   "maturity_days": 173,
+   "tolerances": [
+    "Cercospora"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "Eastern Europe",
+   "North America",
+   "Scandinavia"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-023.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-10-14T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2026,
+    "title": "Best Newcomer"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-SBT-024",
+  "variety_name": "KWS FORILO",
+  "crop_type": "Sugarbeet",
+  "marketing": {
+   "headline": "KWS FORILO - low bolting risk for early sowing",
+   "description": "KWS FORILO is a sugarbeet variety launched in 2018. It combines good storage stability, cercospora tolerance and performs best in continental conditions."
+  },
+  "traits": [
+   "Good storage stability",
+   "High sugar yield",
+   "Cercospora tolerance",
+   "Low bolting risk"
+  ],
+  "agronomy": {
+   "maturity_days": 164,
+   "tolerances": [
+    "Rhizomania",
+    "Rhizoctonia"
+   ],
+   "pelleting": "Standard"
+  },
+  "recommended_regions": [
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-sbt-024.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-01-18T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-001",
+  "variety_name": "KWS Orent",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Orent - yellow rust resistance for early sowing",
+   "description": "KWS Orent is a winter wheat variety launched in 2025. It combines good lodging resistance, early maturity and performs best in dry conditions."
+  },
+  "traits": [
+   "Yellow rust resistance",
+   "High protein (A-quality)",
+   "Early maturity",
+   "Septoria tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 274,
+   "quality_class": "A",
+   "seed_rate_kg_ha": 126
+  },
+  "recommended_regions": [
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-001.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-03-12T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-002",
+  "variety_name": "KWS Wilando",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Wilando - early maturity for heavy soils",
+   "description": "KWS Wilando is a winter wheat variety launched in 2020. It combines early maturity, yellow rust resistance and performs best in maritime conditions."
+  },
+  "traits": [
+   "High protein (A-quality)",
+   "Good lodging resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 280,
+   "quality_class": "E",
+   "seed_rate_kg_ha": 149
+  },
+  "recommended_regions": [
+   "Western Europe",
+   "Scandinavia",
+   "Central Europe"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-002.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-12-11T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-003",
+  "variety_name": "KWS Galando",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Galando - good lodging resistance for all sites",
+   "description": "KWS Galando is a winter wheat variety launched in 2022. It combines early maturity, high protein (a-quality) and performs best in dry conditions."
+  },
+  "traits": [
+   "Yellow rust resistance",
+   "High protein (A-quality)",
+   "Septoria tolerance",
+   "Early maturity"
+  ],
+  "agronomy": {
+   "maturity_days": 310,
+   "quality_class": "B",
+   "seed_rate_kg_ha": 184
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "Western Europe",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-003.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-12-20T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2022,
+    "title": "Top Yield Trial Winner"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-WWT-004",
+  "variety_name": "KWS Valano",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Valano - good lodging resistance for early sowing",
+   "description": "KWS Valano is a winter wheat variety launched in 2024. It combines septoria tolerance, yellow rust resistance and performs best in dry conditions."
+  },
+  "traits": [
+   "High protein (A-quality)",
+   "Good lodging resistance",
+   "Yellow rust resistance",
+   "Septoria tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 294,
+   "quality_class": "C",
+   "seed_rate_kg_ha": 149
+  },
+  "recommended_regions": [
+   "Eastern Europe",
+   "Central Europe",
+   "North America"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-004.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-03-07T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-005",
+  "variety_name": "KWS Quinaro",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Quinaro - septoria tolerance for heavy soils",
+   "description": "KWS Quinaro is a winter wheat variety launched in 2022. It combines yellow rust resistance, good lodging resistance and performs best in continental conditions."
+  },
+  "traits": [
+   "Good lodging resistance",
+   "High protein (A-quality)",
+   "Early maturity",
+   "Yellow rust resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 300,
+   "quality_class": "E",
+   "seed_rate_kg_ha": 150
+  },
+  "recommended_regions": [
+   "Eastern Europe",
+   "North America"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-005.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-12-09T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-006",
+  "variety_name": "KWS Xanita",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Xanita - early maturity for all sites",
+   "description": "KWS Xanita is a winter wheat variety launched in 2018. It combines high protein (a-quality), early maturity and performs best in northern conditions."
+  },
+  "traits": [
+   "Septoria tolerance",
+   "Yellow rust resistance",
+   "Good lodging resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 300,
+   "quality_class": "B",
+   "seed_rate_kg_ha": 160
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-006.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-12-25T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-007",
+  "variety_name": "KWS Emaro",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Emaro - high protein (a-quality) for high-yield sites",
+   "description": "KWS Emaro is a winter wheat variety launched in 2018. It combines septoria tolerance, high protein (a-quality) and performs best in dry conditions."
+  },
+  "traits": [
+   "Septoria tolerance",
+   "High protein (A-quality)",
+   "Yellow rust resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 282,
+   "quality_class": "C",
+   "seed_rate_kg_ha": 138
+  },
+  "recommended_regions": [
+   "North America",
+   "Eastern Europe",
+   "Central Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-007.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-06-20T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-008",
+  "variety_name": "KWS Lumita",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Lumita - high protein (a-quality) for high-yield sites",
+   "description": "KWS Lumita is a winter wheat variety launched in 2019. It combines high protein (a-quality), yellow rust resistance and performs best in maritime conditions."
+  },
+  "traits": [
+   "High protein (A-quality)",
+   "Septoria tolerance",
+   "Good lodging resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 290,
+   "quality_class": "C",
+   "seed_rate_kg_ha": 189
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "North America"
+  ],
+  "certifications": [
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-008.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-02-22T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2023,
+    "title": "Variety of the Year"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-WWT-009",
+  "variety_name": "KWS Ulent",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Ulent - early maturity for all sites",
+   "description": "KWS Ulent is a winter wheat variety launched in 2017. It combines high protein (a-quality), early maturity and performs best in maritime conditions."
+  },
+  "traits": [
+   "Septoria tolerance",
+   "High protein (A-quality)",
+   "Early maturity"
+  ],
+  "agronomy": {
+   "maturity_days": 298,
+   "quality_class": "B",
+   "seed_rate_kg_ha": 171
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "North America"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-009.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-12-21T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2020,
+    "title": "Top Yield Trial Winner"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-WWT-010",
+  "variety_name": "KWS Foron",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Foron - high protein (a-quality) for all sites",
+   "description": "KWS Foron is a winter wheat variety launched in 2019. It combines septoria tolerance, early maturity and performs best in maritime conditions."
+  },
+  "traits": [
+   "Yellow rust resistance",
+   "Good lodging resistance",
+   "High protein (A-quality)"
+  ],
+  "agronomy": {
+   "maturity_days": 310,
+   "quality_class": "A",
+   "seed_rate_kg_ha": 127
+  },
+  "recommended_regions": [
+   "North America",
+   "Central Europe"
+  ],
+  "certifications": [
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-010.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-08-25T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-011",
+  "variety_name": "KWS Ulano",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Ulano - high protein (a-quality) for light soils",
+   "description": "KWS Ulano is a winter wheat variety launched in 2016. It combines yellow rust resistance, septoria tolerance and performs best in dry conditions."
+  },
+  "traits": [
+   "High protein (A-quality)",
+   "Early maturity"
+  ],
+  "agronomy": {
+   "maturity_days": 301,
+   "quality_class": "B",
+   "seed_rate_kg_ha": 178
+  },
+  "recommended_regions": [
+   "North America",
+   "Western Europe",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-011.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-06-03T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-012",
+  "variety_name": "KWS Braano",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Braano - good lodging resistance for high-yield sites",
+   "description": "KWS Braano is a winter wheat variety launched in 2017. It combines septoria tolerance, good lodging resistance and performs best in continental conditions."
+  },
+  "traits": [
+   "Good lodging resistance",
+   "Yellow rust resistance",
+   "High protein (A-quality)"
+  ],
+  "agronomy": {
+   "maturity_days": 300,
+   "quality_class": "B",
+   "seed_rate_kg_ha": 139
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "Western Europe",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-012.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-12-17T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-013",
+  "variety_name": "KWS Forando",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Forando - high protein (a-quality) for all sites",
+   "description": "KWS Forando is a winter wheat variety launched in 2018. It combines early maturity, septoria tolerance and performs best in northern conditions."
+  },
+  "traits": [
+   "Septoria tolerance",
+   "Good lodging resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 289,
+   "quality_class": "B",
+   "seed_rate_kg_ha": 137
+  },
+  "recommended_regions": [
+   "Western Europe",
+   "Central Europe"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-013.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-02-06T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2023,
+    "title": "Best Newcomer"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-WWT-014",
+  "variety_name": "KWS Mararo",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Mararo - yellow rust resistance for high-yield sites",
+   "description": "KWS Mararo is a winter wheat variety launched in 2025. It combines high protein (a-quality), yellow rust resistance and performs best in northern conditions."
+  },
+  "traits": [
+   "Early maturity",
+   "Good lodging resistance",
+   "Yellow rust resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 283,
+   "quality_class": "B",
+   "seed_rate_kg_ha": 178
+  },
+  "recommended_regions": [
+   "Western Europe",
+   "Central Europe",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-014.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-07-11T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-015",
+  "variety_name": "KWS Wililo",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Wililo - septoria tolerance for early sowing",
+   "description": "KWS Wililo is a winter wheat variety launched in 2016. It combines good lodging resistance, early maturity and performs best in continental conditions."
+  },
+  "traits": [
+   "Early maturity",
+   "Yellow rust resistance",
+   "Good lodging resistance",
+   "High protein (A-quality)"
+  ],
+  "agronomy": {
+   "maturity_days": 294,
+   "quality_class": "E",
+   "seed_rate_kg_ha": 177
+  },
+  "recommended_regions": [
+   "Western Europe",
+   "North America"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-015.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-09-22T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-016",
+  "variety_name": "KWS Lumilo",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Lumilo - high protein (a-quality) for heavy soils",
+   "description": "KWS Lumilo is a winter wheat variety launched in 2023. It combines yellow rust resistance, septoria tolerance and performs best in northern conditions."
+  },
+  "traits": [
+   "Early maturity",
+   "Yellow rust resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 270,
+   "quality_class": "E",
+   "seed_rate_kg_ha": 150
+  },
+  "recommended_regions": [
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-016.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-03-20T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2025,
+    "title": "Variety of the Year"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-WWT-017",
+  "variety_name": "KWS Orys",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Orys - septoria tolerance for all sites",
+   "description": "KWS Orys is a winter wheat variety launched in 2024. It combines high protein (a-quality), yellow rust resistance and performs best in continental conditions."
+  },
+  "traits": [
+   "High protein (A-quality)",
+   "Yellow rust resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 273,
+   "quality_class": "A",
+   "seed_rate_kg_ha": 143
+  },
+  "recommended_regions": [
+   "Eastern Europe",
+   "North America"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-017.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-03-16T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-018",
+  "variety_name": "KWS Norent",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Norent - septoria tolerance for all sites",
+   "description": "KWS Norent is a winter wheat variety launched in 2025. It combines early maturity, septoria tolerance and performs best in dry conditions."
+  },
+  "traits": [
+   "Good lodging resistance",
+   "Early maturity",
+   "Yellow rust resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 277,
+   "quality_class": "A",
+   "seed_rate_kg_ha": 145
+  },
+  "recommended_regions": [
+   "Central Europe"
+  ],
+  "certifications": [
+   "Organic approved",
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-018.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-11-17T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-019",
+  "variety_name": "KWS Xanora",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Xanora - yellow rust resistance for all sites",
+   "description": "KWS Xanora is a winter wheat variety launched in 2018. It combines septoria tolerance, yellow rust resistance and performs best in dry conditions."
+  },
+  "traits": [
+   "High protein (A-quality)",
+   "Early maturity",
+   "Good lodging resistance",
+   "Septoria tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 291,
+   "quality_class": "C",
+   "seed_rate_kg_ha": 189
+  },
+  "recommended_regions": [
+   "Scandinavia"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-019.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-01-26T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-020",
+  "variety_name": "KWS Forido",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Forido - high protein (a-quality) for light soils",
+   "description": "KWS Forido is a winter wheat variety launched in 2015. It combines high protein (a-quality), early maturity and performs best in maritime conditions."
+  },
+  "traits": [
+   "High protein (A-quality)",
+   "Early maturity",
+   "Yellow rust resistance",
+   "Good lodging resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 295,
+   "quality_class": "A",
+   "seed_rate_kg_ha": 175
+  },
+  "recommended_regions": [
+   "Eastern Europe",
+   "North America"
+  ],
+  "certifications": [
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-020.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-11-05T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-021",
+  "variety_name": "KWS Valon",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Valon - early maturity for all sites",
+   "description": "KWS Valon is a winter wheat variety launched in 2017. It combines septoria tolerance, yellow rust resistance and performs best in continental conditions."
+  },
+  "traits": [
+   "Early maturity",
+   "High protein (A-quality)"
+  ],
+  "agronomy": {
+   "maturity_days": 296,
+   "quality_class": "E",
+   "seed_rate_kg_ha": 140
+  },
+  "recommended_regions": [
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-021.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-06-08T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-WWT-022",
+  "variety_name": "KWS Junent",
+  "crop_type": "Winter Wheat",
+  "marketing": {
+   "headline": "KWS Junent - septoria tolerance for heavy soils",
+   "description": "KWS Junent is a winter wheat variety launched in 2017. It combines early maturity, high protein (a-quality) and performs best in northern conditions."
+  },
+  "traits": [
+   "Septoria tolerance",
+   "Early maturity",
+   "Yellow rust resistance",
+   "High protein (A-quality)"
+  ],
+  "agronomy": {
+   "maturity_days": 277,
+   "quality_class": "C",
+   "seed_rate_kg_ha": 126
+  },
+  "recommended_regions": [
+   "Western Europe"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-wwt-022.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-10-26T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-OSR-001",
+  "variety_name": "KWS Noraro",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Noraro - tuyv resistance for early sowing",
+   "description": "KWS Noraro is a oilseed rape variety launched in 2026. It combines tuyv resistance, vigorous autumn growth and performs best in maritime conditions."
+  },
+  "traits": [
+   "Pod shatter resistance",
+   "High oil content"
+  ],
+  "agronomy": {
+   "maturity_days": 290,
+   "hybrid": true,
+   "sowing_window": "Early",
+   "seed_rate_seeds_m2": 40
+  },
+  "recommended_regions": [
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-001.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-06-02T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-OSR-002",
+  "variety_name": "KWS Galaro",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Galaro - clubroot resistance for early sowing",
+   "description": "KWS Galaro is a oilseed rape variety launched in 2025. It combines vigorous autumn growth, pod shatter resistance and performs best in dry conditions."
+  },
+  "traits": [
+   "High oil content",
+   "TuYV resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 300,
+   "hybrid": true,
+   "sowing_window": "Early",
+   "seed_rate_seeds_m2": 45
+  },
+  "recommended_regions": [
+   "North America",
+   "Central Europe"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-002.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-09-01T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-OSR-003",
+  "variety_name": "KWS Braando",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Braando - high oil content for all sites",
+   "description": "KWS Braando is a oilseed rape variety launched in 2021. It combines pod shatter resistance, clubroot resistance and performs best in dry conditions."
+  },
+  "traits": [
+   "Vigorous autumn growth",
+   "High oil content",
+   "Pod shatter resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 292,
+   "hybrid": true,
+   "sowing_window": "Normal",
+   "seed_rate_seeds_m2": 40
+  },
+  "recommended_regions": [
+   "Scandinavia"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-003.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-07-08T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-OSR-004",
+  "variety_name": "KWS Keleus",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Keleus - vigorous autumn growth for high-yield sites",
+   "description": "KWS Keleus is a oilseed rape variety launched in 2018. It combines pod shatter resistance, high oil content and performs best in dry conditions."
+  },
+  "traits": [
+   "Vigorous autumn growth",
+   "Clubroot resistance",
+   "High oil content"
+  ],
+  "agronomy": {
+   "maturity_days": 294,
+   "hybrid": true,
+   "sowing_window": "Late",
+   "seed_rate_seeds_m2": 45
+  },
+  "recommended_regions": [
+   "Western Europe",
+   "Scandinavia",
+   "North America"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-004.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-01-01T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2022,
+    "title": "Top Yield Trial Winner"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-OSR-005",
+  "variety_name": "KWS Alora",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Alora - pod shatter resistance for high-yield sites",
+   "description": "KWS Alora is a oilseed rape variety launched in 2018. It combines clubroot resistance, high oil content and performs best in northern conditions."
+  },
+  "traits": [
+   "High oil content",
+   "TuYV resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 306,
+   "hybrid": true,
+   "sowing_window": "Early",
+   "seed_rate_seeds_m2": 40
+  },
+  "recommended_regions": [
+   "Central Europe"
+  ],
+  "certifications": [
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-005.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-10-16T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-OSR-006",
+  "variety_name": "KWS Rosina",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Rosina - pod shatter resistance for high-yield sites",
+   "description": "KWS Rosina is a oilseed rape variety launched in 2020. It combines tuyv resistance, high oil content and performs best in maritime conditions."
+  },
+  "traits": [
+   "High oil content",
+   "TuYV resistance",
+   "Clubroot resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 321,
+   "hybrid": true,
+   "sowing_window": "Early",
+   "seed_rate_seeds_m2": 45
+  },
+  "recommended_regions": [
+   "Western Europe"
+  ],
+  "certifications": [
+   "Organic approved",
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-006.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-10-31T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2020,
+    "title": "Top Yield Trial Winner"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-OSR-007",
+  "variety_name": "KWS Torium",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Torium - high oil content for all sites",
+   "description": "KWS Torium is a oilseed rape variety launched in 2015. It combines tuyv resistance, pod shatter resistance and performs best in northern conditions."
+  },
+  "traits": [
+   "Vigorous autumn growth",
+   "TuYV resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 317,
+   "hybrid": true,
+   "sowing_window": "Normal",
+   "seed_rate_seeds_m2": 40
+  },
+  "recommended_regions": [
+   "Central Europe"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-007.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-05-10T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2020,
+    "title": "Variety of the Year"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-OSR-008",
+  "variety_name": "KWS Alido",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Alido - tuyv resistance for high-yield sites",
+   "description": "KWS Alido is a oilseed rape variety launched in 2018. It combines high oil content, vigorous autumn growth and performs best in maritime conditions."
+  },
+  "traits": [
+   "TuYV resistance",
+   "Pod shatter resistance",
+   "Clubroot resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 299,
+   "hybrid": true,
+   "sowing_window": "Late",
+   "seed_rate_seeds_m2": 45
+  },
+  "recommended_regions": [
+   "Eastern Europe",
+   "Central Europe",
+   "Western Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-008.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-10-03T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-OSR-009",
+  "variety_name": "KWS Wilano",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Wilano - high oil content for heavy soils",
+   "description": "KWS Wilano is a oilseed rape variety launched in 2021. It combines pod shatter resistance, clubroot resistance and performs best in northern conditions."
+  },
+  "traits": [
+   "Vigorous autumn growth",
+   "High oil content",
+   "Pod shatter resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 302,
+   "hybrid": true,
+   "sowing_window": "Normal",
+   "seed_rate_seeds_m2": 40
+  },
+  "recommended_regions": [
+   "Scandinavia"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-009.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-09-23T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2020,
+    "title": "Variety of the Year"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-OSR-010",
+  "variety_name": "KWS Alaro",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Alaro - high oil content for light soils",
+   "description": "KWS Alaro is a oilseed rape variety launched in 2018. It combines vigorous autumn growth, high oil content and performs best in dry conditions."
+  },
+  "traits": [
+   "Pod shatter resistance",
+   "TuYV resistance",
+   "High oil content"
+  ],
+  "agronomy": {
+   "maturity_days": 292,
+   "hybrid": true,
+   "sowing_window": "Late",
+   "seed_rate_seeds_m2": 40
+  },
+  "recommended_regions": [
+   "Eastern Europe",
+   "North America",
+   "Central Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-010.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-08-12T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-OSR-011",
+  "variety_name": "KWS Marano",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Marano - tuyv resistance for all sites",
+   "description": "KWS Marano is a oilseed rape variety launched in 2025. It combines tuyv resistance, pod shatter resistance and performs best in maritime conditions."
+  },
+  "traits": [
+   "High oil content",
+   "Vigorous autumn growth",
+   "Clubroot resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 308,
+   "hybrid": true,
+   "sowing_window": "Normal",
+   "seed_rate_seeds_m2": 50
+  },
+  "recommended_regions": [
+   "Western Europe",
+   "Central Europe",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-011.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-09-19T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-OSR-012",
+  "variety_name": "KWS Delando",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Delando - tuyv resistance for heavy soils",
+   "description": "KWS Delando is a oilseed rape variety launched in 2016. It combines pod shatter resistance, high oil content and performs best in maritime conditions."
+  },
+  "traits": [
+   "Pod shatter resistance",
+   "TuYV resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 305,
+   "hybrid": true,
+   "sowing_window": "Early",
+   "seed_rate_seeds_m2": 45
+  },
+  "recommended_regions": [
+   "Western Europe",
+   "Scandinavia"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-012.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-12-02T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-OSR-013",
+  "variety_name": "KWS Xanys",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Xanys - high oil content for heavy soils",
+   "description": "KWS Xanys is a oilseed rape variety launched in 2019. It combines clubroot resistance, tuyv resistance and performs best in continental conditions."
+  },
+  "traits": [
+   "Pod shatter resistance",
+   "Clubroot resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 321,
+   "hybrid": true,
+   "sowing_window": "Normal",
+   "seed_rate_seeds_m2": 35
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "Western Europe",
+   "Central Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-013.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-07-14T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-OSR-014",
+  "variety_name": "KWS Zelita",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Zelita - tuyv resistance for light soils",
+   "description": "KWS Zelita is a oilseed rape variety launched in 2016. It combines vigorous autumn growth, pod shatter resistance and performs best in dry conditions."
+  },
+  "traits": [
+   "Pod shatter resistance",
+   "High oil content",
+   "Vigorous autumn growth"
+  ],
+  "agronomy": {
+   "maturity_days": 327,
+   "hybrid": true,
+   "sowing_window": "Early",
+   "seed_rate_seeds_m2": 40
+  },
+  "recommended_regions": [
+   "Scandinavia"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-014.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-02-16T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2021,
+    "title": "Best Newcomer"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-OSR-015",
+  "variety_name": "KWS Quinon",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Quinon - clubroot resistance for heavy soils",
+   "description": "KWS Quinon is a oilseed rape variety launched in 2016. It combines tuyv resistance, vigorous autumn growth and performs best in continental conditions."
+  },
+  "traits": [
+   "TuYV resistance",
+   "Clubroot resistance",
+   "Pod shatter resistance",
+   "Vigorous autumn growth"
+  ],
+  "agronomy": {
+   "maturity_days": 327,
+   "hybrid": true,
+   "sowing_window": "Early",
+   "seed_rate_seeds_m2": 50
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "North America"
+  ],
+  "certifications": [
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-015.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-01-02T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-OSR-016",
+  "variety_name": "KWS Zelon",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Zelon - clubroot resistance for light soils",
+   "description": "KWS Zelon is a oilseed rape variety launched in 2016. It combines high oil content, tuyv resistance and performs best in dry conditions."
+  },
+  "traits": [
+   "Pod shatter resistance",
+   "Vigorous autumn growth",
+   "Clubroot resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 295,
+   "hybrid": true,
+   "sowing_window": "Normal",
+   "seed_rate_seeds_m2": 40
+  },
+  "recommended_regions": [
+   "Western Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-016.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-02-23T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-OSR-017",
+  "variety_name": "KWS Toreus",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Toreus - vigorous autumn growth for light soils",
+   "description": "KWS Toreus is a oilseed rape variety launched in 2016. It combines clubroot resistance, vigorous autumn growth and performs best in continental conditions."
+  },
+  "traits": [
+   "High oil content",
+   "Pod shatter resistance",
+   "Clubroot resistance"
+  ],
+  "agronomy": {
+   "maturity_days": 327,
+   "hybrid": true,
+   "sowing_window": "Normal",
+   "seed_rate_seeds_m2": 50
+  },
+  "recommended_regions": [
+   "Scandinavia"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-017.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-01-30T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-OSR-018",
+  "variety_name": "KWS Ixando",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Ixando - pod shatter resistance for heavy soils",
+   "description": "KWS Ixando is a oilseed rape variety launched in 2019. It combines vigorous autumn growth, clubroot resistance and performs best in maritime conditions."
+  },
+  "traits": [
+   "Clubroot resistance",
+   "Vigorous autumn growth",
+   "High oil content"
+  ],
+  "agronomy": {
+   "maturity_days": 293,
+   "hybrid": true,
+   "sowing_window": "Normal",
+   "seed_rate_seeds_m2": 35
+  },
+  "recommended_regions": [
+   "Scandinavia"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-018.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-11-03T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-OSR-019",
+  "variety_name": "KWS Xanano",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Xanano - high oil content for light soils",
+   "description": "KWS Xanano is a oilseed rape variety launched in 2024. It combines pod shatter resistance, tuyv resistance and performs best in maritime conditions."
+  },
+  "traits": [
+   "High oil content",
+   "TuYV resistance",
+   "Vigorous autumn growth"
+  ],
+  "agronomy": {
+   "maturity_days": 315,
+   "hybrid": true,
+   "sowing_window": "Late",
+   "seed_rate_seeds_m2": 45
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "North America",
+   "Scandinavia"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-019.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-08-15T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-OSR-020",
+  "variety_name": "KWS Kelina",
+  "crop_type": "Oilseed Rape",
+  "marketing": {
+   "headline": "KWS Kelina - vigorous autumn growth for early sowing",
+   "description": "KWS Kelina is a oilseed rape variety launched in 2023. It combines tuyv resistance, high oil content and performs best in maritime conditions."
+  },
+  "traits": [
+   "Pod shatter resistance",
+   "Clubroot resistance",
+   "High oil content"
+  ],
+  "agronomy": {
+   "maturity_days": 314,
+   "hybrid": true,
+   "sowing_window": "Normal",
+   "seed_rate_seeds_m2": 40
+  },
+  "recommended_regions": [
+   "Western Europe",
+   "Eastern Europe",
+   "Central Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-osr-020.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-05-21T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2020,
+    "title": "Top Yield Trial Winner"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-RYE-001",
+  "variety_name": "KWS Quineus",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Quineus - ergot tolerance (pollenplus) for high-yield sites",
+   "description": "KWS Quineus is a rye variety launched in 2017. It combines hybrid vigour, low input suitability and performs best in dry conditions."
+  },
+  "traits": [
+   "Hybrid vigour",
+   "Low input suitability",
+   "Ergot tolerance (PollenPlus)",
+   "Good winter hardiness"
+  ],
+  "agronomy": {
+   "maturity_days": 286,
+   "hybrid": true,
+   "pollenplus": true
+  },
+  "recommended_regions": [
+   "North America",
+   "Central Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-001.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-05-11T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-RYE-002",
+  "variety_name": "KWS Braora",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Braora - low input suitability for all sites",
+   "description": "KWS Braora is a rye variety launched in 2018. It combines ergot tolerance (pollenplus), low input suitability and performs best in continental conditions."
+  },
+  "traits": [
+   "Hybrid vigour",
+   "Ergot tolerance (PollenPlus)",
+   "Low input suitability",
+   "Good winter hardiness"
+  ],
+  "agronomy": {
+   "maturity_days": 282,
+   "hybrid": true,
+   "pollenplus": false
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "Scandinavia"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-002.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-11-04T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-RYE-003",
+  "variety_name": "KWS Quinent",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Quinent - good winter hardiness for high-yield sites",
+   "description": "KWS Quinent is a rye variety launched in 2021. It combines hybrid vigour, low input suitability and performs best in dry conditions."
+  },
+  "traits": [
+   "Low input suitability",
+   "Ergot tolerance (PollenPlus)",
+   "Hybrid vigour",
+   "Good winter hardiness"
+  ],
+  "agronomy": {
+   "maturity_days": 295,
+   "hybrid": true,
+   "pollenplus": true
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "North America"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-003.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-11-01T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-RYE-004",
+  "variety_name": "KWS Zelium",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Zelium - hybrid vigour for heavy soils",
+   "description": "KWS Zelium is a rye variety launched in 2020. It combines ergot tolerance (pollenplus), hybrid vigour and performs best in maritime conditions."
+  },
+  "traits": [
+   "Low input suitability",
+   "Hybrid vigour"
+  ],
+  "agronomy": {
+   "maturity_days": 299,
+   "hybrid": true,
+   "pollenplus": true
+  },
+  "recommended_regions": [
+   "Eastern Europe",
+   "Central Europe",
+   "Scandinavia"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-004.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-02-05T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2020,
+    "title": "Top Yield Trial Winner"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-RYE-005",
+  "variety_name": "KWS Quinex",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Quinex - low input suitability for light soils",
+   "description": "KWS Quinex is a rye variety launched in 2021. It combines ergot tolerance (pollenplus), good winter hardiness and performs best in continental conditions."
+  },
+  "traits": [
+   "Ergot tolerance (PollenPlus)",
+   "Good winter hardiness"
+  ],
+  "agronomy": {
+   "maturity_days": 301,
+   "hybrid": true,
+   "pollenplus": true
+  },
+  "recommended_regions": [
+   "Western Europe",
+   "North America"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-005.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-11-04T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-RYE-006",
+  "variety_name": "KWS Helium",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Helium - ergot tolerance (pollenplus) for heavy soils",
+   "description": "KWS Helium is a rye variety launched in 2026. It combines low input suitability, hybrid vigour and performs best in continental conditions."
+  },
+  "traits": [
+   "Hybrid vigour",
+   "Good winter hardiness"
+  ],
+  "agronomy": {
+   "maturity_days": 300,
+   "hybrid": true,
+   "pollenplus": true
+  },
+  "recommended_regions": [
+   "Scandinavia"
+  ],
+  "certifications": [
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-006.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-02-06T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-RYE-007",
+  "variety_name": "KWS Torys",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Torys - low input suitability for light soils",
+   "description": "KWS Torys is a rye variety launched in 2015. It combines good winter hardiness, ergot tolerance (pollenplus) and performs best in northern conditions."
+  },
+  "traits": [
+   "Ergot tolerance (PollenPlus)",
+   "Hybrid vigour",
+   "Good winter hardiness"
+  ],
+  "agronomy": {
+   "maturity_days": 287,
+   "hybrid": true,
+   "pollenplus": true
+  },
+  "recommended_regions": [
+   "Western Europe",
+   "North America"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-007.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-08-24T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-RYE-008",
+  "variety_name": "KWS Norano",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Norano - ergot tolerance (pollenplus) for heavy soils",
+   "description": "KWS Norano is a rye variety launched in 2016. It combines hybrid vigour, low input suitability and performs best in dry conditions."
+  },
+  "traits": [
+   "Good winter hardiness",
+   "Low input suitability"
+  ],
+  "agronomy": {
+   "maturity_days": 310,
+   "hybrid": true,
+   "pollenplus": true
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-008.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-12-12T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-RYE-009",
+  "variety_name": "KWS Alilo",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Alilo - good winter hardiness for early sowing",
+   "description": "KWS Alilo is a rye variety launched in 2026. It combines hybrid vigour, low input suitability and performs best in dry conditions."
+  },
+  "traits": [
+   "Good winter hardiness",
+   "Low input suitability",
+   "Ergot tolerance (PollenPlus)"
+  ],
+  "agronomy": {
+   "maturity_days": 303,
+   "hybrid": true,
+   "pollenplus": true
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "Central Europe",
+   "Western Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-009.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2025-11-29T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-RYE-010",
+  "variety_name": "KWS Solido",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Solido - good winter hardiness for early sowing",
+   "description": "KWS Solido is a rye variety launched in 2019. It combines good winter hardiness, hybrid vigour and performs best in dry conditions."
+  },
+  "traits": [
+   "Ergot tolerance (PollenPlus)",
+   "Low input suitability"
+  ],
+  "agronomy": {
+   "maturity_days": 288,
+   "hybrid": true,
+   "pollenplus": false
+  },
+  "recommended_regions": [
+   "North America"
+  ],
+  "certifications": [
+   "USDA PVP",
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-010.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-03-16T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2025,
+    "title": "Variety of the Year"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-RYE-011",
+  "variety_name": "KWS Praido",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Praido - low input suitability for heavy soils",
+   "description": "KWS Praido is a rye variety launched in 2022. It combines hybrid vigour, good winter hardiness and performs best in maritime conditions."
+  },
+  "traits": [
+   "Good winter hardiness",
+   "Ergot tolerance (PollenPlus)",
+   "Low input suitability",
+   "Hybrid vigour"
+  ],
+  "agronomy": {
+   "maturity_days": 307,
+   "hybrid": true,
+   "pollenplus": true
+  },
+  "recommended_regions": [
+   "North America"
+  ],
+  "certifications": [
+   "OECD Seed Scheme",
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-011.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-11-16T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-RYE-012",
+  "variety_name": "KWS Norina",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Norina - ergot tolerance (pollenplus) for all sites",
+   "description": "KWS Norina is a rye variety launched in 2016. It combines good winter hardiness, hybrid vigour and performs best in dry conditions."
+  },
+  "traits": [
+   "Hybrid vigour",
+   "Ergot tolerance (PollenPlus)",
+   "Low input suitability"
+  ],
+  "agronomy": {
+   "maturity_days": 300,
+   "hybrid": true,
+   "pollenplus": true
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "North America"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-012.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-06-17T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-RYE-013",
+  "variety_name": "KWS Solita",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Solita - ergot tolerance (pollenplus) for all sites",
+   "description": "KWS Solita is a rye variety launched in 2023. It combines ergot tolerance (pollenplus), low input suitability and performs best in northern conditions."
+  },
+  "traits": [
+   "Low input suitability",
+   "Hybrid vigour",
+   "Ergot tolerance (PollenPlus)"
+  ],
+  "agronomy": {
+   "maturity_days": 286,
+   "hybrid": true,
+   "pollenplus": true
+  },
+  "recommended_regions": [
+   "Scandinavia"
+  ],
+  "certifications": [
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-013.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-03-23T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-RYE-014",
+  "variety_name": "KWS Xanon",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Xanon - ergot tolerance (pollenplus) for heavy soils",
+   "description": "KWS Xanon is a rye variety launched in 2016. It combines low input suitability, good winter hardiness and performs best in dry conditions."
+  },
+  "traits": [
+   "Ergot tolerance (PollenPlus)",
+   "Good winter hardiness"
+  ],
+  "agronomy": {
+   "maturity_days": 295,
+   "hybrid": true,
+   "pollenplus": true
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "Western Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-014.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-09-24T09:00:00Z"
+  },
+  "awards": [
+   {
+    "year": 2023,
+    "title": "Variety of the Year"
+   }
+  ]
+ },
+ {
+  "variety_code": "KWS-RYE-015",
+  "variety_name": "KWS Junina",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Junina - low input suitability for high-yield sites",
+   "description": "KWS Junina is a rye variety launched in 2016. It combines low input suitability, ergot tolerance (pollenplus) and performs best in dry conditions."
+  },
+  "traits": [
+   "Hybrid vigour",
+   "Ergot tolerance (PollenPlus)",
+   "Good winter hardiness",
+   "Low input suitability"
+  ],
+  "agronomy": {
+   "maturity_days": 307,
+   "hybrid": true,
+   "pollenplus": true
+  },
+  "recommended_regions": [
+   "Central Europe"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-015.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-03-22T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-RYE-016",
+  "variety_name": "KWS Uleus",
+  "crop_type": "Rye",
+  "marketing": {
+   "headline": "KWS Uleus - good winter hardiness for early sowing",
+   "description": "KWS Uleus is a rye variety launched in 2019. It combines ergot tolerance (pollenplus), low input suitability and performs best in northern conditions."
+  },
+  "traits": [
+   "Hybrid vigour",
+   "Good winter hardiness",
+   "Low input suitability",
+   "Ergot tolerance (PollenPlus)"
+  ],
+  "agronomy": {
+   "maturity_days": 310,
+   "hybrid": true,
+   "pollenplus": false
+  },
+  "recommended_regions": [
+   "North America",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-rye-016.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-06-12T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-BRL-001",
+  "variety_name": "KWS Norilo",
+  "crop_type": "Barley",
+  "marketing": {
+   "headline": "KWS Norilo - short straw for heavy soils",
+   "description": "KWS Norilo is a barley variety launched in 2024. It combines short straw, net blotch tolerance and performs best in northern conditions."
+  },
+  "traits": [
+   "Short straw",
+   "High hectolitre weight",
+   "Net blotch tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 111,
+   "quality_class": "C",
+   "seed_rate_kg_ha": 156
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "Scandinavia"
+  ],
+  "certifications": [
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-brl-001.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-01-16T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-BRL-002",
+  "variety_name": "KWS Foraro",
+  "crop_type": "Barley",
+  "marketing": {
+   "headline": "KWS Foraro - net blotch tolerance for all sites",
+   "description": "KWS Foraro is a barley variety launched in 2021. It combines malting quality, net blotch tolerance and performs best in continental conditions."
+  },
+  "traits": [
+   "High hectolitre weight",
+   "Malting quality",
+   "Short straw"
+  ],
+  "agronomy": {
+   "maturity_days": 237,
+   "quality_class": "A",
+   "seed_rate_kg_ha": 128
+  },
+  "recommended_regions": [
+   "North America"
+  ],
+  "certifications": [
+   "Organic approved",
+   "USDA PVP"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-brl-002.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-03-16T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-BRL-003",
+  "variety_name": "KWS Solaro",
+  "crop_type": "Barley",
+  "marketing": {
+   "headline": "KWS Solaro - high hectolitre weight for high-yield sites",
+   "description": "KWS Solaro is a barley variety launched in 2019. It combines high hectolitre weight, net blotch tolerance and performs best in maritime conditions."
+  },
+  "traits": [
+   "High hectolitre weight",
+   "Net blotch tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 135,
+   "quality_class": "C",
+   "seed_rate_kg_ha": 140
+  },
+  "recommended_regions": [
+   "Western Europe"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-brl-003.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-05-23T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-BRL-004",
+  "variety_name": "KWS Orando",
+  "crop_type": "Barley",
+  "marketing": {
+   "headline": "KWS Orando - net blotch tolerance for light soils",
+   "description": "KWS Orando is a barley variety launched in 2026. It combines short straw, malting quality and performs best in maritime conditions."
+  },
+  "traits": [
+   "Malting quality",
+   "Net blotch tolerance",
+   "High hectolitre weight"
+  ],
+  "agronomy": {
+   "maturity_days": 103,
+   "quality_class": "A",
+   "seed_rate_kg_ha": 122
+  },
+  "recommended_regions": [
+   "North America",
+   "Scandinavia"
+  ],
+  "certifications": [
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-brl-004.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-06-04T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-BRL-005",
+  "variety_name": "KWS Toron",
+  "crop_type": "Barley",
+  "marketing": {
+   "headline": "KWS Toron - net blotch tolerance for high-yield sites",
+   "description": "KWS Toron is a barley variety launched in 2023. It combines net blotch tolerance, malting quality and performs best in dry conditions."
+  },
+  "traits": [
+   "Short straw",
+   "Malting quality"
+  ],
+  "agronomy": {
+   "maturity_days": 102,
+   "quality_class": "B",
+   "seed_rate_kg_ha": 125
+  },
+  "recommended_regions": [
+   "North America",
+   "Scandinavia"
+  ],
+  "certifications": [
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-brl-005.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-10-21T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-BRL-006",
+  "variety_name": "KWS Praeus",
+  "crop_type": "Barley",
+  "marketing": {
+   "headline": "KWS Praeus - malting quality for light soils",
+   "description": "KWS Praeus is a barley variety launched in 2017. It combines high hectolitre weight, short straw and performs best in northern conditions."
+  },
+  "traits": [
+   "Net blotch tolerance",
+   "Malting quality",
+   "High hectolitre weight",
+   "Short straw"
+  ],
+  "agronomy": {
+   "maturity_days": 216,
+   "quality_class": "B",
+   "seed_rate_kg_ha": 172
+  },
+  "recommended_regions": [
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-brl-006.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-02-14T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-BRL-007",
+  "variety_name": "KWS Kelon",
+  "crop_type": "Barley",
+  "marketing": {
+   "headline": "KWS Kelon - short straw for early sowing",
+   "description": "KWS Kelon is a barley variety launched in 2019. It combines net blotch tolerance, malting quality and performs best in northern conditions."
+  },
+  "traits": [
+   "Short straw",
+   "Malting quality"
+  ],
+  "agronomy": {
+   "maturity_days": 240,
+   "quality_class": "A",
+   "seed_rate_kg_ha": 200
+  },
+  "recommended_regions": [
+   "Eastern Europe",
+   "Central Europe",
+   "North America"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-brl-007.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-10-30T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-BRL-008",
+  "variety_name": "KWS Delium",
+  "crop_type": "Barley",
+  "marketing": {
+   "headline": "KWS Delium - high hectolitre weight for early sowing",
+   "description": "KWS Delium is a barley variety launched in 2023. It combines malting quality, short straw and performs best in maritime conditions."
+  },
+  "traits": [
+   "Malting quality",
+   "High hectolitre weight",
+   "Net blotch tolerance",
+   "Short straw"
+  ],
+  "agronomy": {
+   "maturity_days": 230,
+   "quality_class": "E",
+   "seed_rate_kg_ha": 155
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "Eastern Europe",
+   "North America"
+  ],
+  "certifications": [
+   "EU Common Catalogue",
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-brl-008.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-04-02T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-BRL-009",
+  "variety_name": "KWS Praium",
+  "crop_type": "Barley",
+  "marketing": {
+   "headline": "KWS Praium - malting quality for all sites",
+   "description": "KWS Praium is a barley variety launched in 2017. It combines malting quality, short straw and performs best in dry conditions."
+  },
+  "traits": [
+   "Short straw",
+   "Malting quality",
+   "High hectolitre weight"
+  ],
+  "agronomy": {
+   "maturity_days": 262,
+   "quality_class": "A",
+   "seed_rate_kg_ha": 159
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "Scandinavia",
+   "Eastern Europe"
+  ],
+  "certifications": [
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-brl-009.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-01-14T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-BRL-010",
+  "variety_name": "KWS Braent",
+  "crop_type": "Barley",
+  "marketing": {
+   "headline": "KWS Braent - short straw for high-yield sites",
+   "description": "KWS Braent is a barley variety launched in 2025. It combines malting quality, short straw and performs best in dry conditions."
+  },
+  "traits": [
+   "Net blotch tolerance",
+   "Malting quality",
+   "Short straw"
+  ],
+  "agronomy": {
+   "maturity_days": 104,
+   "quality_class": "B",
+   "seed_rate_kg_ha": 153
+  },
+  "recommended_regions": [
+   "Central Europe",
+   "North America",
+   "Scandinavia"
+  ],
+  "certifications": [
+   "OECD Seed Scheme"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-brl-010.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-10-02T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-BRL-011",
+  "variety_name": "KWS Soleus",
+  "crop_type": "Barley",
+  "marketing": {
+   "headline": "KWS Soleus - short straw for light soils",
+   "description": "KWS Soleus is a barley variety launched in 2016. It combines high hectolitre weight, net blotch tolerance and performs best in continental conditions."
+  },
+  "traits": [
+   "Malting quality",
+   "Net blotch tolerance"
+  ],
+  "agronomy": {
+   "maturity_days": 135,
+   "quality_class": "B",
+   "seed_rate_kg_ha": 200
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "North America"
+  ],
+  "certifications": [
+   "Organic approved"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-brl-011.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-01-16T09:00:00Z"
+  }
+ },
+ {
+  "variety_code": "KWS-BRL-012",
+  "variety_name": "KWS Solina",
+  "crop_type": "Barley",
+  "marketing": {
+   "headline": "KWS Solina - net blotch tolerance for early sowing",
+   "description": "KWS Solina is a barley variety launched in 2017. It combines short straw, net blotch tolerance and performs best in maritime conditions."
+  },
+  "traits": [
+   "High hectolitre weight",
+   "Short straw",
+   "Malting quality"
+  ],
+  "agronomy": {
+   "maturity_days": 114,
+   "quality_class": "E",
+   "seed_rate_kg_ha": 145
+  },
+  "recommended_regions": [
+   "Scandinavia",
+   "North America"
+  ],
+  "certifications": [
+   "EU Common Catalogue"
+  ],
+  "documents": [
+   {
+    "type": "Data sheet",
+    "url": "https://catalog.example.com/kws-brl-012.pdf"
+   }
+  ],
+  "last_reviewed": {
+   "$date": "2026-04-16T09:00:00Z"
+  }
+ }
+]

@@ -1,0 +1,6198 @@
+[
+ {
+  "timestamp": {
+   "$date": "2026-06-17T20:59:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u027",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2024_130"
+  },
+  "details": {
+   "trial_id": "TR_2024_130",
+   "bbch_stage": 51,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-02T22:09:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u027",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 83
+  },
+  "details": {
+   "order_id": 83,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-05T03:20:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u040",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-WWT-012"
+  },
+  "details": {
+   "variety_code": "KWS-WWT-012",
+   "old_price": 55.46,
+   "new_price": 57.12
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-05T00:44:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u027",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "report",
+   "id": "trial_summary"
+  },
+  "details": {
+   "report": "trial_summary",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-27T21:46:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u027",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 80
+  },
+  "details": {
+   "order_id": 80,
+   "client_id": 44,
+   "items": 2
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-08T15:10:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u017",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 36
+  },
+  "details": {
+   "order_id": 36,
+   "client_id": 66,
+   "items": 3
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-21T18:03:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u018",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-WWT-022"
+  },
+  "details": {
+   "variety_code": "KWS-WWT-022",
+   "old_price": 57.88,
+   "new_price": 59.62
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-26T10:58:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u028",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 96
+  },
+  "details": {
+   "order_id": 96,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-13T02:43:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u040",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_012"
+  },
+  "details": {
+   "trial_id": "TR_2026_012",
+   "bbch_stage": 19,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-24T13:38:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u030",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_032"
+  },
+  "details": {
+   "trial_id": "TR_2026_032",
+   "bbch_stage": 13,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-03T15:44:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u011",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-26T16:21:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u015",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 192
+  },
+  "details": {
+   "order_id": 192,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-22T03:55:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u040",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-02T14:12:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u035",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-16T13:59:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u022",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_005"
+  },
+  "details": {
+   "trial_id": "TR_2025_005",
+   "bbch_stage": 13,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-13T02:35:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u032",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 156
+  },
+  "details": {
+   "order_id": 156,
+   "client_id": 134,
+   "items": 5
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-10T16:54:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u024",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_156"
+  },
+  "details": {
+   "trial_id": "TR_2025_156",
+   "bbch_stage": 69,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-28T03:00:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u024",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_038"
+  },
+  "details": {
+   "trial_id": "TR_2026_038",
+   "bbch_stage": 32,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-06T17:41:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u039",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-28T14:38:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u033",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_158"
+  },
+  "details": {
+   "trial_id": "TR_2026_158",
+   "bbch_stage": 51,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-21T17:36:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u029",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 130
+  },
+  "details": {
+   "order_id": 130,
+   "client_id": 139,
+   "items": 2
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-13T03:12:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u023",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 287
+  },
+  "details": {
+   "order_id": 287,
+   "client_id": 22,
+   "items": 4
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-07T10:48:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u022",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_052"
+  },
+  "details": {
+   "trial_id": "TR_2026_052",
+   "bbch_stage": 69,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-10T05:19:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u027",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2024_124"
+  },
+  "details": {
+   "trial_id": "TR_2024_124",
+   "bbch_stage": 31,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-12T02:28:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u011",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u021"
+  },
+  "details": {
+   "ip": "10.110.58.149",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-29T23:28:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u006",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u026"
+  },
+  "details": {
+   "ip": "10.194.232.146",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-16T01:56:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u035",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u015"
+  },
+  "details": {
+   "ip": "10.7.32.226",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-22T15:30:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u037",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 58
+  },
+  "details": {
+   "order_id": 58,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-05T00:15:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u040",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u030"
+  },
+  "details": {
+   "ip": "10.185.150.128",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-09T22:22:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u028",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 277
+  },
+  "details": {
+   "order_id": 277,
+   "client_id": 53,
+   "items": 2
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-07T06:12:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u025",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u021"
+  },
+  "details": {
+   "ip": "10.53.28.173",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-27T03:50:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u008",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u027"
+  },
+  "details": {
+   "ip": "10.105.180.219",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-20T23:34:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u015",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "pdf"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-10T23:45:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u028",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u018"
+  },
+  "details": {
+   "ip": "10.151.126.56",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-06T06:06:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u013",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "pdf"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-18T13:06:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u022",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u007"
+  },
+  "details": {
+   "ip": "10.107.189.168",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-13T07:50:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u015",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 197
+  },
+  "details": {
+   "order_id": 197,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-02T09:37:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u029",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 246
+  },
+  "details": {
+   "order_id": 246,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-21T10:19:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u014",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "report",
+   "id": "trial_summary"
+  },
+  "details": {
+   "report": "trial_summary",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-26T09:44:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u039",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-WWT-022"
+  },
+  "details": {
+   "variety_code": "KWS-WWT-022",
+   "old_price": 57.88,
+   "new_price": 59.62
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-01T18:20:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u014",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_089"
+  },
+  "details": {
+   "trial_id": "TR_2025_089",
+   "bbch_stage": 13,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-29T22:10:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u023",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 85
+  },
+  "details": {
+   "order_id": 85,
+   "client_id": 37,
+   "items": 3
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-17T12:19:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u026",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u010"
+  },
+  "details": {
+   "ip": "10.189.41.178",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-29T02:47:00Z"
+  },
+  "level": "WARN",
+  "event_type": "USER_LOGIN",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u019",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u036"
+  },
+  "details": {
+   "ip": "10.187.45.85",
+   "success": false
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-27T17:33:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u029",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 267
+  },
+  "details": {
+   "order_id": 267,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-31T20:13:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u039",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 205
+  },
+  "details": {
+   "order_id": 205,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-18T23:32:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u022",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_062"
+  },
+  "details": {
+   "trial_id": "TR_2026_062",
+   "bbch_stage": 13,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-11T08:37:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u020",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_027"
+  },
+  "details": {
+   "trial_id": "TR_2026_027",
+   "bbch_stage": 45,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-24T23:39:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u005",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u009"
+  },
+  "details": {
+   "ip": "10.107.180.237",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-22T23:13:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u040",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u032"
+  },
+  "details": {
+   "ip": "10.142.76.143",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-04T16:24:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u014",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u011"
+  },
+  "details": {
+   "ip": "10.101.181.248",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-07T05:10:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u003",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 195
+  },
+  "details": {
+   "order_id": 195,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-13T15:04:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u033",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 288
+  },
+  "details": {
+   "order_id": 288,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-25T21:56:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u015",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 114
+  },
+  "details": {
+   "order_id": 114,
+   "client_id": 133,
+   "items": 5
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-26T21:51:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u021",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u035"
+  },
+  "details": {
+   "ip": "10.15.145.21",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-07T19:21:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u025",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2024_060"
+  },
+  "details": {
+   "trial_id": "TR_2024_060",
+   "bbch_stage": 13,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-11T13:34:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u014",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 122
+  },
+  "details": {
+   "order_id": 122,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-05T21:12:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u035",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-16T12:18:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u004",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 154
+  },
+  "details": {
+   "order_id": 154,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-12T15:13:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u040",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 278
+  },
+  "details": {
+   "order_id": 278,
+   "client_id": 39,
+   "items": 4
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-27T15:21:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u024",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 68
+  },
+  "details": {
+   "order_id": 68,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-21T13:17:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u016",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 59
+  },
+  "details": {
+   "order_id": 59,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-02T02:47:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u012",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 42
+  },
+  "details": {
+   "order_id": 42,
+   "client_id": 108,
+   "items": 3
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-23T00:03:00Z"
+  },
+  "level": "WARN",
+  "event_type": "USER_LOGIN",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u038",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u011"
+  },
+  "details": {
+   "ip": "10.161.40.146",
+   "success": false
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-18T12:10:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u035",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 51
+  },
+  "details": {
+   "order_id": 51,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-07T10:32:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u023",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "pdf"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-27T06:17:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u014",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 48
+  },
+  "details": {
+   "order_id": 48,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-06T07:26:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u027",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2024_124"
+  },
+  "details": {
+   "trial_id": "TR_2024_124",
+   "bbch_stage": 59,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-03T15:32:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u038",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u012"
+  },
+  "details": {
+   "ip": "10.100.128.10",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-30T02:43:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u019",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_095"
+  },
+  "details": {
+   "trial_id": "TR_2026_095",
+   "bbch_stage": 49,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-25T05:19:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u001",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 284
+  },
+  "details": {
+   "order_id": 284,
+   "client_id": 43,
+   "items": 1
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-10T21:36:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u035",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 127
+  },
+  "details": {
+   "order_id": 127,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-17T16:15:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u038",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-WWT-005"
+  },
+  "details": {
+   "variety_code": "KWS-WWT-005",
+   "old_price": 34.21,
+   "new_price": 35.24
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-03T05:09:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u012",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_137"
+  },
+  "details": {
+   "trial_id": "TR_2025_137",
+   "bbch_stage": 13,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-01T02:39:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u009",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 253
+  },
+  "details": {
+   "order_id": 253,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-16T09:19:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u009",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-01T06:27:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u017",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u023"
+  },
+  "details": {
+   "ip": "10.162.165.188",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-19T21:58:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u009",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 49
+  },
+  "details": {
+   "order_id": 49,
+   "client_id": 137,
+   "items": 5
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-29T23:06:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u035",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 142
+  },
+  "details": {
+   "order_id": 142,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-20T15:16:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u023",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u035"
+  },
+  "details": {
+   "ip": "10.39.16.149",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-06T04:16:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u034",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-BRL-007"
+  },
+  "details": {
+   "variety_code": "KWS-BRL-007",
+   "old_price": 40.45,
+   "new_price": 41.66
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-06T08:24:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u008",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 115
+  },
+  "details": {
+   "order_id": 115,
+   "client_id": 127,
+   "items": 3
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-02T07:36:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u007",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_109"
+  },
+  "details": {
+   "trial_id": "TR_2025_109",
+   "bbch_stage": 49,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-17T09:56:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u024",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-SBT-015"
+  },
+  "details": {
+   "variety_code": "KWS-SBT-015",
+   "old_price": 229.81,
+   "new_price": 236.7
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-29T05:40:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u018",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 3
+  },
+  "details": {
+   "order_id": 3,
+   "client_id": 78,
+   "items": 1
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-02T11:38:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u028",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u035"
+  },
+  "details": {
+   "ip": "10.193.114.61",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-20T13:27:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u036",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_048"
+  },
+  "details": {
+   "trial_id": "TR_2025_048",
+   "bbch_stage": 59,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-08T01:33:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u010",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_115"
+  },
+  "details": {
+   "trial_id": "TR_2026_115",
+   "bbch_stage": 25,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-19T02:27:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u012",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-10T03:19:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u011",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-14T21:58:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u011",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-RYE-003"
+  },
+  "details": {
+   "variety_code": "KWS-RYE-003",
+   "old_price": 95.15,
+   "new_price": 98.0
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-27T00:58:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u031",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 92
+  },
+  "details": {
+   "order_id": 92,
+   "client_id": 31,
+   "items": 4
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-04T17:54:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u033",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 94
+  },
+  "details": {
+   "order_id": 94,
+   "client_id": 114,
+   "items": 5
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-23T00:07:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u023",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-BRL-011"
+  },
+  "details": {
+   "variety_code": "KWS-BRL-011",
+   "old_price": 41.91,
+   "new_price": 43.17
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-13T13:30:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u018",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 136
+  },
+  "details": {
+   "order_id": 136,
+   "client_id": 17,
+   "items": 2
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-12T14:51:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u014",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-OSR-011"
+  },
+  "details": {
+   "variety_code": "KWS-OSR-011",
+   "old_price": 162.34,
+   "new_price": 167.21
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-22T17:34:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u028",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_160"
+  },
+  "details": {
+   "trial_id": "TR_2026_160",
+   "bbch_stage": 75,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-07T01:19:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u026",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-OSR-002"
+  },
+  "details": {
+   "variety_code": "KWS-OSR-002",
+   "old_price": 137.85,
+   "new_price": 141.99
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-01T18:16:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u013",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_099"
+  },
+  "details": {
+   "trial_id": "TR_2025_099",
+   "bbch_stage": 45,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-19T16:14:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u032",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2024_080"
+  },
+  "details": {
+   "trial_id": "TR_2024_080",
+   "bbch_stage": 16,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-16T15:59:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u039",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u024"
+  },
+  "details": {
+   "ip": "10.211.131.152",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-20T08:18:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u036",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u019"
+  },
+  "details": {
+   "ip": "10.63.150.199",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-29T12:50:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u027",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u021"
+  },
+  "details": {
+   "ip": "10.251.241.189",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-02T23:07:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u001",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 191
+  },
+  "details": {
+   "order_id": 191,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-03T21:03:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u019",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u039"
+  },
+  "details": {
+   "ip": "10.215.19.221",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-14T07:42:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u017",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-BRL-003"
+  },
+  "details": {
+   "variety_code": "KWS-BRL-003",
+   "old_price": 42.47,
+   "new_price": 43.74
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-28T06:55:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u015",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 299
+  },
+  "details": {
+   "order_id": 299,
+   "client_id": 14,
+   "items": 3
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-29T12:17:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u011",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_001"
+  },
+  "details": {
+   "trial_id": "TR_2025_001",
+   "bbch_stage": 13,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-19T12:39:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u003",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_053"
+  },
+  "details": {
+   "trial_id": "TR_2025_053",
+   "bbch_stage": 65,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-19T16:28:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u027",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "report",
+   "id": "trial_summary"
+  },
+  "details": {
+   "report": "trial_summary",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-02T19:51:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u027",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-CRN-025"
+  },
+  "details": {
+   "variety_code": "KWS-CRN-025",
+   "old_price": 211.36,
+   "new_price": 217.7
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-09T19:36:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u008",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u006"
+  },
+  "details": {
+   "ip": "10.239.140.86",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-08T17:56:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u016",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 200
+  },
+  "details": {
+   "order_id": 200,
+   "client_id": 105,
+   "items": 5
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-02T21:01:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u010",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_100"
+  },
+  "details": {
+   "trial_id": "TR_2026_100",
+   "bbch_stage": 13,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-29T22:58:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u039",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-28T18:37:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u024",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-BRL-009"
+  },
+  "details": {
+   "variety_code": "KWS-BRL-009",
+   "old_price": 36.82,
+   "new_price": 37.92
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-28T07:27:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u007",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "report",
+   "id": "trial_summary"
+  },
+  "details": {
+   "report": "trial_summary",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-20T16:22:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u012",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 61
+  },
+  "details": {
+   "order_id": 61,
+   "client_id": 98,
+   "items": 3
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-18T19:26:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u039",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-RYE-006"
+  },
+  "details": {
+   "variety_code": "KWS-RYE-006",
+   "old_price": 94.52,
+   "new_price": 97.36
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-23T00:59:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u003",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u035"
+  },
+  "details": {
+   "ip": "10.176.224.94",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-30T07:17:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u021",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u005"
+  },
+  "details": {
+   "ip": "10.138.47.57",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-08T12:59:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u015",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "pdf"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-09T01:30:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u025",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 320
+  },
+  "details": {
+   "order_id": 320,
+   "client_id": 17,
+   "items": 3
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-13T20:30:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u020",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-CRN-018"
+  },
+  "details": {
+   "variety_code": "KWS-CRN-018",
+   "old_price": 206.12,
+   "new_price": 212.3
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-16T03:28:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u036",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 279
+  },
+  "details": {
+   "order_id": 279,
+   "client_id": 112,
+   "items": 3
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-23T04:43:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u006",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_012"
+  },
+  "details": {
+   "trial_id": "TR_2026_012",
+   "bbch_stage": 79,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-27T01:35:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u004",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 53
+  },
+  "details": {
+   "order_id": 53,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-03T02:55:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u019",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 236
+  },
+  "details": {
+   "order_id": 236,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-31T20:40:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u010",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_081"
+  },
+  "details": {
+   "trial_id": "TR_2025_081",
+   "bbch_stage": 16,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-10T09:25:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u020",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-OSR-001"
+  },
+  "details": {
+   "variety_code": "KWS-OSR-001",
+   "old_price": 111.53,
+   "new_price": 114.88
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-11T08:13:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u014",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-SBT-002"
+  },
+  "details": {
+   "variety_code": "KWS-SBT-002",
+   "old_price": 311.5,
+   "new_price": 320.85
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-28T21:33:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u019",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_061"
+  },
+  "details": {
+   "trial_id": "TR_2026_061",
+   "bbch_stage": 87,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-26T12:07:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u021",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-OSR-015"
+  },
+  "details": {
+   "variety_code": "KWS-OSR-015",
+   "old_price": 140.75,
+   "new_price": 144.97
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-26T11:55:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u026",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 106
+  },
+  "details": {
+   "order_id": 106,
+   "client_id": 97,
+   "items": 1
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-11T03:56:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u025",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-26T17:43:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u035",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "pdf"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-30T21:13:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u025",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-25T03:36:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u011",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 97
+  },
+  "details": {
+   "order_id": 97,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-27T18:48:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u020",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 132
+  },
+  "details": {
+   "order_id": 132,
+   "client_id": 3,
+   "items": 2
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-01T02:41:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u029",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "report",
+   "id": "trial_summary"
+  },
+  "details": {
+   "report": "trial_summary",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-01T01:17:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u009",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 100
+  },
+  "details": {
+   "order_id": 100,
+   "client_id": 103,
+   "items": 1
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-13T06:58:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u027",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u015"
+  },
+  "details": {
+   "ip": "10.80.65.54",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-09T15:23:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u023",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 87
+  },
+  "details": {
+   "order_id": 87,
+   "client_id": 115,
+   "items": 5
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-20T19:24:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u033",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_137"
+  },
+  "details": {
+   "trial_id": "TR_2025_137",
+   "bbch_stage": 69,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-26T17:03:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u007",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_088"
+  },
+  "details": {
+   "trial_id": "TR_2026_088",
+   "bbch_stage": 32,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-11T01:06:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u004",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-SBT-010"
+  },
+  "details": {
+   "variety_code": "KWS-SBT-010",
+   "old_price": 324.73,
+   "new_price": 334.47
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-18T14:17:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u033",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 265
+  },
+  "details": {
+   "order_id": 265,
+   "client_id": 39,
+   "items": 2
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-20T22:24:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u028",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u010"
+  },
+  "details": {
+   "ip": "10.132.123.254",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-22T02:17:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u002",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u036"
+  },
+  "details": {
+   "ip": "10.148.204.105",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-15T15:13:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u012",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u017"
+  },
+  "details": {
+   "ip": "10.15.32.15",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-16T15:46:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u007",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "report",
+   "id": "trial_summary"
+  },
+  "details": {
+   "report": "trial_summary",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-10T03:33:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u011",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u012"
+  },
+  "details": {
+   "ip": "10.152.136.112",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-07T23:09:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u015",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_026"
+  },
+  "details": {
+   "trial_id": "TR_2026_026",
+   "bbch_stage": 19,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-14T09:47:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u029",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-SBT-022"
+  },
+  "details": {
+   "variety_code": "KWS-SBT-022",
+   "old_price": 222.59,
+   "new_price": 229.27
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-01T11:17:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u012",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 320
+  },
+  "details": {
+   "order_id": 320,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-13T16:09:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u020",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 4
+  },
+  "details": {
+   "order_id": 4,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-07T16:47:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u040",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 211
+  },
+  "details": {
+   "order_id": 211,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-19T22:39:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u024",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 109
+  },
+  "details": {
+   "order_id": 109,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-23T04:20:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u027",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-WWT-019"
+  },
+  "details": {
+   "variety_code": "KWS-WWT-019",
+   "old_price": 36.43,
+   "new_price": 37.52
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-27T15:10:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u018",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_074"
+  },
+  "details": {
+   "trial_id": "TR_2025_074",
+   "bbch_stage": 13,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-23T00:28:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u036",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u019"
+  },
+  "details": {
+   "ip": "10.54.129.218",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-25T00:24:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u021",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 302
+  },
+  "details": {
+   "order_id": 302,
+   "client_id": 13,
+   "items": 2
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-11T21:13:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u008",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 173
+  },
+  "details": {
+   "order_id": 173,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-07T21:16:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u013",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 318
+  },
+  "details": {
+   "order_id": 318,
+   "client_id": 113,
+   "items": 4
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-09T10:36:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u027",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-RYE-015"
+  },
+  "details": {
+   "variety_code": "KWS-RYE-015",
+   "old_price": 99.15,
+   "new_price": 102.12
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-16T01:28:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u020",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u009"
+  },
+  "details": {
+   "ip": "10.55.23.75",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-12T10:30:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u026",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_139"
+  },
+  "details": {
+   "trial_id": "TR_2025_139",
+   "bbch_stage": 13,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-27T06:43:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u014",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-OSR-014"
+  },
+  "details": {
+   "variety_code": "KWS-OSR-014",
+   "old_price": 172.93,
+   "new_price": 178.12
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-02T23:00:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u020",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u023"
+  },
+  "details": {
+   "ip": "10.52.222.80",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-25T23:11:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u021",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 40
+  },
+  "details": {
+   "order_id": 40,
+   "client_id": 1,
+   "items": 4
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-17T11:18:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u013",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 265
+  },
+  "details": {
+   "order_id": 265,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-07T07:35:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u005",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u018"
+  },
+  "details": {
+   "ip": "10.137.145.187",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-25T05:41:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u002",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u029"
+  },
+  "details": {
+   "ip": "10.102.142.250",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-29T20:34:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u037",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-OSR-004"
+  },
+  "details": {
+   "variety_code": "KWS-OSR-004",
+   "old_price": 139.83,
+   "new_price": 144.02
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-04T05:37:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u025",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-RYE-010"
+  },
+  "details": {
+   "variety_code": "KWS-RYE-010",
+   "old_price": 81.82,
+   "new_price": 84.27
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-09T13:26:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u003",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-OSR-002"
+  },
+  "details": {
+   "variety_code": "KWS-OSR-002",
+   "old_price": 137.85,
+   "new_price": 141.99
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-01T22:04:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u027",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 159
+  },
+  "details": {
+   "order_id": 159,
+   "client_id": 129,
+   "items": 4
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-18T10:24:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u003",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-RYE-011"
+  },
+  "details": {
+   "variety_code": "KWS-RYE-011",
+   "old_price": 90.63,
+   "new_price": 93.35
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-12T00:43:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u022",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-OSR-018"
+  },
+  "details": {
+   "variety_code": "KWS-OSR-018",
+   "old_price": 109.94,
+   "new_price": 113.24
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-03T05:55:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u003",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2024_030"
+  },
+  "details": {
+   "trial_id": "TR_2024_030",
+   "bbch_stage": 14,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-05T04:29:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u025",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "report",
+   "id": "trial_summary"
+  },
+  "details": {
+   "report": "trial_summary",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-02T00:23:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u007",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_156"
+  },
+  "details": {
+   "trial_id": "TR_2025_156",
+   "bbch_stage": 59,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-04T21:01:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u034",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_038"
+  },
+  "details": {
+   "trial_id": "TR_2026_038",
+   "bbch_stage": 65,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-19T05:07:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u016",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u001"
+  },
+  "details": {
+   "ip": "10.65.49.231",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-08T06:30:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u006",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "pdf"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-07T20:17:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u023",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-SBT-009"
+  },
+  "details": {
+   "variety_code": "KWS-SBT-009",
+   "old_price": 327.94,
+   "new_price": 337.78
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-13T19:11:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u001",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_133"
+  },
+  "details": {
+   "trial_id": "TR_2025_133",
+   "bbch_stage": 39,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-07T07:58:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u028",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u011"
+  },
+  "details": {
+   "ip": "10.56.42.134",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-04T23:16:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u029",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 96
+  },
+  "details": {
+   "order_id": 96,
+   "client_id": 80,
+   "items": 5
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-21T00:24:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u036",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_049"
+  },
+  "details": {
+   "trial_id": "TR_2026_049",
+   "bbch_stage": 31,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-16T21:43:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u010",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 277
+  },
+  "details": {
+   "order_id": 277,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-25T23:57:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u024",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u012"
+  },
+  "details": {
+   "ip": "10.75.174.119",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-13T00:33:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u021",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 140
+  },
+  "details": {
+   "order_id": 140,
+   "client_id": 92,
+   "items": 5
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-24T02:51:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u024",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_100"
+  },
+  "details": {
+   "trial_id": "TR_2026_100",
+   "bbch_stage": 16,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-16T09:30:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u039",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_128"
+  },
+  "details": {
+   "trial_id": "TR_2026_128",
+   "bbch_stage": 39,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-19T21:01:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u033",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-03T01:32:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u019",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "pdf"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-23T23:00:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u036",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-CRN-002"
+  },
+  "details": {
+   "variety_code": "KWS-CRN-002",
+   "old_price": 222.21,
+   "new_price": 228.88
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-24T22:49:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u033",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 310
+  },
+  "details": {
+   "order_id": 310,
+   "client_id": 3,
+   "items": 2
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-05T03:23:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u027",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 38
+  },
+  "details": {
+   "order_id": 38,
+   "client_id": 118,
+   "items": 5
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-19T15:55:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u017",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u010"
+  },
+  "details": {
+   "ip": "10.209.116.99",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-29T10:29:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u013",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 133
+  },
+  "details": {
+   "order_id": 133,
+   "client_id": 64,
+   "items": 1
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-22T13:37:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u011",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 57
+  },
+  "details": {
+   "order_id": 57,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-09T03:51:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u012",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_083"
+  },
+  "details": {
+   "trial_id": "TR_2026_083",
+   "bbch_stage": 59,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-01T22:51:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u037",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u024"
+  },
+  "details": {
+   "ip": "10.136.130.23",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-25T01:11:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u015",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_019"
+  },
+  "details": {
+   "trial_id": "TR_2025_019",
+   "bbch_stage": 16,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-11T14:11:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u031",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-OSR-003"
+  },
+  "details": {
+   "variety_code": "KWS-OSR-003",
+   "old_price": 112.85,
+   "new_price": 116.24
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-19T01:23:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u004",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "report",
+   "id": "trial_summary"
+  },
+  "details": {
+   "report": "trial_summary",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-21T10:52:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u033",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 136
+  },
+  "details": {
+   "order_id": 136,
+   "client_id": 17,
+   "items": 4
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-13T07:58:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u035",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u013"
+  },
+  "details": {
+   "ip": "10.22.83.158",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-17T23:53:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u018",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 207
+  },
+  "details": {
+   "order_id": 207,
+   "client_id": 3,
+   "items": 2
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-10T04:04:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u017",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u028"
+  },
+  "details": {
+   "ip": "10.106.255.237",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-23T22:42:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u006",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_008"
+  },
+  "details": {
+   "trial_id": "TR_2025_008",
+   "bbch_stage": 49,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-22T10:55:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u018",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 116
+  },
+  "details": {
+   "order_id": 116,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-19T12:48:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u024",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u040"
+  },
+  "details": {
+   "ip": "10.225.241.211",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-22T23:49:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u007",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 285
+  },
+  "details": {
+   "order_id": 285,
+   "client_id": 57,
+   "items": 1
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-12T21:32:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u037",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u008"
+  },
+  "details": {
+   "ip": "10.161.122.220",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-27T16:34:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u011",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 249
+  },
+  "details": {
+   "order_id": 249,
+   "client_id": 147,
+   "items": 2
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-05T23:37:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u005",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 165
+  },
+  "details": {
+   "order_id": 165,
+   "client_id": 146,
+   "items": 5
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-12T05:57:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u034",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 100
+  },
+  "details": {
+   "order_id": 100,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-27T14:33:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u027",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-31T16:38:00Z"
+  },
+  "level": "WARN",
+  "event_type": "USER_LOGIN",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u034",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u021"
+  },
+  "details": {
+   "ip": "10.49.108.41",
+   "success": false
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-06T17:33:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u031",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-WWT-013"
+  },
+  "details": {
+   "variety_code": "KWS-WWT-013",
+   "old_price": 48.09,
+   "new_price": 49.53
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-31T04:15:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u031",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-07T10:26:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u028",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-02T01:43:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u021",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_134"
+  },
+  "details": {
+   "trial_id": "TR_2026_134",
+   "bbch_stage": 31,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-10T16:42:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u027",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 90
+  },
+  "details": {
+   "order_id": 90,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-10T05:21:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u032",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_010"
+  },
+  "details": {
+   "trial_id": "TR_2026_010",
+   "bbch_stage": 39,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-27T23:47:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u021",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-19T12:28:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u007",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-BRL-006"
+  },
+  "details": {
+   "variety_code": "KWS-BRL-006",
+   "old_price": 33.73,
+   "new_price": 34.74
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-13T14:00:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u039",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "pdf"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-16T03:36:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u003",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_115"
+  },
+  "details": {
+   "trial_id": "TR_2026_115",
+   "bbch_stage": 32,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-17T21:24:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u014",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-BRL-007"
+  },
+  "details": {
+   "variety_code": "KWS-BRL-007",
+   "old_price": 40.45,
+   "new_price": 41.66
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-01T05:29:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u032",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 58
+  },
+  "details": {
+   "order_id": 58,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-20T16:23:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u028",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_047"
+  },
+  "details": {
+   "trial_id": "TR_2026_047",
+   "bbch_stage": 39,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-03T02:53:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u017",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-WWT-005"
+  },
+  "details": {
+   "variety_code": "KWS-WWT-005",
+   "old_price": 34.21,
+   "new_price": 35.24
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-03T08:12:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u031",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_016"
+  },
+  "details": {
+   "trial_id": "TR_2025_016",
+   "bbch_stage": 87,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-26T07:13:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u018",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_128"
+  },
+  "details": {
+   "trial_id": "TR_2026_128",
+   "bbch_stage": 69,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-21T05:05:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u003",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-18T03:44:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u011",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_011"
+  },
+  "details": {
+   "trial_id": "TR_2026_011",
+   "bbch_stage": 25,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-24T20:45:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u033",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u017"
+  },
+  "details": {
+   "ip": "10.192.186.21",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-08T02:27:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u039",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-SBT-003"
+  },
+  "details": {
+   "variety_code": "KWS-SBT-003",
+   "old_price": 303.38,
+   "new_price": 312.48
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-08T03:31:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u015",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-07T15:26:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u018",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 285
+  },
+  "details": {
+   "order_id": 285,
+   "client_id": 57,
+   "items": 3
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-01T06:22:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u033",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_024"
+  },
+  "details": {
+   "trial_id": "TR_2026_024",
+   "bbch_stage": 32,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-18T06:36:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u012",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_155"
+  },
+  "details": {
+   "trial_id": "TR_2025_155",
+   "bbch_stage": 14,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-26T03:55:00Z"
+  },
+  "level": "WARN",
+  "event_type": "USER_LOGIN",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u007",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u020"
+  },
+  "details": {
+   "ip": "10.54.12.125",
+   "success": false
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-25T09:14:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u028",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "pdf"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-29T14:28:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u002",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-OSR-011"
+  },
+  "details": {
+   "variety_code": "KWS-OSR-011",
+   "old_price": 162.34,
+   "new_price": 167.21
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-27T12:36:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u021",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-09T13:39:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u030",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u024"
+  },
+  "details": {
+   "ip": "10.190.156.249",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-27T04:45:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u030",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_082"
+  },
+  "details": {
+   "trial_id": "TR_2026_082",
+   "bbch_stage": 19,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-03T17:18:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u036",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-CRN-026"
+  },
+  "details": {
+   "variety_code": "KWS-CRN-026",
+   "old_price": 254.69,
+   "new_price": 262.33
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-22T23:20:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u013",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 17
+  },
+  "details": {
+   "order_id": 17,
+   "client_id": 105,
+   "items": 1
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-29T12:43:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u037",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u038"
+  },
+  "details": {
+   "ip": "10.194.196.233",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-31T10:15:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u024",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_014"
+  },
+  "details": {
+   "trial_id": "TR_2025_014",
+   "bbch_stage": 49,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-27T19:22:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u021",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 251
+  },
+  "details": {
+   "order_id": 251,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-30T15:37:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u035",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 240
+  },
+  "details": {
+   "order_id": 240,
+   "client_id": 104,
+   "items": 5
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-11T06:38:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u011",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-02T08:55:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u037",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "report",
+   "id": "trial_summary"
+  },
+  "details": {
+   "report": "trial_summary",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-28T01:32:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u032",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-CRN-004"
+  },
+  "details": {
+   "variety_code": "KWS-CRN-004",
+   "old_price": 191.84,
+   "new_price": 197.6
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-14T21:07:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u011",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-SBT-012"
+  },
+  "details": {
+   "variety_code": "KWS-SBT-012",
+   "old_price": 246.74,
+   "new_price": 254.14
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-20T04:04:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u020",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u030"
+  },
+  "details": {
+   "ip": "10.180.192.155",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-08T17:54:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u037",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u037"
+  },
+  "details": {
+   "ip": "10.10.212.3",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-09T03:44:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u015",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 74
+  },
+  "details": {
+   "order_id": 74,
+   "client_id": 9,
+   "items": 4
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-21T04:41:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u021",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u033"
+  },
+  "details": {
+   "ip": "10.70.38.91",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-03T16:26:00Z"
+  },
+  "level": "WARN",
+  "event_type": "USER_LOGIN",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u023",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u010"
+  },
+  "details": {
+   "ip": "10.152.179.102",
+   "success": false
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-09T07:52:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u023",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-25T21:40:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u034",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_141"
+  },
+  "details": {
+   "trial_id": "TR_2026_141",
+   "bbch_stage": 25,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-11T01:55:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u023",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "pdf"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-31T17:37:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u026",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 228
+  },
+  "details": {
+   "order_id": 228,
+   "client_id": 33,
+   "items": 4
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-07T08:30:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u021",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2026_010"
+  },
+  "details": {
+   "trial_id": "TR_2026_010",
+   "bbch_stage": 45,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-10T12:34:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u037",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2024_007"
+  },
+  "details": {
+   "trial_id": "TR_2024_007",
+   "bbch_stage": 39,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-25T22:26:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u036",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_067"
+  },
+  "details": {
+   "trial_id": "TR_2025_067",
+   "bbch_stage": 13,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-15T09:17:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u016",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 48
+  },
+  "details": {
+   "order_id": 48,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-17T14:53:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u001",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 255
+  },
+  "details": {
+   "order_id": 255,
+   "client_id": 54,
+   "items": 4
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-03T11:21:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u011",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-12T22:32:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u009",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "pdf"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-12T20:08:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u025",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "report",
+   "id": "trial_summary"
+  },
+  "details": {
+   "report": "trial_summary",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-10T16:19:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u026",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_133"
+  },
+  "details": {
+   "trial_id": "TR_2025_133",
+   "bbch_stage": 49,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-15T16:10:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u030",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "report",
+   "id": "trial_summary"
+  },
+  "details": {
+   "report": "trial_summary",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-16T07:09:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u016",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-RYE-013"
+  },
+  "details": {
+   "variety_code": "KWS-RYE-013",
+   "old_price": 109.27,
+   "new_price": 112.55
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-11T18:41:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u008",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-04T08:17:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u017",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 278
+  },
+  "details": {
+   "order_id": 278,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-22T09:21:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u022",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 112
+  },
+  "details": {
+   "order_id": 112,
+   "client_id": 130,
+   "items": 2
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-04T18:13:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u036",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "order",
+   "id": 146
+  },
+  "details": {
+   "order_id": 146,
+   "client_id": 57,
+   "items": 2
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-18T22:56:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u019",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 286
+  },
+  "details": {
+   "order_id": 286,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-15T09:39:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u001",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u037"
+  },
+  "details": {
+   "ip": "10.112.57.125",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-17T22:35:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u032",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "order",
+   "id": 215
+  },
+  "details": {
+   "order_id": 215,
+   "client_id": 119,
+   "items": 5
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-09-23T10:07:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u006",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "report",
+   "id": "outstanding_invoices"
+  },
+  "details": {
+   "report": "outstanding_invoices",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-27T01:30:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u018",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-WWT-013"
+  },
+  "details": {
+   "variety_code": "KWS-WWT-013",
+   "old_price": 48.09,
+   "new_price": 49.53
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-07T14:59:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u004",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "order",
+   "id": 209
+  },
+  "details": {
+   "order_id": 209,
+   "from": "Confirmed",
+   "to": "Shipped"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-29T11:54:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u011",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_023"
+  },
+  "details": {
+   "trial_id": "TR_2025_023",
+   "bbch_stage": 87,
+   "device": "Phone"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-11-02T00:15:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_STATUS_CHANGED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u011",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 10
+  },
+  "details": {
+   "order_id": 10,
+   "from": "Confirmed",
+   "to": "Delivered"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-07-20T08:09:00Z"
+  },
+  "level": "INFO",
+  "event_type": "TRIAL_VISIT_RECORDED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u003",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "trial",
+   "id": "TR_2025_143"
+  },
+  "details": {
+   "trial_id": "TR_2025_143",
+   "bbch_stage": 87,
+   "device": "Tablet"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-06-16T09:11:00Z"
+  },
+  "level": "INFO",
+  "event_type": "USER_LOGIN",
+  "source": "mobile-app",
+  "actor": {
+   "user_id": "u038",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "user",
+   "id": "u035"
+  },
+  "details": {
+   "ip": "10.188.120.58",
+   "success": true
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-21T02:52:00Z"
+  },
+  "level": "INFO",
+  "event_type": "PRICE_UPDATED",
+  "source": "web-portal",
+  "actor": {
+   "user_id": "u008",
+   "role": "admin"
+  },
+  "entity": {
+   "type": "variety",
+   "id": "KWS-OSR-013"
+  },
+  "details": {
+   "variety_code": "KWS-OSR-013",
+   "old_price": 135.47,
+   "new_price": 139.53
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-08-05T17:02:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u002",
+   "role": "sales_rep"
+  },
+  "entity": {
+   "type": "report",
+   "id": "regional_sales"
+  },
+  "details": {
+   "report": "regional_sales",
+   "format": "csv"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-05T06:17:00Z"
+  },
+  "level": "INFO",
+  "event_type": "REPORT_EXPORTED",
+  "source": "integration-service",
+  "actor": {
+   "user_id": "u007",
+   "role": "agronomist"
+  },
+  "entity": {
+   "type": "report",
+   "id": "trial_summary"
+  },
+  "details": {
+   "report": "trial_summary",
+   "format": "xlsx"
+  }
+ },
+ {
+  "timestamp": {
+   "$date": "2026-10-18T09:09:00Z"
+  },
+  "level": "INFO",
+  "event_type": "ORDER_PLACED",
+  "source": "erp-sync",
+  "actor": {
+   "user_id": "u016",
+   "role": "customer"
+  },
+  "entity": {
+   "type": "order",
+   "id": 153
+  },
+  "details": {
+   "order_id": 153,
+   "client_id": 46,
+   "items": 2
+  }
+ }
+]

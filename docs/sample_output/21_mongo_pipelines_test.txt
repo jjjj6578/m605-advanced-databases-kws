@@ -1,0 +1,19 @@
+P1  OK   18 result docs  stages=['$match', '$group', '$project', '$sort']
+     first: {"trials": 1, "best_yield_t_ha": 6.55, "crop": "Barley", "season": 2024, "avg_yield_t_ha": 6.55}
+P2  OK   10 result docs  stages=['$match', '$group', '$group', '$unwind', '$match', '$project', '$sort', '$limit', '$lookup', '$addFields', '$project']
+     first: {"crop": "Sugarbeet", "variety_code": "KWS-SBT-002", "trials": 2, "avg_yield_t_ha": 91.845, "yield_index": 117.25480624812256, "variety_name": "KWS DELINA", "tr
+P3  OK    6 result docs  stages=['$unwind', '$group', '$group', '$project', '$sort']
+     first: {"crop": "Barley", "total_visits": 61, "breakdown": {"High": 17, "Low": 28, "Medium": 16}}
+P4  OK    5 result docs  stages=['$unwind', '$group', '$project', '$sort']
+     first: {"visits": 205, "min_moisture": 14.0, "max_moisture": 37.9, "sales_region": "Central Europe", "avg_moisture": 26.321463414634145, "std_dev": 37.9}
+P5  OK    6 result docs  stages=['$match', '$group', '$project', '$sort']
+     first: {"trials": 12, "crop": "Barley", "quality_metric": "protein 12.844166666666666 %"}
+P6  OK    5 result docs  stages=['$match', '$bucket', '$project']
+     first: {"trials": 4, "band_from_t_ha": 9, "distinct_varieties": 3}
+P7  OK    1 result docs  stages=['$facet']
+     first: {"rating_histogram": [{"reviews": 83, "_id": 5}, {"reviews": 64, "_id": 4}, {"reviews": 41, "_id": 3}, {"reviews": 15, "_id": 2}, {"reviews": 17, "_id": 1}], "t
+P8  OK    6 result docs  stages=['$group', '$group', '$project', '$sort']
+     first: {"total": 54, "month": "2026-06", "by_type": {"ORDER_PLACED": 9, "ORDER_STATUS_CHANGED": 8, "PRICE_UPDATED": 5, "REPORT_EXPORTED": 10, "TRIAL_VISIT_RECORDED": 1
+P9  OK    3 result docs  stages=['$match', '$group', '$project', '$sort']
+     first: {"failed": 2, "source": "erp-sync", "distinct_users": 2}
+P10 SKIPPED in mongomock ($geoNear)

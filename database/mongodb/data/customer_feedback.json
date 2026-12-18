@@ -1,0 +1,3930 @@
+[
+ {
+  "client_id": 110,
+  "order_id": 203,
+  "variety_code": "KWS-SBT-023",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS CELON.",
+  "tags": [
+   "yield",
+   "price",
+   "delivery"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 13,
+  "created_at": {
+   "$date": "2026-07-12T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 90,
+  "order_id": 187,
+  "variety_code": "KWS-CRN-018",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Kelaro.",
+  "tags": [
+   "disease",
+   "emergence",
+   "quality"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 4,
+  "created_at": {
+   "$date": "2026-05-15T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 137,
+  "order_id": 81,
+  "variety_code": "KWS-CRN-017",
+  "rating": 3,
+  "title": "Solid variety but slower early growth than expected",
+  "comment": "Solid variety but slower early growth than expected with KWS Rosaro. Advisor support was helpful.",
+  "tags": [
+   "emergence",
+   "price",
+   "yield"
+  ],
+  "channel": "Email",
+  "helpful_votes": 23,
+  "created_at": {
+   "$date": "2025-10-29T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 118,
+  "order_id": 213,
+  "variety_code": "KWS-OSR-017",
+  "rating": 3,
+  "title": "Average yield",
+  "comment": "Average yield, acceptable quality with KWS Toreus. Advisor support was helpful.",
+  "tags": [
+   "price",
+   "emergence"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 9,
+  "created_at": {
+   "$date": "2026-06-01T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 30,
+  "order_id": 274,
+  "variety_code": "KWS-CRN-002",
+  "rating": 2,
+  "title": "Poor emergence after cold spell",
+  "comment": "Poor emergence after cold spell with KWS Junido. We will compare with other varieties next year.",
+  "tags": [
+   "yield",
+   "quality"
+  ],
+  "channel": "Email",
+  "helpful_votes": 19,
+  "created_at": {
+   "$date": "2026-11-13T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-11-14T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 72,
+  "order_id": 18,
+  "variety_code": "KWS-OSR-001",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Noraro.",
+  "tags": [
+   "quality",
+   "support"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 14,
+  "created_at": {
+   "$date": "2025-08-18T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 113,
+  "order_id": 260,
+  "variety_code": "KWS-SBT-001",
+  "rating": 3,
+  "title": "Performed well",
+  "comment": "Performed well, though lodging on one field with KWS PRAANDO. Advisor support was helpful.",
+  "tags": [
+   "quality",
+   "price",
+   "delivery"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 25,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 48,
+  "order_id": 301,
+  "variety_code": "KWS-BRL-012",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Solina.",
+  "tags": [
+   "support",
+   "emergence",
+   "disease"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 5,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 28,
+  "order_id": 109,
+  "variety_code": "KWS-SBT-001",
+  "rating": 3,
+  "title": "Performed well",
+  "comment": "Performed well, though lodging on one field with KWS PRAANDO.",
+  "tags": [
+   "support",
+   "emergence",
+   "price"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 20,
+  "created_at": {
+   "$date": "2025-12-22T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 59,
+  "order_id": 202,
+  "variety_code": "KWS-CRN-012",
+  "rating": 4,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Alita. Would order again next season.",
+  "tags": [
+   "support",
+   "disease"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 8,
+  "created_at": {
+   "$date": "2026-07-13T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 64,
+  "order_id": 184,
+  "variety_code": "KWS-BRL-001",
+  "rating": 3,
+  "title": "Average yield",
+  "comment": "Average yield, acceptable quality with KWS Norilo. Would order again next season.",
+  "tags": [
+   "delivery",
+   "yield"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 25,
+  "created_at": {
+   "$date": "2026-06-28T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 62,
+  "order_id": 297,
+  "variety_code": "KWS-CRN-018",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Kelaro. Would order again next season.",
+  "tags": [
+   "disease",
+   "emergence",
+   "support"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 25,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 44,
+  "order_id": 72,
+  "variety_code": "KWS-RYE-012",
+  "rating": 4,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Norina.",
+  "tags": [
+   "emergence",
+   "price",
+   "yield"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 4,
+  "created_at": {
+   "$date": "2025-08-02T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 117,
+  "order_id": 261,
+  "variety_code": "KWS-OSR-009",
+  "rating": 2,
+  "title": "High disease pressure",
+  "comment": "High disease pressure, tolerance weaker than advertised with KWS Wilano. We will compare with other varieties next year.",
+  "tags": [
+   "quality",
+   "emergence"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 2,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 2,
+  "order_id": 294,
+  "variety_code": "KWS-SBT-020",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS QUINIDO. Would order again next season.",
+  "tags": [
+   "delivery",
+   "support"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 18,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 113,
+  "order_id": 104,
+  "variety_code": "KWS-RYE-010",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Solido.",
+  "tags": [
+   "price"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 9,
+  "created_at": {
+   "$date": "2025-12-10T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 110,
+  "order_id": 64,
+  "variety_code": "KWS-BRL-010",
+  "rating": 3,
+  "title": "Performed well",
+  "comment": "Performed well, though lodging on one field with KWS Braent.",
+  "tags": [
+   "disease"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 7,
+  "created_at": {
+   "$date": "2025-08-27T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 73,
+  "order_id": 28,
+  "variety_code": "KWS-RYE-015",
+  "rating": 3,
+  "title": "Average yield",
+  "comment": "Average yield, acceptable quality with KWS Junina. We will compare with other varieties next year.",
+  "tags": [
+   "emergence"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 17,
+  "created_at": {
+   "$date": "2025-08-23T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 10,
+  "order_id": 214,
+  "variety_code": "KWS-RYE-008",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Norano. Would order again next season.",
+  "tags": [
+   "delivery",
+   "support"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 16,
+  "created_at": {
+   "$date": "2026-07-09T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 85,
+  "order_id": 152,
+  "variety_code": "KWS-SBT-004",
+  "rating": 5,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS WILINA.",
+  "tags": [
+   "delivery"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 18,
+  "created_at": {
+   "$date": "2026-05-03T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 47,
+  "order_id": 241,
+  "variety_code": "KWS-CRN-016",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Deleus. Would order again next season.",
+  "tags": [
+   "delivery",
+   "quality",
+   "support"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 23,
+  "created_at": {
+   "$date": "2026-07-14T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 127,
+  "order_id": 115,
+  "variety_code": "KWS-SBT-024",
+  "rating": 4,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS FORILO. We will compare with other varieties next year.",
+  "tags": [
+   "yield",
+   "support",
+   "quality"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 25,
+  "created_at": {
+   "$date": "2026-01-02T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 13,
+  "order_id": 13,
+  "variety_code": "KWS-WWT-022",
+  "rating": 4,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Junent. We will compare with other varieties next year.",
+  "tags": [
+   "emergence",
+   "quality",
+   "support"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 20,
+  "created_at": {
+   "$date": "2025-06-08T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 4,
+  "order_id": 181,
+  "variety_code": "KWS-SBT-001",
+  "rating": 1,
+  "title": "Poor emergence after cold spell",
+  "comment": "Poor emergence after cold spell with KWS PRAANDO. Would order again next season.",
+  "tags": [
+   "price",
+   "delivery",
+   "yield"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 20,
+  "created_at": {
+   "$date": "2026-04-20T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-04-26T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 146,
+  "order_id": 56,
+  "variety_code": "KWS-BRL-001",
+  "rating": 3,
+  "title": "Good results but seed delivery was late",
+  "comment": "Good results but seed delivery was late with KWS Norilo. We will compare with other varieties next year.",
+  "tags": [
+   "price",
+   "disease",
+   "quality"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 8,
+  "created_at": {
+   "$date": "2025-09-22T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 73,
+  "order_id": 150,
+  "variety_code": "KWS-CRN-014",
+  "rating": 3,
+  "title": "Performed well",
+  "comment": "Performed well, though lodging on one field with KWS Ulando. Advisor support was helpful.",
+  "tags": [
+   "delivery",
+   "quality"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 18,
+  "created_at": {
+   "$date": "2026-01-31T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 36,
+  "order_id": 308,
+  "variety_code": "KWS-SBT-016",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS ULILO. We will compare with other varieties next year.",
+  "tags": [
+   "yield"
+  ],
+  "channel": "Email",
+  "helpful_votes": 0,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 4,
+  "order_id": 103,
+  "variety_code": "KWS-BRL-007",
+  "rating": 5,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS Kelon. Advisor support was helpful.",
+  "tags": [
+   "emergence",
+   "price"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 12,
+  "created_at": {
+   "$date": "2025-12-02T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 66,
+  "order_id": 36,
+  "variety_code": "KWS-SBT-005",
+  "rating": 3,
+  "title": "Good results but seed delivery was late",
+  "comment": "Good results but seed delivery was late with KWS ORON. Would order again next season.",
+  "tags": [
+   "emergence",
+   "quality",
+   "delivery"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 25,
+  "created_at": {
+   "$date": "2025-05-26T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 11,
+  "order_id": 230,
+  "variety_code": "KWS-RYE-015",
+  "rating": 1,
+  "title": "Poor emergence after cold spell",
+  "comment": "Poor emergence after cold spell with KWS Junina. We will compare with other varieties next year.",
+  "tags": [
+   "delivery",
+   "disease",
+   "yield"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 6,
+  "created_at": {
+   "$date": "2026-07-24T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 25,
+  "order_id": 84,
+  "variety_code": "KWS-SBT-004",
+  "rating": 5,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS WILINA. Would order again next season.",
+  "tags": [
+   "disease",
+   "emergence"
+  ],
+  "channel": "Email",
+  "helpful_votes": 11,
+  "created_at": {
+   "$date": "2025-10-29T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 115,
+  "order_id": 87,
+  "variety_code": "KWS-WWT-010",
+  "rating": 4,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Foron. Would order again next season.",
+  "tags": [
+   "price",
+   "delivery"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 5,
+  "created_at": {
+   "$date": "2025-09-13T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 3,
+  "order_id": 132,
+  "variety_code": "KWS-WWT-010",
+  "rating": 3,
+  "title": "Average yield",
+  "comment": "Average yield, acceptable quality with KWS Foron. We will compare with other varieties next year.",
+  "tags": [
+   "price",
+   "disease",
+   "delivery"
+  ],
+  "channel": "Email",
+  "helpful_votes": 2,
+  "created_at": {
+   "$date": "2026-03-22T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 14,
+  "order_id": 289,
+  "variety_code": "KWS-CRN-019",
+  "rating": 1,
+  "title": "High disease pressure",
+  "comment": "High disease pressure, tolerance weaker than advertised with KWS Forano.",
+  "tags": [
+   "yield"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 19,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-11-30T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 98,
+  "order_id": 61,
+  "variety_code": "KWS-WWT-003",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Galando. Advisor support was helpful.",
+  "tags": [
+   "quality"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 3,
+  "created_at": {
+   "$date": "2025-06-26T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 31,
+  "order_id": 92,
+  "variety_code": "KWS-CRN-025",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Helon. Would order again next season.",
+  "tags": [
+   "yield",
+   "disease",
+   "quality"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 11,
+  "created_at": {
+   "$date": "2025-11-17T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 2,
+  "order_id": 67,
+  "variety_code": "KWS-OSR-015",
+  "rating": 3,
+  "title": "Performed well",
+  "comment": "Performed well, though lodging on one field with KWS Quinon.",
+  "tags": [
+   "support"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 17,
+  "created_at": {
+   "$date": "2025-10-11T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 13,
+  "order_id": 176,
+  "variety_code": "KWS-SBT-024",
+  "rating": 5,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS FORILO.",
+  "tags": [
+   "delivery",
+   "quality"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 22,
+  "created_at": {
+   "$date": "2026-05-06T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 147,
+  "order_id": 249,
+  "variety_code": "KWS-SBT-017",
+  "rating": 2,
+  "title": "Delivery problems and damaged bags",
+  "comment": "Delivery problems and damaged bags with KWS CELENT.",
+  "tags": [
+   "emergence",
+   "disease"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 25,
+  "created_at": {
+   "$date": "2026-08-04T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 75,
+  "order_id": 53,
+  "variety_code": "KWS-CRN-011",
+  "rating": 4,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Praent.",
+  "tags": [
+   "support",
+   "delivery"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 17,
+  "created_at": {
+   "$date": "2025-08-15T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 114,
+  "order_id": 162,
+  "variety_code": "KWS-CRN-004",
+  "rating": 2,
+  "title": "Yield below expectations on heavy soil",
+  "comment": "Yield below expectations on heavy soil with KWS Braita. Would order again next season.",
+  "tags": [
+   "quality",
+   "disease",
+   "delivery"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 24,
+  "created_at": {
+   "$date": "2026-07-07T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-07-09T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 104,
+  "order_id": 240,
+  "variety_code": "KWS-CRN-014",
+  "rating": 4,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Ulando. We will compare with other varieties next year.",
+  "tags": [
+   "yield"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 3,
+  "created_at": {
+   "$date": "2026-11-04T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 91,
+  "order_id": 235,
+  "variety_code": "KWS-WWT-018",
+  "rating": 5,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS Norent.",
+  "tags": [
+   "delivery",
+   "quality",
+   "price"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 13,
+  "created_at": {
+   "$date": "2026-08-19T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 79,
+  "order_id": 231,
+  "variety_code": "KWS-BRL-011",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Soleus. Advisor support was helpful.",
+  "tags": [
+   "delivery"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 20,
+  "created_at": {
+   "$date": "2026-06-25T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 61,
+  "order_id": 164,
+  "variety_code": "KWS-RYE-011",
+  "rating": 3,
+  "title": "Average yield",
+  "comment": "Average yield, acceptable quality with KWS Praido.",
+  "tags": [
+   "price"
+  ],
+  "channel": "Email",
+  "helpful_votes": 20,
+  "created_at": {
+   "$date": "2026-04-12T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 147,
+  "order_id": 249,
+  "variety_code": "KWS-SBT-017",
+  "rating": 4,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS CELENT.",
+  "tags": [
+   "quality",
+   "yield",
+   "delivery"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 15,
+  "created_at": {
+   "$date": "2026-11-26T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 112,
+  "order_id": 279,
+  "variety_code": "KWS-SBT-012",
+  "rating": 5,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS LUMORA.",
+  "tags": [
+   "emergence",
+   "price",
+   "disease"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 21,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 129,
+  "order_id": 118,
+  "variety_code": "KWS-WWT-022",
+  "rating": 5,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Junent. We will compare with other varieties next year.",
+  "tags": [
+   "quality"
+  ],
+  "channel": "Email",
+  "helpful_votes": 2,
+  "created_at": {
+   "$date": "2026-01-19T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 59,
+  "order_id": 248,
+  "variety_code": "KWS-CRN-012",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Alita.",
+  "tags": [
+   "price",
+   "delivery",
+   "disease"
+  ],
+  "channel": "Email",
+  "helpful_votes": 10,
+  "created_at": {
+   "$date": "2026-09-14T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 118,
+  "order_id": 98,
+  "variety_code": "KWS-WWT-017",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Orys.",
+  "tags": [
+   "disease",
+   "emergence"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 15,
+  "created_at": {
+   "$date": "2025-10-09T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 113,
+  "order_id": 262,
+  "variety_code": "KWS-SBT-001",
+  "rating": 1,
+  "title": "High disease pressure",
+  "comment": "High disease pressure, tolerance weaker than advertised with KWS PRAANDO.",
+  "tags": [
+   "price"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 12,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 68,
+  "order_id": 276,
+  "variety_code": "KWS-SBT-009",
+  "rating": 4,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS ROSILO. Advisor support was helpful.",
+  "tags": [
+   "support",
+   "emergence",
+   "delivery"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 21,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 2,
+  "order_id": 67,
+  "variety_code": "KWS-RYE-008",
+  "rating": 1,
+  "title": "High disease pressure",
+  "comment": "High disease pressure, tolerance weaker than advertised with KWS Norano. Advisor support was helpful.",
+  "tags": [
+   "disease"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 21,
+  "created_at": {
+   "$date": "2025-09-26T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 114,
+  "order_id": 162,
+  "variety_code": "KWS-CRN-004",
+  "rating": 3,
+  "title": "Average yield",
+  "comment": "Average yield, acceptable quality with KWS Braita.",
+  "tags": [
+   "yield"
+  ],
+  "channel": "Email",
+  "helpful_votes": 25,
+  "created_at": {
+   "$date": "2026-03-15T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 12,
+  "order_id": 281,
+  "variety_code": "KWS-WWT-016",
+  "rating": 4,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Lumilo. Would order again next season.",
+  "tags": [
+   "disease",
+   "quality"
+  ],
+  "channel": "Email",
+  "helpful_votes": 5,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 18,
+  "order_id": 9,
+  "variety_code": "KWS-WWT-014",
+  "rating": 2,
+  "title": "Delivery problems and damaged bags",
+  "comment": "Delivery problems and damaged bags with KWS Mararo. Would order again next season.",
+  "tags": [
+   "delivery",
+   "price"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 11,
+  "created_at": {
+   "$date": "2025-04-26T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2025-04-28T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 115,
+  "order_id": 126,
+  "variety_code": "KWS-OSR-007",
+  "rating": 2,
+  "title": "High disease pressure",
+  "comment": "High disease pressure, tolerance weaker than advertised with KWS Torium. We will compare with other varieties next year.",
+  "tags": [
+   "quality",
+   "disease",
+   "emergence"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 19,
+  "created_at": {
+   "$date": "2025-12-31T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-01-03T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 121,
+  "order_id": 155,
+  "variety_code": "KWS-WWT-004",
+  "rating": 4,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Valano. Would order again next season.",
+  "tags": [
+   "quality",
+   "emergence"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 14,
+  "created_at": {
+   "$date": "2026-04-24T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 139,
+  "order_id": 105,
+  "variety_code": "KWS-RYE-003",
+  "rating": 4,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS Quinent. Would order again next season.",
+  "tags": [
+   "support"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 0,
+  "created_at": {
+   "$date": "2026-01-21T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 11,
+  "order_id": 147,
+  "variety_code": "KWS-WWT-006",
+  "rating": 4,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Xanita. We will compare with other varieties next year.",
+  "tags": [
+   "disease",
+   "yield",
+   "support"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 3,
+  "created_at": {
+   "$date": "2026-01-19T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 103,
+  "order_id": 237,
+  "variety_code": "KWS-CRN-016",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Deleus.",
+  "tags": [
+   "yield",
+   "support"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 13,
+  "created_at": {
+   "$date": "2026-11-02T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 63,
+  "order_id": 295,
+  "variety_code": "KWS-BRL-007",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Kelon. We will compare with other varieties next year.",
+  "tags": [
+   "emergence"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 21,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 131,
+  "order_id": 199,
+  "variety_code": "KWS-CRN-020",
+  "rating": 2,
+  "title": "Poor emergence after cold spell",
+  "comment": "Poor emergence after cold spell with KWS Torora.",
+  "tags": [
+   "disease",
+   "support"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 15,
+  "created_at": {
+   "$date": "2026-08-13T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-08-15T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 17,
+  "order_id": 136,
+  "variety_code": "KWS-CRN-014",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Ulando.",
+  "tags": [
+   "support"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 10,
+  "created_at": {
+   "$date": "2026-03-05T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 85,
+  "order_id": 152,
+  "variety_code": "KWS-SBT-004",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS WILINA. Would order again next season.",
+  "tags": [
+   "disease",
+   "support",
+   "quality"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 11,
+  "created_at": {
+   "$date": "2026-03-15T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 102,
+  "order_id": 298,
+  "variety_code": "KWS-RYE-016",
+  "rating": 4,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Uleus. Advisor support was helpful.",
+  "tags": [
+   "disease"
+  ],
+  "channel": "Email",
+  "helpful_votes": 20,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 59,
+  "order_id": 202,
+  "variety_code": "KWS-SBT-007",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS GALILO. Advisor support was helpful.",
+  "tags": [
+   "disease",
+   "delivery"
+  ],
+  "channel": "Email",
+  "helpful_votes": 15,
+  "created_at": {
+   "$date": "2026-07-02T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 77,
+  "order_id": 29,
+  "variety_code": "KWS-BRL-012",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Solina.",
+  "tags": [
+   "disease",
+   "quality",
+   "price"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 19,
+  "created_at": {
+   "$date": "2025-05-19T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 10,
+  "order_id": 214,
+  "variety_code": "KWS-RYE-008",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Norano. Would order again next season.",
+  "tags": [
+   "quality",
+   "price",
+   "support"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 2,
+  "created_at": {
+   "$date": "2026-05-20T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 3,
+  "order_id": 310,
+  "variety_code": "KWS-CRN-012",
+  "rating": 2,
+  "title": "Yield below expectations on heavy soil",
+  "comment": "Yield below expectations on heavy soil with KWS Alita. Would order again next season.",
+  "tags": [
+   "disease"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 15,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-11-30T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 35,
+  "order_id": 30,
+  "variety_code": "KWS-SBT-020",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS QUINIDO. We will compare with other varieties next year.",
+  "tags": [
+   "disease",
+   "price"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 22,
+  "created_at": {
+   "$date": "2025-06-28T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 34,
+  "order_id": 31,
+  "variety_code": "KWS-WWT-015",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Wililo. Advisor support was helpful.",
+  "tags": [
+   "disease",
+   "quality",
+   "delivery"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 3,
+  "created_at": {
+   "$date": "2025-09-03T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 114,
+  "order_id": 94,
+  "variety_code": "KWS-SBT-002",
+  "rating": 2,
+  "title": "Poor emergence after cold spell",
+  "comment": "Poor emergence after cold spell with KWS DELINA. We will compare with other varieties next year.",
+  "tags": [
+   "price",
+   "quality",
+   "emergence"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 18,
+  "created_at": {
+   "$date": "2025-11-12T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2025-11-13T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 22,
+  "order_id": 287,
+  "variety_code": "KWS-CRN-017",
+  "rating": 3,
+  "title": "Solid variety but slower early growth than expected",
+  "comment": "Solid variety but slower early growth than expected with KWS Rosaro. Advisor support was helpful.",
+  "tags": [
+   "emergence",
+   "delivery"
+  ],
+  "channel": "Email",
+  "helpful_votes": 7,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 97,
+  "order_id": 106,
+  "variety_code": "KWS-SBT-006",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS FORITA.",
+  "tags": [
+   "price"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 21,
+  "created_at": {
+   "$date": "2025-12-11T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 145,
+  "order_id": 269,
+  "variety_code": "KWS-SBT-008",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS XANEX. We will compare with other varieties next year.",
+  "tags": [
+   "disease"
+  ],
+  "channel": "Email",
+  "helpful_votes": 10,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 57,
+  "order_id": 16,
+  "variety_code": "KWS-RYE-002",
+  "rating": 1,
+  "title": "Poor emergence after cold spell",
+  "comment": "Poor emergence after cold spell with KWS Braora.",
+  "tags": [
+   "support",
+   "disease",
+   "emergence"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 8,
+  "created_at": {
+   "$date": "2025-03-30T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2025-03-31T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 64,
+  "order_id": 184,
+  "variety_code": "KWS-BRL-001",
+  "rating": 4,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS Norilo.",
+  "tags": [
+   "support",
+   "emergence",
+   "disease"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 1,
+  "created_at": {
+   "$date": "2026-04-18T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 148,
+  "order_id": 99,
+  "variety_code": "KWS-CRN-005",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Forent. Would order again next season.",
+  "tags": [
+   "yield",
+   "price",
+   "delivery"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 9,
+  "created_at": {
+   "$date": "2025-10-07T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 104,
+  "order_id": 45,
+  "variety_code": "KWS-OSR-002",
+  "rating": 4,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Galaro.",
+  "tags": [
+   "emergence",
+   "disease"
+  ],
+  "channel": "Email",
+  "helpful_votes": 12,
+  "created_at": {
+   "$date": "2025-08-26T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 22,
+  "order_id": 54,
+  "variety_code": "KWS-WWT-006",
+  "rating": 4,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Xanita.",
+  "tags": [
+   "yield"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 0,
+  "created_at": {
+   "$date": "2025-06-09T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 53,
+  "order_id": 227,
+  "variety_code": "KWS-CRN-007",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Forora. We will compare with other varieties next year.",
+  "tags": [
+   "price"
+  ],
+  "channel": "Email",
+  "helpful_votes": 2,
+  "created_at": {
+   "$date": "2026-07-09T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 13,
+  "order_id": 154,
+  "variety_code": "KWS-OSR-016",
+  "rating": 4,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Zelon.",
+  "tags": [
+   "delivery"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 11,
+  "created_at": {
+   "$date": "2026-03-29T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 91,
+  "order_id": 144,
+  "variety_code": "KWS-OSR-010",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Alaro.",
+  "tags": [
+   "support"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 18,
+  "created_at": {
+   "$date": "2026-01-20T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 26,
+  "order_id": 82,
+  "variety_code": "KWS-BRL-004",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Orando.",
+  "tags": [
+   "emergence"
+  ],
+  "channel": "Email",
+  "helpful_votes": 2,
+  "created_at": {
+   "$date": "2025-10-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 41,
+  "order_id": 177,
+  "variety_code": "KWS-CRN-018",
+  "rating": 3,
+  "title": "Performed well",
+  "comment": "Performed well, though lodging on one field with KWS Kelaro.",
+  "tags": [
+   "emergence",
+   "support"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 11,
+  "created_at": {
+   "$date": "2026-04-09T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 93,
+  "order_id": 116,
+  "variety_code": "KWS-OSR-013",
+  "rating": 5,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Xanys. Would order again next season.",
+  "tags": [
+   "disease",
+   "delivery"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 13,
+  "created_at": {
+   "$date": "2025-10-25T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 142,
+  "order_id": 12,
+  "variety_code": "KWS-OSR-019",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Xanano.",
+  "tags": [
+   "delivery",
+   "yield",
+   "support"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 4,
+  "created_at": {
+   "$date": "2025-05-24T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 39,
+  "order_id": 163,
+  "variety_code": "KWS-CRN-004",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Braita. We will compare with other varieties next year.",
+  "tags": [
+   "support"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 22,
+  "created_at": {
+   "$date": "2026-04-12T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 39,
+  "order_id": 278,
+  "variety_code": "KWS-SBT-004",
+  "rating": 4,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS WILINA. Advisor support was helpful.",
+  "tags": [
+   "support",
+   "quality"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 9,
+  "created_at": {
+   "$date": "2026-11-15T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 40,
+  "order_id": 123,
+  "variety_code": "KWS-SBT-008",
+  "rating": 5,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS XANEX.",
+  "tags": [
+   "emergence",
+   "quality",
+   "support"
+  ],
+  "channel": "Email",
+  "helpful_votes": 0,
+  "created_at": {
+   "$date": "2025-11-26T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 91,
+  "order_id": 141,
+  "variety_code": "KWS-WWT-014",
+  "rating": 3,
+  "title": "Average yield",
+  "comment": "Average yield, acceptable quality with KWS Mararo. Advisor support was helpful.",
+  "tags": [
+   "emergence"
+  ],
+  "channel": "Email",
+  "helpful_votes": 6,
+  "created_at": {
+   "$date": "2025-12-22T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 134,
+  "order_id": 221,
+  "variety_code": "KWS-CRN-023",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Zelaro. Would order again next season.",
+  "tags": [
+   "quality"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 14,
+  "created_at": {
+   "$date": "2026-09-12T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 97,
+  "order_id": 312,
+  "variety_code": "KWS-WWT-003",
+  "rating": 1,
+  "title": "Poor emergence after cold spell",
+  "comment": "Poor emergence after cold spell with KWS Galando.",
+  "tags": [
+   "delivery",
+   "disease",
+   "yield"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 20,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-11-30T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 96,
+  "order_id": 86,
+  "variety_code": "KWS-OSR-002",
+  "rating": 2,
+  "title": "Yield below expectations on heavy soil",
+  "comment": "Yield below expectations on heavy soil with KWS Galaro. Would order again next season.",
+  "tags": [
+   "quality",
+   "yield"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 22,
+  "created_at": {
+   "$date": "2025-11-15T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2025-11-21T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 108,
+  "order_id": 42,
+  "variety_code": "KWS-OSR-007",
+  "rating": 3,
+  "title": "Good results but seed delivery was late",
+  "comment": "Good results but seed delivery was late with KWS Torium. Advisor support was helpful.",
+  "tags": [
+   "delivery"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 0,
+  "created_at": {
+   "$date": "2025-08-29T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 136,
+  "order_id": 306,
+  "variety_code": "KWS-RYE-001",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Quineus. Advisor support was helpful.",
+  "tags": [
+   "quality",
+   "emergence",
+   "price"
+  ],
+  "channel": "Email",
+  "helpful_votes": 10,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 49,
+  "order_id": 282,
+  "variety_code": "KWS-OSR-004",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Keleus.",
+  "tags": [
+   "emergence"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 14,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 137,
+  "order_id": 49,
+  "variety_code": "KWS-CRN-018",
+  "rating": 3,
+  "title": "Average yield",
+  "comment": "Average yield, acceptable quality with KWS Kelaro. We will compare with other varieties next year.",
+  "tags": [
+   "quality"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 25,
+  "created_at": {
+   "$date": "2025-07-14T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 20,
+  "order_id": 160,
+  "variety_code": "KWS-WWT-022",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Junent.",
+  "tags": [
+   "yield"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 17,
+  "created_at": {
+   "$date": "2026-03-07T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 54,
+  "order_id": 255,
+  "variety_code": "KWS-OSR-003",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Braando. Advisor support was helpful.",
+  "tags": [
+   "delivery",
+   "disease"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 20,
+  "created_at": {
+   "$date": "2026-08-10T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 40,
+  "order_id": 57,
+  "variety_code": "KWS-OSR-007",
+  "rating": 3,
+  "title": "Average yield",
+  "comment": "Average yield, acceptable quality with KWS Torium. We will compare with other varieties next year.",
+  "tags": [
+   "emergence"
+  ],
+  "channel": "Email",
+  "helpful_votes": 4,
+  "created_at": {
+   "$date": "2025-10-05T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 110,
+  "order_id": 203,
+  "variety_code": "KWS-SBT-023",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS CELON.",
+  "tags": [
+   "delivery",
+   "quality",
+   "yield"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 6,
+  "created_at": {
+   "$date": "2026-09-16T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 52,
+  "order_id": 102,
+  "variety_code": "KWS-RYE-015",
+  "rating": 4,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Junina.",
+  "tags": [
+   "price",
+   "support"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 19,
+  "created_at": {
+   "$date": "2025-10-18T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 76,
+  "order_id": 71,
+  "variety_code": "KWS-CRN-004",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Braita. Would order again next season.",
+  "tags": [
+   "yield"
+  ],
+  "channel": "Email",
+  "helpful_votes": 12,
+  "created_at": {
+   "$date": "2025-08-31T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 57,
+  "order_id": 285,
+  "variety_code": "KWS-SBT-003",
+  "rating": 5,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS SOLYS. Would order again next season.",
+  "tags": [
+   "quality",
+   "price"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 15,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 7,
+  "order_id": 95,
+  "variety_code": "KWS-CRN-004",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Braita. We will compare with other varieties next year.",
+  "tags": [
+   "delivery",
+   "disease"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 19,
+  "created_at": {
+   "$date": "2025-11-02T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 33,
+  "order_id": 120,
+  "variety_code": "KWS-SBT-004",
+  "rating": 4,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS WILINA.",
+  "tags": [
+   "emergence",
+   "support"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 13,
+  "created_at": {
+   "$date": "2026-02-01T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 64,
+  "order_id": 184,
+  "variety_code": "KWS-BRL-001",
+  "rating": 4,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS Norilo. Would order again next season.",
+  "tags": [
+   "quality",
+   "delivery",
+   "emergence"
+  ],
+  "channel": "Email",
+  "helpful_votes": 14,
+  "created_at": {
+   "$date": "2026-05-07T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 14,
+  "order_id": 206,
+  "variety_code": "KWS-SBT-013",
+  "rating": 1,
+  "title": "Yield below expectations on heavy soil",
+  "comment": "Yield below expectations on heavy soil with KWS WILYS. Would order again next season.",
+  "tags": [
+   "delivery"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 17,
+  "created_at": {
+   "$date": "2026-06-22T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-06-29T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 18,
+  "order_id": 148,
+  "variety_code": "KWS-WWT-004",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Valano. Advisor support was helpful.",
+  "tags": [
+   "quality"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 14,
+  "created_at": {
+   "$date": "2026-01-24T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 34,
+  "order_id": 31,
+  "variety_code": "KWS-SBT-010",
+  "rating": 3,
+  "title": "Solid variety but slower early growth than expected",
+  "comment": "Solid variety but slower early growth than expected with KWS NORIUM. Would order again next season.",
+  "tags": [
+   "price",
+   "yield"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 19,
+  "created_at": {
+   "$date": "2025-07-19T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 57,
+  "order_id": 285,
+  "variety_code": "KWS-SBT-012",
+  "rating": 2,
+  "title": "Poor emergence after cold spell",
+  "comment": "Poor emergence after cold spell with KWS LUMORA. We will compare with other varieties next year.",
+  "tags": [
+   "yield",
+   "quality"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 23,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 56,
+  "order_id": 186,
+  "variety_code": "KWS-SBT-010",
+  "rating": 3,
+  "title": "Average yield",
+  "comment": "Average yield, acceptable quality with KWS NORIUM. Advisor support was helpful.",
+  "tags": [
+   "yield"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 23,
+  "created_at": {
+   "$date": "2026-04-27T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 47,
+  "order_id": 241,
+  "variety_code": "KWS-OSR-013",
+  "rating": 5,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS Xanys. We will compare with other varieties next year.",
+  "tags": [
+   "quality",
+   "yield",
+   "price"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 18,
+  "created_at": {
+   "$date": "2026-10-04T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 62,
+  "order_id": 297,
+  "variety_code": "KWS-RYE-004",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Zelium.",
+  "tags": [
+   "disease",
+   "delivery"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 23,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 104,
+  "order_id": 45,
+  "variety_code": "KWS-OSR-016",
+  "rating": 3,
+  "title": "Average yield",
+  "comment": "Average yield, acceptable quality with KWS Zelon.",
+  "tags": [
+   "yield",
+   "delivery"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 2,
+  "created_at": {
+   "$date": "2025-08-26T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 48,
+  "order_id": 218,
+  "variety_code": "KWS-CRN-026",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Kelano. Advisor support was helpful.",
+  "tags": [
+   "quality",
+   "delivery",
+   "yield"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 13,
+  "created_at": {
+   "$date": "2026-08-29T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 96,
+  "order_id": 86,
+  "variety_code": "KWS-WWT-007",
+  "rating": 4,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Emaro.",
+  "tags": [
+   "price"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 12,
+  "created_at": {
+   "$date": "2025-10-13T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 146,
+  "order_id": 180,
+  "variety_code": "KWS-CRN-005",
+  "rating": 3,
+  "title": "Solid variety but slower early growth than expected",
+  "comment": "Solid variety but slower early growth than expected with KWS Forent. Would order again next season.",
+  "tags": [
+   "support",
+   "emergence"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 11,
+  "created_at": {
+   "$date": "2026-08-14T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 147,
+  "order_id": 249,
+  "variety_code": "KWS-SBT-017",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS CELENT. We will compare with other varieties next year.",
+  "tags": [
+   "quality",
+   "yield",
+   "emergence"
+  ],
+  "channel": "Email",
+  "helpful_votes": 4,
+  "created_at": {
+   "$date": "2026-08-05T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 31,
+  "order_id": 92,
+  "variety_code": "KWS-CRN-025",
+  "rating": 4,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Helon.",
+  "tags": [
+   "support"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 25,
+  "created_at": {
+   "$date": "2025-09-09T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 98,
+  "order_id": 172,
+  "variety_code": "KWS-WWT-014",
+  "rating": 5,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS Mararo.",
+  "tags": [
+   "emergence",
+   "delivery",
+   "quality"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 17,
+  "created_at": {
+   "$date": "2026-05-14T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 41,
+  "order_id": 177,
+  "variety_code": "KWS-CRN-018",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Kelaro. We will compare with other varieties next year.",
+  "tags": [
+   "emergence",
+   "quality"
+  ],
+  "channel": "Email",
+  "helpful_votes": 15,
+  "created_at": {
+   "$date": "2026-04-05T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 134,
+  "order_id": 117,
+  "variety_code": "KWS-BRL-005",
+  "rating": 3,
+  "title": "Good results but seed delivery was late",
+  "comment": "Good results but seed delivery was late with KWS Toron.",
+  "tags": [
+   "disease",
+   "quality"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 23,
+  "created_at": {
+   "$date": "2026-02-18T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 97,
+  "order_id": 106,
+  "variety_code": "KWS-SBT-006",
+  "rating": 5,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS FORITA.",
+  "tags": [
+   "support",
+   "delivery"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 22,
+  "created_at": {
+   "$date": "2026-02-19T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 11,
+  "order_id": 147,
+  "variety_code": "KWS-WWT-016",
+  "rating": 4,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Lumilo. Would order again next season.",
+  "tags": [
+   "yield",
+   "support",
+   "disease"
+  ],
+  "channel": "Email",
+  "helpful_votes": 16,
+  "created_at": {
+   "$date": "2026-05-14T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 121,
+  "order_id": 251,
+  "variety_code": "KWS-SBT-012",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS LUMORA.",
+  "tags": [
+   "yield",
+   "price",
+   "delivery"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 7,
+  "created_at": {
+   "$date": "2026-08-13T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 77,
+  "order_id": 204,
+  "variety_code": "KWS-BRL-011",
+  "rating": 5,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Soleus.",
+  "tags": [
+   "support",
+   "quality"
+  ],
+  "channel": "Email",
+  "helpful_votes": 11,
+  "created_at": {
+   "$date": "2026-08-01T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 134,
+  "order_id": 157,
+  "variety_code": "KWS-SBT-014",
+  "rating": 4,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS JUNYS.",
+  "tags": [
+   "disease"
+  ],
+  "channel": "Email",
+  "helpful_votes": 7,
+  "created_at": {
+   "$date": "2026-02-09T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 133,
+  "order_id": 114,
+  "variety_code": "KWS-WWT-015",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Wililo. Advisor support was helpful.",
+  "tags": [
+   "quality"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 14,
+  "created_at": {
+   "$date": "2025-11-29T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 112,
+  "order_id": 279,
+  "variety_code": "KWS-SBT-005",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS ORON. Would order again next season.",
+  "tags": [
+   "quality",
+   "price"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 12,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 104,
+  "order_id": 240,
+  "variety_code": "KWS-OSR-018",
+  "rating": 4,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Ixando. We will compare with other varieties next year.",
+  "tags": [
+   "price",
+   "disease",
+   "quality"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 18,
+  "created_at": {
+   "$date": "2026-11-02T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 48,
+  "order_id": 218,
+  "variety_code": "KWS-RYE-004",
+  "rating": 2,
+  "title": "High disease pressure",
+  "comment": "High disease pressure, tolerance weaker than advertised with KWS Zelium.",
+  "tags": [
+   "delivery",
+   "emergence",
+   "yield"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 14,
+  "created_at": {
+   "$date": "2026-07-29T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-08-02T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 83,
+  "order_id": 88,
+  "variety_code": "KWS-CRN-014",
+  "rating": 1,
+  "title": "Delivery problems and damaged bags",
+  "comment": "Delivery problems and damaged bags with KWS Ulando.",
+  "tags": [
+   "disease",
+   "quality",
+   "delivery"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 13,
+  "created_at": {
+   "$date": "2025-09-01T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2025-09-04T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 76,
+  "order_id": 71,
+  "variety_code": "KWS-CRN-004",
+  "rating": 4,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Braita.",
+  "tags": [
+   "price"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 10,
+  "created_at": {
+   "$date": "2025-09-29T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 61,
+  "order_id": 121,
+  "variety_code": "KWS-WWT-018",
+  "rating": 4,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Norent. Would order again next season.",
+  "tags": [
+   "support",
+   "yield",
+   "quality"
+  ],
+  "channel": "Email",
+  "helpful_votes": 6,
+  "created_at": {
+   "$date": "2026-01-06T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 79,
+  "order_id": 231,
+  "variety_code": "KWS-BRL-011",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Soleus. We will compare with other varieties next year.",
+  "tags": [
+   "quality",
+   "disease"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 7,
+  "created_at": {
+   "$date": "2026-06-27T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 114,
+  "order_id": 10,
+  "variety_code": "KWS-WWT-010",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Foron. Would order again next season.",
+  "tags": [
+   "yield",
+   "price",
+   "disease"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 2,
+  "created_at": {
+   "$date": "2025-03-21T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 64,
+  "order_id": 184,
+  "variety_code": "KWS-BRL-001",
+  "rating": 3,
+  "title": "Good results but seed delivery was late",
+  "comment": "Good results but seed delivery was late with KWS Norilo.",
+  "tags": [
+   "emergence",
+   "yield"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 9,
+  "created_at": {
+   "$date": "2026-06-16T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 93,
+  "order_id": 254,
+  "variety_code": "KWS-WWT-010",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Foron. Advisor support was helpful.",
+  "tags": [
+   "yield",
+   "disease",
+   "support"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 9,
+  "created_at": {
+   "$date": "2026-09-04T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 54,
+  "order_id": 255,
+  "variety_code": "KWS-WWT-016",
+  "rating": 4,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Lumilo. Would order again next season.",
+  "tags": [
+   "quality"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 4,
+  "created_at": {
+   "$date": "2026-11-18T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 73,
+  "order_id": 288,
+  "variety_code": "KWS-RYE-015",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Junina.",
+  "tags": [
+   "delivery"
+  ],
+  "channel": "Email",
+  "helpful_votes": 24,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 118,
+  "order_id": 38,
+  "variety_code": "KWS-SBT-010",
+  "rating": 3,
+  "title": "Performed well",
+  "comment": "Performed well, though lodging on one field with KWS NORIUM.",
+  "tags": [
+   "delivery",
+   "yield",
+   "quality"
+  ],
+  "channel": "Email",
+  "helpful_votes": 16,
+  "created_at": {
+   "$date": "2025-07-16T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 78,
+  "order_id": 44,
+  "variety_code": "KWS-CRN-004",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Braita. Would order again next season.",
+  "tags": [
+   "emergence",
+   "quality"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 3,
+  "created_at": {
+   "$date": "2025-09-07T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 42,
+  "order_id": 142,
+  "variety_code": "KWS-SBT-021",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS NOREUS. Would order again next season.",
+  "tags": [
+   "support"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 24,
+  "created_at": {
+   "$date": "2025-12-31T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 134,
+  "order_id": 221,
+  "variety_code": "KWS-CRN-012",
+  "rating": 4,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Alita.",
+  "tags": [
+   "support"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 6,
+  "created_at": {
+   "$date": "2026-08-05T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 1,
+  "order_id": 197,
+  "variety_code": "KWS-CRN-008",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Marex.",
+  "tags": [
+   "disease"
+  ],
+  "channel": "Email",
+  "helpful_votes": 17,
+  "created_at": {
+   "$date": "2026-09-11T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 113,
+  "order_id": 242,
+  "variety_code": "KWS-SBT-004",
+  "rating": 3,
+  "title": "Good results but seed delivery was late",
+  "comment": "Good results but seed delivery was late with KWS WILINA. Advisor support was helpful.",
+  "tags": [
+   "support",
+   "disease"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 18,
+  "created_at": {
+   "$date": "2026-07-17T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 53,
+  "order_id": 227,
+  "variety_code": "KWS-CRN-007",
+  "rating": 1,
+  "title": "High disease pressure",
+  "comment": "High disease pressure, tolerance weaker than advertised with KWS Forora.",
+  "tags": [
+   "yield",
+   "disease"
+  ],
+  "channel": "Email",
+  "helpful_votes": 19,
+  "created_at": {
+   "$date": "2026-07-16T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 43,
+  "order_id": 284,
+  "variety_code": "KWS-SBT-004",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS WILINA. Would order again next season.",
+  "tags": [
+   "quality",
+   "emergence",
+   "support"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 19,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 49,
+  "order_id": 282,
+  "variety_code": "KWS-OSR-004",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Keleus.",
+  "tags": [
+   "delivery",
+   "emergence",
+   "price"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 10,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 68,
+  "order_id": 182,
+  "variety_code": "KWS-CRN-026",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Kelano. We will compare with other varieties next year.",
+  "tags": [
+   "emergence",
+   "price"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 24,
+  "created_at": {
+   "$date": "2026-05-20T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 37,
+  "order_id": 263,
+  "variety_code": "KWS-SBT-018",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS CELANDO.",
+  "tags": [
+   "disease"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 22,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 9,
+  "order_id": 74,
+  "variety_code": "KWS-WWT-015",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Wililo. Advisor support was helpful.",
+  "tags": [
+   "quality",
+   "yield",
+   "disease"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 14,
+  "created_at": {
+   "$date": "2025-08-20T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 40,
+  "order_id": 57,
+  "variety_code": "KWS-SBT-020",
+  "rating": 1,
+  "title": "Poor emergence after cold spell",
+  "comment": "Poor emergence after cold spell with KWS QUINIDO.",
+  "tags": [
+   "delivery",
+   "price",
+   "yield"
+  ],
+  "channel": "Email",
+  "helpful_votes": 5,
+  "created_at": {
+   "$date": "2025-07-04T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 110,
+  "order_id": 64,
+  "variety_code": "KWS-OSR-006",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Rosina. Advisor support was helpful.",
+  "tags": [
+   "quality",
+   "price",
+   "delivery"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 21,
+  "created_at": {
+   "$date": "2025-08-10T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 62,
+  "order_id": 297,
+  "variety_code": "KWS-CRN-003",
+  "rating": 4,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS Galent. We will compare with other varieties next year.",
+  "tags": [
+   "price",
+   "yield",
+   "disease"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 24,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 110,
+  "order_id": 209,
+  "variety_code": "KWS-SBT-001",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS PRAANDO.",
+  "tags": [
+   "yield",
+   "price",
+   "quality"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 21,
+  "created_at": {
+   "$date": "2026-08-16T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 34,
+  "order_id": 35,
+  "variety_code": "KWS-BRL-007",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Kelon.",
+  "tags": [
+   "disease"
+  ],
+  "channel": "Email",
+  "helpful_votes": 18,
+  "created_at": {
+   "$date": "2025-06-08T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 93,
+  "order_id": 116,
+  "variety_code": "KWS-CRN-025",
+  "rating": 1,
+  "title": "High disease pressure",
+  "comment": "High disease pressure, tolerance weaker than advertised with KWS Helon.",
+  "tags": [
+   "yield",
+   "support",
+   "price"
+  ],
+  "channel": "Email",
+  "helpful_votes": 16,
+  "created_at": {
+   "$date": "2025-12-04T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2025-12-09T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 129,
+  "order_id": 118,
+  "variety_code": "KWS-WWT-022",
+  "rating": 5,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Junent. Advisor support was helpful.",
+  "tags": [
+   "disease",
+   "delivery"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 5,
+  "created_at": {
+   "$date": "2026-01-23T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 80,
+  "order_id": 96,
+  "variety_code": "KWS-OSR-004",
+  "rating": 4,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Keleus.",
+  "tags": [
+   "yield"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 17,
+  "created_at": {
+   "$date": "2025-11-07T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 61,
+  "order_id": 171,
+  "variety_code": "KWS-WWT-004",
+  "rating": 5,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS Valano. We will compare with other varieties next year.",
+  "tags": [
+   "emergence"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 12,
+  "created_at": {
+   "$date": "2026-06-03T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 88,
+  "order_id": 107,
+  "variety_code": "KWS-OSR-002",
+  "rating": 4,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Galaro.",
+  "tags": [
+   "disease",
+   "quality",
+   "yield"
+  ],
+  "channel": "Email",
+  "helpful_votes": 20,
+  "created_at": {
+   "$date": "2025-12-19T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 78,
+  "order_id": 3,
+  "variety_code": "KWS-CRN-024",
+  "rating": 4,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS Norando.",
+  "tags": [
+   "yield",
+   "delivery",
+   "price"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 24,
+  "created_at": {
+   "$date": "2025-06-16T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 36,
+  "order_id": 253,
+  "variety_code": "KWS-SBT-023",
+  "rating": 3,
+  "title": "Performed well",
+  "comment": "Performed well, though lodging on one field with KWS CELON. Advisor support was helpful.",
+  "tags": [
+   "price",
+   "delivery"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 0,
+  "created_at": {
+   "$date": "2026-11-18T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 80,
+  "order_id": 7,
+  "variety_code": "KWS-CRN-024",
+  "rating": 2,
+  "title": "Yield below expectations on heavy soil",
+  "comment": "Yield below expectations on heavy soil with KWS Norando.",
+  "tags": [
+   "delivery"
+  ],
+  "channel": "Email",
+  "helpful_votes": 0,
+  "created_at": {
+   "$date": "2025-04-06T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2025-04-09T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 113,
+  "order_id": 52,
+  "variety_code": "KWS-RYE-008",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Norano. Advisor support was helpful.",
+  "tags": [
+   "support",
+   "price"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 17,
+  "created_at": {
+   "$date": "2025-10-01T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 13,
+  "order_id": 176,
+  "variety_code": "KWS-SBT-024",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS FORILO. Advisor support was helpful.",
+  "tags": [
+   "yield",
+   "disease",
+   "delivery"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 15,
+  "created_at": {
+   "$date": "2026-04-27T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 113,
+  "order_id": 262,
+  "variety_code": "KWS-OSR-006",
+  "rating": 3,
+  "title": "Solid variety but slower early growth than expected",
+  "comment": "Solid variety but slower early growth than expected with KWS Rosina. Would order again next season.",
+  "tags": [
+   "price",
+   "disease"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 20,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 41,
+  "order_id": 27,
+  "variety_code": "KWS-RYE-003",
+  "rating": 5,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Quinent. Advisor support was helpful.",
+  "tags": [
+   "disease",
+   "yield",
+   "emergence"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 13,
+  "created_at": {
+   "$date": "2025-05-13T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 48,
+  "order_id": 129,
+  "variety_code": "KWS-RYE-002",
+  "rating": 3,
+  "title": "Average yield",
+  "comment": "Average yield, acceptable quality with KWS Braora. Would order again next season.",
+  "tags": [
+   "disease"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 16,
+  "created_at": {
+   "$date": "2026-01-02T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 33,
+  "order_id": 228,
+  "variety_code": "KWS-WWT-012",
+  "rating": 5,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Braano. Advisor support was helpful.",
+  "tags": [
+   "price",
+   "emergence"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 1,
+  "created_at": {
+   "$date": "2026-08-07T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 134,
+  "order_id": 26,
+  "variety_code": "KWS-WWT-002",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Wilando.",
+  "tags": [
+   "support",
+   "emergence",
+   "disease"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 4,
+  "created_at": {
+   "$date": "2025-06-19T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 77,
+  "order_id": 70,
+  "variety_code": "KWS-SBT-004",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS WILINA. Advisor support was helpful.",
+  "tags": [
+   "quality",
+   "delivery",
+   "yield"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 11,
+  "created_at": {
+   "$date": "2025-09-13T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 129,
+  "order_id": 159,
+  "variety_code": "KWS-CRN-009",
+  "rating": 3,
+  "title": "Performed well",
+  "comment": "Performed well, though lodging on one field with KWS Roson. We will compare with other varieties next year.",
+  "tags": [
+   "support",
+   "quality",
+   "price"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 18,
+  "created_at": {
+   "$date": "2026-05-24T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 7,
+  "order_id": 95,
+  "variety_code": "KWS-CRN-004",
+  "rating": 4,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Braita. Would order again next season.",
+  "tags": [
+   "support",
+   "delivery",
+   "quality"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 17,
+  "created_at": {
+   "$date": "2025-09-17T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 39,
+  "order_id": 51,
+  "variety_code": "KWS-OSR-012",
+  "rating": 3,
+  "title": "Good results but seed delivery was late",
+  "comment": "Good results but seed delivery was late with KWS Delando.",
+  "tags": [
+   "price",
+   "disease",
+   "quality"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 5,
+  "created_at": {
+   "$date": "2025-07-16T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 24,
+  "order_id": 91,
+  "variety_code": "KWS-OSR-020",
+  "rating": 5,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Kelina. We will compare with other varieties next year.",
+  "tags": [
+   "delivery",
+   "quality"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 21,
+  "created_at": {
+   "$date": "2025-09-26T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 40,
+  "order_id": 123,
+  "variety_code": "KWS-SBT-008",
+  "rating": 4,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS XANEX.",
+  "tags": [
+   "emergence",
+   "support"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 4,
+  "created_at": {
+   "$date": "2025-12-17T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 134,
+  "order_id": 221,
+  "variety_code": "KWS-CRN-023",
+  "rating": 2,
+  "title": "Yield below expectations on heavy soil",
+  "comment": "Yield below expectations on heavy soil with KWS Zelaro.",
+  "tags": [
+   "support",
+   "quality",
+   "disease"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 0,
+  "created_at": {
+   "$date": "2026-06-03T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-06-07T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 45,
+  "order_id": 307,
+  "variety_code": "KWS-CRN-012",
+  "rating": 5,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS Alita. Would order again next season.",
+  "tags": [
+   "emergence",
+   "price"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 22,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 2,
+  "order_id": 294,
+  "variety_code": "KWS-RYE-013",
+  "rating": 3,
+  "title": "Performed well",
+  "comment": "Performed well, though lodging on one field with KWS Solita. Would order again next season.",
+  "tags": [
+   "yield",
+   "delivery"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 0,
+  "created_at": {
+   "$date": "2026-11-27T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 68,
+  "order_id": 182,
+  "variety_code": "KWS-CRN-026",
+  "rating": 5,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Kelano. We will compare with other varieties next year.",
+  "tags": [
+   "emergence",
+   "delivery",
+   "quality"
+  ],
+  "channel": "Email",
+  "helpful_votes": 3,
+  "created_at": {
+   "$date": "2026-07-03T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 44,
+  "order_id": 245,
+  "variety_code": "KWS-BRL-009",
+  "rating": 1,
+  "title": "Poor emergence after cold spell",
+  "comment": "Poor emergence after cold spell with KWS Praium.",
+  "tags": [
+   "price",
+   "yield",
+   "emergence"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 8,
+  "created_at": {
+   "$date": "2026-11-13T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-11-17T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 130,
+  "order_id": 149,
+  "variety_code": "KWS-RYE-013",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Solita. We will compare with other varieties next year.",
+  "tags": [
+   "support",
+   "price"
+  ],
+  "channel": "Email",
+  "helpful_votes": 21,
+  "created_at": {
+   "$date": "2026-05-18T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 61,
+  "order_id": 164,
+  "variety_code": "KWS-RYE-011",
+  "rating": 4,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Praido. Would order again next season.",
+  "tags": [
+   "support",
+   "emergence",
+   "price"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 23,
+  "created_at": {
+   "$date": "2026-07-08T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 57,
+  "order_id": 286,
+  "variety_code": "KWS-CRN-023",
+  "rating": 1,
+  "title": "Yield below expectations on heavy soil",
+  "comment": "Yield below expectations on heavy soil with KWS Zelaro. We will compare with other varieties next year.",
+  "tags": [
+   "price"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 21,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-11-30T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 117,
+  "order_id": 259,
+  "variety_code": "KWS-OSR-010",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Alaro.",
+  "tags": [
+   "disease",
+   "quality",
+   "delivery"
+  ],
+  "channel": "Email",
+  "helpful_votes": 17,
+  "created_at": {
+   "$date": "2026-11-21T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 122,
+  "order_id": 135,
+  "variety_code": "KWS-SBT-024",
+  "rating": 3,
+  "title": "Good results but seed delivery was late",
+  "comment": "Good results but seed delivery was late with KWS FORILO. Advisor support was helpful.",
+  "tags": [
+   "disease"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 5,
+  "created_at": {
+   "$date": "2026-02-18T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 119,
+  "order_id": 215,
+  "variety_code": "KWS-SBT-001",
+  "rating": 3,
+  "title": "Average yield",
+  "comment": "Average yield, acceptable quality with KWS PRAANDO.",
+  "tags": [
+   "support"
+  ],
+  "channel": "Email",
+  "helpful_votes": 25,
+  "created_at": {
+   "$date": "2026-08-10T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 91,
+  "order_id": 191,
+  "variety_code": "KWS-SBT-019",
+  "rating": 5,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS MARORA. We will compare with other varieties next year.",
+  "tags": [
+   "price",
+   "quality",
+   "support"
+  ],
+  "channel": "Email",
+  "helpful_votes": 17,
+  "created_at": {
+   "$date": "2026-05-11T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 76,
+  "order_id": 71,
+  "variety_code": "KWS-CRN-004",
+  "rating": 5,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS Braita. We will compare with other varieties next year.",
+  "tags": [
+   "emergence",
+   "disease",
+   "support"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 6,
+  "created_at": {
+   "$date": "2025-09-24T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 133,
+  "order_id": 93,
+  "variety_code": "KWS-CRN-018",
+  "rating": 3,
+  "title": "Good results but seed delivery was late",
+  "comment": "Good results but seed delivery was late with KWS Kelaro. We will compare with other varieties next year.",
+  "tags": [
+   "emergence",
+   "delivery",
+   "quality"
+  ],
+  "channel": "Email",
+  "helpful_votes": 20,
+  "created_at": {
+   "$date": "2025-12-10T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 108,
+  "order_id": 42,
+  "variety_code": "KWS-OSR-007",
+  "rating": 4,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Torium. Advisor support was helpful.",
+  "tags": [
+   "disease",
+   "yield"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 8,
+  "created_at": {
+   "$date": "2025-05-31T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 127,
+  "order_id": 22,
+  "variety_code": "KWS-BRL-011",
+  "rating": 4,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Soleus. Advisor support was helpful.",
+  "tags": [
+   "disease",
+   "emergence",
+   "delivery"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 25,
+  "created_at": {
+   "$date": "2025-05-29T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 118,
+  "order_id": 208,
+  "variety_code": "KWS-BRL-003",
+  "rating": 5,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Solaro.",
+  "tags": [
+   "yield",
+   "price",
+   "quality"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 23,
+  "created_at": {
+   "$date": "2026-08-31T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 121,
+  "order_id": 220,
+  "variety_code": "KWS-RYE-005",
+  "rating": 3,
+  "title": "Performed well",
+  "comment": "Performed well, though lodging on one field with KWS Quinex. Advisor support was helpful.",
+  "tags": [
+   "support",
+   "delivery"
+  ],
+  "channel": "Email",
+  "helpful_votes": 18,
+  "created_at": {
+   "$date": "2026-07-03T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 134,
+  "order_id": 210,
+  "variety_code": "KWS-WWT-014",
+  "rating": 1,
+  "title": "High disease pressure",
+  "comment": "High disease pressure, tolerance weaker than advertised with KWS Mararo. Advisor support was helpful.",
+  "tags": [
+   "support",
+   "yield",
+   "quality"
+  ],
+  "channel": "Email",
+  "helpful_votes": 13,
+  "created_at": {
+   "$date": "2026-08-12T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-08-19T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 52,
+  "order_id": 73,
+  "variety_code": "KWS-SBT-019",
+  "rating": 5,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS MARORA. Advisor support was helpful.",
+  "tags": [
+   "disease"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 4,
+  "created_at": {
+   "$date": "2025-08-10T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 14,
+  "order_id": 264,
+  "variety_code": "KWS-RYE-004",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Zelium.",
+  "tags": [
+   "support"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 6,
+  "created_at": {
+   "$date": "2026-10-20T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 57,
+  "order_id": 304,
+  "variety_code": "KWS-RYE-011",
+  "rating": 3,
+  "title": "Average yield",
+  "comment": "Average yield, acceptable quality with KWS Praido.",
+  "tags": [
+   "price",
+   "delivery",
+   "yield"
+  ],
+  "channel": "Email",
+  "helpful_votes": 2,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 87,
+  "order_id": 188,
+  "variety_code": "KWS-WWT-021",
+  "rating": 1,
+  "title": "Delivery problems and damaged bags",
+  "comment": "Delivery problems and damaged bags with KWS Valon. Advisor support was helpful.",
+  "tags": [
+   "delivery",
+   "price"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 24,
+  "created_at": {
+   "$date": "2026-04-30T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-05-05T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 79,
+  "order_id": 231,
+  "variety_code": "KWS-BRL-010",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Braent.",
+  "tags": [
+   "price"
+  ],
+  "channel": "Email",
+  "helpful_votes": 18,
+  "created_at": {
+   "$date": "2026-06-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 53,
+  "order_id": 65,
+  "variety_code": "KWS-SBT-002",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS DELINA.",
+  "tags": [
+   "disease",
+   "delivery"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 25,
+  "created_at": {
+   "$date": "2025-08-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 41,
+  "order_id": 177,
+  "variety_code": "KWS-CRN-018",
+  "rating": 5,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Kelaro. We will compare with other varieties next year.",
+  "tags": [
+   "emergence",
+   "delivery"
+  ],
+  "channel": "Email",
+  "helpful_votes": 17,
+  "created_at": {
+   "$date": "2026-06-17T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 62,
+  "order_id": 297,
+  "variety_code": "KWS-SBT-011",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS PRAORA. Advisor support was helpful.",
+  "tags": [
+   "delivery",
+   "support"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 6,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 42,
+  "order_id": 142,
+  "variety_code": "KWS-SBT-021",
+  "rating": 2,
+  "title": "High disease pressure",
+  "comment": "High disease pressure, tolerance weaker than advertised with KWS NOREUS.",
+  "tags": [
+   "disease"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 11,
+  "created_at": {
+   "$date": "2026-04-04T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2026-04-09T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 104,
+  "order_id": 45,
+  "variety_code": "KWS-WWT-015",
+  "rating": 3,
+  "title": "Good results but seed delivery was late",
+  "comment": "Good results but seed delivery was late with KWS Wililo.",
+  "tags": [
+   "delivery",
+   "emergence"
+  ],
+  "channel": "Email",
+  "helpful_votes": 3,
+  "created_at": {
+   "$date": "2025-08-27T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 91,
+  "order_id": 141,
+  "variety_code": "KWS-WWT-014",
+  "rating": 5,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Mararo. Advisor support was helpful.",
+  "tags": [
+   "emergence",
+   "support"
+  ],
+  "channel": "Email",
+  "helpful_votes": 10,
+  "created_at": {
+   "$date": "2025-12-27T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 82,
+  "order_id": 110,
+  "variety_code": "KWS-WWT-009",
+  "rating": 3,
+  "title": "Good results but seed delivery was late",
+  "comment": "Good results but seed delivery was late with KWS Ulent. We will compare with other varieties next year.",
+  "tags": [
+   "emergence"
+  ],
+  "channel": "Email",
+  "helpful_votes": 1,
+  "created_at": {
+   "$date": "2025-12-01T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 103,
+  "order_id": 211,
+  "variety_code": "KWS-SBT-020",
+  "rating": 4,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS QUINIDO. Would order again next season.",
+  "tags": [
+   "yield",
+   "price"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 23,
+  "created_at": {
+   "$date": "2026-07-15T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 118,
+  "order_id": 38,
+  "variety_code": "KWS-SBT-009",
+  "rating": 4,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS ROSILO. Would order again next season.",
+  "tags": [
+   "disease",
+   "yield"
+  ],
+  "channel": "Mobile app",
+  "helpful_votes": 9,
+  "created_at": {
+   "$date": "2025-05-23T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 121,
+  "order_id": 155,
+  "variety_code": "KWS-WWT-016",
+  "rating": 5,
+  "title": "Very good disease tolerance this season",
+  "comment": "Very good disease tolerance this season with KWS Lumilo. Would order again next season.",
+  "tags": [
+   "delivery",
+   "quality",
+   "price"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 1,
+  "created_at": {
+   "$date": "2026-05-09T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 96,
+  "order_id": 222,
+  "variety_code": "KWS-RYE-004",
+  "rating": 4,
+  "title": "Strong performance on light soils",
+  "comment": "Strong performance on light soils with KWS Zelium.",
+  "tags": [
+   "quality",
+   "price"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 9,
+  "created_at": {
+   "$date": "2026-08-19T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 41,
+  "order_id": 27,
+  "variety_code": "KWS-RYE-003",
+  "rating": 1,
+  "title": "Delivery problems and damaged bags",
+  "comment": "Delivery problems and damaged bags with KWS Quinent.",
+  "tags": [
+   "yield",
+   "support"
+  ],
+  "channel": "Advisor visit",
+  "helpful_votes": 15,
+  "created_at": {
+   "$date": "2025-05-01T09:00:00Z"
+  },
+  "kws_response": {
+   "by": "Customer Service",
+   "text": "Thank you for the feedback - an advisor will contact you.",
+   "responded_at": {
+    "$date": "2025-05-08T09:00:00Z"
+   }
+  }
+ },
+ {
+  "client_id": 62,
+  "order_id": 297,
+  "variety_code": "KWS-BRL-007",
+  "rating": 4,
+  "title": "Excellent emergence and very even stand",
+  "comment": "Excellent emergence and very even stand with KWS Kelon. Advisor support was helpful.",
+  "tags": [
+   "yield"
+  ],
+  "channel": "Web portal",
+  "helpful_votes": 10,
+  "created_at": {
+   "$date": "2026-11-30T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 22,
+  "order_id": 54,
+  "variety_code": "KWS-WWT-006",
+  "rating": 4,
+  "title": "Easy to manage and reliable",
+  "comment": "Easy to manage and reliable with KWS Xanita. We will compare with other varieties next year.",
+  "tags": [
+   "yield",
+   "support",
+   "emergence"
+  ],
+  "channel": "Email",
+  "helpful_votes": 14,
+  "created_at": {
+   "$date": "2025-07-24T09:00:00Z"
+  }
+ },
+ {
+  "client_id": 7,
+  "order_id": 95,
+  "variety_code": "KWS-OSR-017",
+  "rating": 5,
+  "title": "Yield clearly above our farm average",
+  "comment": "Yield clearly above our farm average with KWS Toreus.",
+  "tags": [
+   "quality",
+   "delivery",
+   "emergence"
+  ],
+  "channel": "Email",
+  "helpful_votes": 9,
+  "created_at": {
+   "$date": "2025-10-11T09:00:00Z"
+  }
+ }
+]

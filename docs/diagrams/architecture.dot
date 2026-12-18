@@ -1,0 +1,21 @@
+digraph ARCH {
+graph [rankdir=LR, bgcolor="white", pad=0.4, nodesep=0.5, ranksep=0.9, fontname="Helvetica",
+       label=<<FONT FACE="Helvetica-Bold" POINT-SIZE="16">KWS hybrid database - system architecture</FONT>>, labelloc=t];
+node [fontname="Helvetica", fontsize=11, style="rounded,filled", shape=box];
+edge [fontname="Helvetica", fontsize=9, color="#555555"];
+subgraph cluster_files { label="GitHub repository /database (source of truth)"; style="rounded,dashed"; color="#999999"; fontsize=10;
+  sqlf [label="database/mysql/\n01 schema DDL\n02 views, procs, triggers\n03 sample data\n04 CRUD  05 analytics\n06 EXPLAIN / benchmark", fillcolor="#E8F1FB"];
+  mongof [label="database/mongodb/\nschema/collections.json\ndata/*.json\n01 setup  02 CRUD\n03 aggregations  04 explain", fillcolor="#E8F5E9"];
+  gen [label="data_generator/\ngenerate_sample_data.py\n(seed 605, shared IDs)", fillcolor="#FFF8E1"]; }
+subgraph cluster_app { label="Application layer (Python 3.10+)"; style="rounded"; color="#7B1FA2"; fontsize=10;
+  cli [label="app/main.py\nsetup | demo | sql", fillcolor="#F3E5F5"];
+  svc [label="app/services.py\nUC1 place order + audit\nUC2 register trial (ref. checks)\nUC3 customer 360\nUC4 variety performance report\nUC5 regional insight\nUC6 consistency check", fillcolor="#F3E5F5"]; }
+mysql [label="MySQL 8.0  :3306\nkws_relational_db\n7 tables, 3NF, InnoDB\nACID transactions, FK/CHECK", fillcolor="#1F4E79", fontcolor="white", shape=cylinder, style=filled];
+mongo [label="MongoDB 7/8  :27017\nkws_agricultural_db\n5 collections, $jsonSchema\ntext, 2dsphere, TTL indexes", fillcolor="#2E7D32", fontcolor="white", shape=cylinder, style=filled];
+gen -> sqlf [label="writes"]; gen -> mongof [label="writes"];
+sqlf -> cli [label="executed by"]; mongof -> cli [label="loaded by"];
+cli -> svc;
+svc -> mysql [label="mysql-connector\n(transactions, CALL sp_*)", dir=both];
+svc -> mongo [label="PyMongo\n(CRUD, aggregate)", dir=both];
+mysql -> mongo [style=invis];
+}

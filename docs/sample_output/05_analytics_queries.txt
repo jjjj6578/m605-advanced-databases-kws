@@ -1,0 +1,238 @@
++-------------------+--------------------+--------+------------+------------+
+| sales_region      | crop_type          | orders | units_sold | revenue    |
++-------------------+--------------------+--------+------------+------------+
+| Central Europe    | Barley             |     32 |       2077 |   81152.81 |
+| Central Europe    | Corn               |     49 |       4180 |  857012.97 |
+| Central Europe    | Oilseed Rape       |     42 |       3095 |  407809.14 |
+| Central Europe    | Rye                |     46 |       3660 |  340384.94 |
+| Central Europe    | Sugarbeet          |     48 |       4077 | 1102124.41 |
+| Central Europe    | Winter Wheat       |     39 |       3177 |  141782.54 |
+| Central Europe    | -- region total -- |    102 |      20266 | 2930266.81 |
+| Eastern Europe    | Barley             |     28 |       1897 |   72378.40 |
+| Eastern Europe    | Corn               |     50 |       3690 |  757278.58 |
+| Eastern Europe    | Oilseed Rape       |     44 |       2977 |  380519.71 |
+| Eastern Europe    | Rye                |     34 |       2450 |  220245.37 |
+| Eastern Europe    | Sugarbeet          |     48 |       4302 | 1127711.18 |
+| Eastern Europe    | Winter Wheat       |     39 |       2973 |  128315.29 |
+| Eastern Europe    | -- region total -- |     99 |      18289 | 2686448.53 |
+| North America     | Barley             |      9 |        603 |   24620.75 |
+| North America     | Corn               |     20 |       1337 |  280339.04 |
+| North America     | Oilseed Rape       |     16 |       1210 |  148792.07 |
+| North America     | Rye                |      7 |        402 |   37085.55 |
+| North America     | Sugarbeet          |     19 |       1688 |  447691.04 |
+| North America     | Winter Wheat       |     12 |        845 |   39976.56 |
+| North America     | -- region total -- |     36 |       6085 |  978505.01 |
+| Scandinavia       | Barley             |     15 |        891 |   34880.37 |
+| Scandinavia       | Corn               |     33 |       2643 |  550797.19 |
+| Scandinavia       | Oilseed Rape       |     18 |       1580 |  213602.38 |
+| Scandinavia       | Rye                |     18 |       1352 |  126802.64 |
+| Scandinavia       | Sugarbeet          |     23 |       1882 |  522411.42 |
+| Scandinavia       | Winter Wheat       |     23 |       1706 |   76316.44 |
+| Scandinavia       | -- region total -- |     52 |      10054 | 1524810.44 |
+| Western Europe    | Barley             |      3 |        279 |   10269.28 |
+| Western Europe    | Corn               |     12 |        866 |  167485.16 |
+| Western Europe    | Oilseed Rape       |      6 |        510 |   68305.15 |
+| Western Europe    | Rye                |      7 |        517 |   51223.13 |
+| Western Europe    | Sugarbeet          |      7 |        481 |  118573.91 |
+| Western Europe    | Winter Wheat       |      7 |        652 |   27348.15 |
+| Western Europe    | -- region total -- |     18 |       3305 |  443204.78 |
+| == ALL REGIONS == | -- region total -- |    307 |      57999 | 8563235.57 |
++-------------------+--------------------+--------+------------+------------+
++---------+-----------+-------------+----------------+
+| month   | revenue   | ytd_revenue | mom_growth_pct |
++---------+-----------+-------------+----------------+
+| 2025-01 | 376929.17 |   376929.17 |           NULL |
+| 2025-02 | 496790.61 |   873719.78 |           31.8 |
+| 2025-03 | 824672.83 |  1698392.61 |           66.0 |
+| 2025-04 | 424844.55 |  2123237.16 |          -48.5 |
+| 2025-05 | 322746.92 |  2445984.08 |          -24.0 |
+| 2025-06 | 139899.71 |  2585883.79 |          -56.7 |
+| 2025-07 |  65498.18 |  2651381.97 |          -53.2 |
+| 2025-08 | 490092.43 |  3141474.40 |          648.3 |
+| 2025-09 | 527387.46 |  3668861.86 |            7.6 |
+| 2025-10 | 113628.53 |  3782490.39 |          -78.5 |
+| 2025-11 | 246586.79 |  4029077.18 |          117.0 |
+| 2025-12 |  64731.22 |  4093808.40 |          -73.7 |
+| 2026-01 | 538949.99 |   538949.99 |          732.6 |
+| 2026-02 | 436923.76 |   975873.75 |          -18.9 |
+| 2026-03 | 693910.00 |  1669783.75 |           58.8 |
+| 2026-04 | 602198.38 |  2271982.13 |          -13.2 |
+| 2026-05 | 382297.60 |  2654279.73 |          -36.5 |
+| 2026-06 |  75145.20 |  2729424.93 |          -80.3 |
+| 2026-07 | 208175.75 |  2937600.68 |          177.0 |
+| 2026-08 | 439927.15 |  3377527.83 |          111.3 |
+| 2026-09 | 745285.62 |  4122813.45 |           69.4 |
+| 2026-10 | 150742.40 |  4273555.85 |          -79.8 |
+| 2026-11 | 195871.32 |  4469427.17 |           29.9 |
++---------+-----------+-------------+----------------+
++--------------+--------------------------------------+-------------+----------------+--------------+------------------+--------------+
+| revenue_rank | coop_name                            | client_type | sales_region   | orders_count | lifetime_revenue | pct_of_total |
++--------------+--------------------------------------+-------------+----------------+--------------+------------------+--------------+
+|            1 | Hajdu-Bihar North Farmers Co-op      | Cooperative | Eastern Europe |            9 |        275434.62 |         3.22 |
+|            2 | Brandenburg South Growers Union      | Cooperative | Central Europe |            6 |        264033.57 |         3.08 |
+|            3 | Skane North Farmers Co-op            | Cooperative | Scandinavia    |            5 |        213817.28 |         2.50 |
+|            4 | Iowa South Seed Supply Ltd           | Distributor | North America  |            4 |        179595.98 |         2.10 |
+|            5 | Jutland North Agri Holding           | Farm        | Scandinavia    |            4 |        171757.35 |         2.01 |
+|            6 | Greater Poland North Seed Supply Ltd | Distributor | Eastern Europe |            4 |        159484.88 |         1.86 |
+|            7 | Lower Austria South Growers Union    | Cooperative | Central Europe |            3 |        155498.47 |         1.82 |
+|            8 | Illinois North Rolnicza Spoldzielnia | Cooperative | North America  |            3 |        151461.93 |         1.77 |
+|            9 | Picardie North Agrar eG              | Cooperative | Western Europe |            6 |        148269.63 |         1.73 |
+|           10 | Dobruja North Agri Holding           | Farm        | Eastern Europe |            7 |        145095.12 |         1.69 |
++--------------+--------------------------------------+-------------+----------------+--------------+------------------+--------------+
++--------------+--------------+--------------+--------------+-------+-----------+
+| crop_type    | rank_in_crop | variety_code | variety_name | units | revenue   |
++--------------+--------------+--------------+--------------+-------+-----------+
+| Corn         |            1 | KWS-CRN-012  | KWS Alita    |  1156 | 227642.04 |
+| Corn         |            2 | KWS-CRN-022  | KWS Delilo   |  1031 | 212945.51 |
+| Corn         |            3 | KWS-CRN-018  | KWS Kelaro   |   813 | 165478.19 |
+| Sugarbeet    |            1 | KWS-SBT-020  | KWS QUINIDO  |  1243 | 390512.28 |
+| Sugarbeet    |            2 | KWS-SBT-004  | KWS WILINA   |  1106 | 332488.12 |
+| Sugarbeet    |            3 | KWS-SBT-008  | KWS XANEX    |   649 | 189038.69 |
+| Winter Wheat |            1 | KWS-WWT-004  | KWS Valano   |   737 |  31619.89 |
+| Winter Wheat |            2 | KWS-WWT-006  | KWS Xanita   |   567 |  30892.40 |
+| Winter Wheat |            3 | KWS-WWT-011  | KWS Ulano    |   557 |  29491.80 |
+| Oilseed Rape |            1 | KWS-OSR-007  | KWS Torium   |   868 | 121026.06 |
+| Oilseed Rape |            2 | KWS-OSR-017  | KWS Toreus   |   729 | 102945.59 |
+| Oilseed Rape |            3 | KWS-OSR-006  | KWS Rosina   |   631 |  93072.65 |
+| Rye          |            1 | KWS-RYE-015  | KWS Junina   |  1294 | 125421.12 |
+| Rye          |            2 | KWS-RYE-012  | KWS Norina   |  1067 |  99528.61 |
+| Rye          |            3 | KWS-RYE-011  | KWS Praido   |   913 |  80642.07 |
+| Barley       |            1 | KWS-BRL-007  | KWS Kelon    |   967 |  37806.84 |
+| Barley       |            2 | KWS-BRL-001  | KWS Norilo   |   738 |  34519.24 |
+| Barley       |            3 | KWS-BRL-008  | KWS Delium   |   579 |  24675.06 |
++--------------+--------------+--------------+--------------+-------+-----------+
++-----------+---------------------------------------+----------------+--------------+--------------+-------------------+
+| client_id | coop_name                             | sales_region   | credit_limit | open_balance | pct_of_limit_used |
++-----------+---------------------------------------+----------------+--------------+--------------+-------------------+
+|        54 | Satakunta South Family Farm           | Scandinavia    |     20000.00 |     16218.11 |              81.1 |
+|        40 | Lower Austria South Growers Union     | Central Europe |     84000.00 |     58219.42 |              69.3 |
+|        17 | Vysocina South Growers Union          | Central Europe |     81000.00 |     43772.61 |              54.0 |
+|        25 | Brandenburg South Agri Holding        | Central Europe |     31500.00 |     16250.72 |              51.6 |
+|        92 | Bohemia North Rolnicza Spoldzielnia 3 | Central Europe |     70000.00 |     31239.63 |              44.6 |
+|        30 | Lower Saxony North Agri Cooperative   | Central Europe |     77500.00 |     33767.57 |              43.6 |
++-----------+---------------------------------------+----------------+--------------+--------------+-------------------+
++-----------+----------------------------------------+----------------+------------+
+| client_id | coop_name                              | sales_region   | last_order |
++-----------+----------------------------------------+----------------+------------+
+|       142 | Bern North Farmers Co-op               | Central Europe | 2025-01-24 |
+|        21 | Cherkasy North Agrar eG                | Eastern Europe | 2025-01-31 |
+|        74 | Hainaut North Estate Farm              | Western Europe | 2025-02-02 |
+|        35 | Nebraska South Farmers Co-op           | North America  | 2025-02-17 |
+|        34 | Muntenia South Seed Distribution       | Eastern Europe | 2025-02-23 |
+|       116 | Skane South Estate Farm                | Scandinavia    | 2025-03-16 |
+|       128 | Bekes North Agro Trade                 | Eastern Europe | 2025-03-27 |
+|         5 | Thuringia North Estate Farm            | Central Europe | 2025-03-28 |
+|         9 | Skane North Landgut                    | Scandinavia    | 2025-04-19 |
+|        72 | Poltava North Seed Supply Ltd          | Eastern Europe | 2025-05-02 |
+|        26 | Zurich South Crop Inputs GmbH          | Central Europe | 2025-05-09 |
+|        25 | Brandenburg South Agri Holding         | Central Europe | 2025-05-16 |
+|        70 | Ostergotland South Agri Cooperative    | Scandinavia    | 2025-05-23 |
+|         7 | Schleswig-Holstein North Growers Union | Central Europe | 2025-06-27 |
+|        29 | Vaud North Agrar eG                    | Central Europe | 2025-07-09 |
++-----------+----------------------------------------+----------------+------------+
++----------------+--------------+--------------+------------------+----------------+--------------+
+| lot_number     | variety_name | crop_type    | quantity_on_hand | units_last_12m | stock_status |
++----------------+--------------+--------------+------------------+----------------+--------------+
+| L2025-SBT-0046 | KWS QUINIDO  | Sugarbeet    |               43 |            127 | LOW          |
+| L2026-WWT-0064 | KWS Mararo   | Winter Wheat |               43 |            190 | LOW          |
+| L2024-SBT-0030 | KWS WILINA   | Sugarbeet    |               59 |            359 | LOW          |
+| L2026-SBT-0035 | KWS ROSILO   | Sugarbeet    |              105 |            163 | LOW          |
+| L2025-SBT-0036 | KWS NORIUM   | Sugarbeet    |              128 |            202 | LOW          |
++----------------+--------------+--------------+------------------+----------------+--------------+
++----------------+------------------+-------------+-----------------+--------------+
+| sales_region   | method           | paid_orders | avg_days_to_pay | slowest_days |
++----------------+------------------+-------------+-----------------+--------------+
+| Central Europe | Direct Debit     |          24 |            22.8 |           39 |
+| Central Europe | Bank Transfer    |          40 |            23.1 |           40 |
+| Central Europe | Letter of Credit |          19 |            23.8 |           36 |
+| Central Europe | Credit Card      |          18 |            24.2 |           40 |
+| Eastern Europe | Direct Debit     |          14 |            21.5 |           40 |
+| Eastern Europe | Credit Card      |          23 |            24.4 |           39 |
+| Eastern Europe | Bank Transfer    |          49 |            25.0 |           40 |
+| Eastern Europe | Letter of Credit |          11 |            25.3 |           39 |
+| Scandinavia    | Credit Card      |           8 |            19.1 |           31 |
+| Scandinavia    | Letter of Credit |           9 |            19.9 |           32 |
+| Scandinavia    | Bank Transfer    |          22 |            20.8 |           34 |
+| Scandinavia    | Direct Debit     |          13 |            21.5 |           40 |
+| North America  | Direct Debit     |           8 |            20.6 |           35 |
+| North America  | Credit Card      |          10 |            23.4 |           39 |
+| North America  | Bank Transfer    |          12 |            24.4 |           39 |
+| North America  | Letter of Credit |           6 |            26.5 |           38 |
+| Western Europe | Letter of Credit |           3 |            17.3 |           27 |
+| Western Europe | Bank Transfer    |           7 |            22.6 |           35 |
+| Western Europe | Direct Debit     |           6 |            23.7 |           32 |
+| Western Europe | Credit Card      |           2 |            24.0 |           27 |
++----------------+------------------+-------------+-----------------+--------------+
++--------------+----------+----------+----------+----------+-------------+
+| crop_type    | q1_units | q2_units | q3_units | q4_units | total_units |
++--------------+----------+----------+----------+----------+-------------+
+| Corn         |     5295 |     3343 |     2768 |     1310 |       12716 |
+| Sugarbeet    |     4944 |     2312 |     4356 |      818 |       12430 |
+| Oilseed Rape |     2998 |     2411 |     2689 |     1274 |        9372 |
+| Winter Wheat |     3440 |     2032 |     2781 |     1100 |        9353 |
+| Rye          |     3747 |     1376 |     2612 |      646 |        8381 |
+| Barley       |     2452 |     1852 |     1116 |      327 |        5747 |
++--------------+----------+----------+----------+----------+-------------+
++-----------------+---------+-------------+-------------+-----------------+--------------+--------------+-------+
+| segment         | clients | min_revenue | max_revenue | segment_revenue | cooperatives | distributors | farms |
++-----------------+---------+-------------+-------------+-----------------+--------------+--------------+-------+
+| A - Key account |      32 |   101712.83 |   275434.62 |      4605968.89 |           18 |            7 |     7 |
+| B - Growth      |      31 |    54654.06 |    96640.64 |      2261744.97 |           17 |            5 |     9 |
+| C - Standard    |      31 |    26440.36 |    52306.16 |      1288012.01 |           12 |            8 |    11 |
+| D - Occasional  |      31 |     1796.48 |    25184.24 |       407509.70 |           14 |           10 |     7 |
++-----------------+---------+-------------+-------------+-----------------+--------------+--------------+-------+
++-------------+-------------+------------------+-------------+----------------+
+| client_type | order_lines | avg_discount_pct | net_revenue | discount_value |
++-------------+-------------+------------------+-------------+----------------+
+| Cooperative |         470 |             2.76 |  4569679.59 |      136539.99 |
+| Farm        |         253 |             2.64 |  2168318.89 |       60109.77 |
+| Distributor |         204 |             2.55 |  1825237.09 |       45733.40 |
++-------------+-------------+------------------+-------------+----------------+
++----------------+----------+----------------------------------------+------------+-------------+------------+
+| sales_region   | order_id | coop_name                              | order_date | order_total | region_avg |
++----------------+----------+----------------------------------------+------------+-------------+------------+
+| Central Europe |      253 | Saxony-Anhalt North Growers Union      | 2026-05-20 |    91567.97 |   28728.11 |
+| Central Europe |       58 | Brandenburg South Growers Union        | 2025-03-21 |    91411.57 |   28728.11 |
+| Central Europe |      123 | Lower Austria South Growers Union      | 2025-09-02 |    85451.44 |   28728.11 |
+| Central Europe |       55 | Upper Austria North Agri Holding       | 2025-03-19 |    80628.17 |   28728.11 |
+| Central Europe |      180 | Brandenburg South Growers Union        | 2026-01-27 |    71344.04 |   28728.11 |
+| Central Europe |       95 | Schleswig-Holstein North Growers Union | 2025-06-27 |    63312.30 |   28728.11 |
+| Eastern Europe |      152 | Masovia North Agri Cooperative         | 2025-11-11 |    85691.80 |   27135.84 |
+| Eastern Europe |      218 | Greater Poland North Seed Supply Ltd   | 2026-03-24 |    81047.32 |   27135.84 |
+| Eastern Europe |       77 | Poltava North Seed Supply Ltd          | 2025-04-27 |    72598.21 |   27135.84 |
+| Eastern Europe |      186 | Lublin North Estate Farm               | 2026-02-05 |    71113.51 |   27135.84 |
+| Eastern Europe |      261 | Pomerania South Agrar eG               | 2026-07-08 |    66958.66 |   27135.84 |
+| Eastern Europe |       19 | Cherkasy North Agrar eG                | 2025-01-31 |    65166.39 |   27135.84 |
+| Eastern Europe |      238 | Cherkasy North Seed Distribution       | 2026-04-28 |    63804.87 |   27135.84 |
+| Eastern Europe |       53 | Moldavia South Rolnicza Spoldzielnia   | 2025-03-19 |    61834.21 |   27135.84 |
+| Eastern Europe |      305 | Moldavia North Agrar eG                | 2026-09-26 |    61526.07 |   27135.84 |
+| Eastern Europe |      138 | Hajdu-Bihar North Farmers Co-op        | 2025-09-28 |    61304.16 |   27135.84 |
+| Eastern Europe |      167 | Moldavia South Growers Union           | 2026-01-08 |    55047.88 |   27135.84 |
+| Eastern Europe |      314 | Dobruja North Agri Holding             | 2026-11-06 |    54495.71 |   27135.84 |
+| Scandinavia    |      265 | Skane North Farmers Co-op              | 2026-08-05 |    78997.97 |   29323.28 |
+| Scandinavia    |       89 | Ostergotland South Agri Cooperative    | 2025-05-23 |    78055.38 |   29323.28 |
+| Scandinavia    |      310 | Funen South Estate Farm                | 2026-10-05 |    73122.06 |   29323.28 |
+| Scandinavia    |      248 | Vastra Gotaland North Farmers Co-op    | 2026-05-13 |    64377.15 |   29323.28 |
+| Scandinavia    |       23 | Skane South Estate Farm                | 2025-02-06 |    59057.52 |   29323.28 |
+| North America  |      201 | Iowa South Seed Supply Ltd             | 2026-03-02 |    75831.24 |   27180.69 |
+| North America  |      176 | Iowa North Agro Trade                  | 2026-01-19 |    63586.06 |   27180.69 |
+| North America  |      234 | Nebraska South Agro Trade              | 2026-04-24 |    56633.76 |   27180.69 |
++----------------+----------+----------------------------------------+------------+-------------+------------+
++----------------+--------+----------------+------------+-----------------+
+| sales_region   | orders | buying_clients | revenue    | avg_order_value |
++----------------+--------+----------------+------------+-----------------+
+| Central Europe |     57 |             32 | 1693563.52 |        29711.64 |
+| Eastern Europe |     51 |             27 | 1278249.97 |        25063.72 |
+| Scandinavia    |     23 |             14 |  669622.35 |        29114.02 |
+| North America  |     14 |             11 |  281331.03 |        20095.07 |
+| Western Europe |      8 |              7 |  171041.53 |        21380.19 |
++----------------+--------+----------------+------------+-----------------+
++----------------+--------+----------------+------------+-----------------+
+| sales_region   | orders | buying_clients | revenue    | avg_order_value |
++----------------+--------+----------------+------------+-----------------+
+| Eastern Europe |     48 |             27 | 1408198.56 |        29337.47 |
+| Central Europe |     45 |             30 | 1236703.29 |        27482.30 |
+| Scandinavia    |     29 |             16 |  855188.09 |        29489.24 |
+| North America  |     22 |             12 |  697173.98 |        31689.73 |
+| Western Europe |     10 |              6 |  272163.25 |        27216.33 |
++----------------+--------+----------------+------------+-----------------+
